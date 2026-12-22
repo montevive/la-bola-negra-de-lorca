@@ -1,0 +1,26 @@
+{
+ "dia": 38,
+ "fecha": "1936-08-20",
+ "fecha_larga": "jueves 20 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,28 @@
+{
+ "dia": 29,
+ "fecha": "1936-08-11",
+ "fecha_larga": "martes 11 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "tormenta de verano por la tarde: huele a tierra mojada",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

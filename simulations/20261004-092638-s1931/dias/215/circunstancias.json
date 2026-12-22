@@ -1,0 +1,26 @@
+{
+ "dia": 215,
+ "fecha": "1937-02-13",
+ "fecha_larga": "sábado 13 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "lluvia menuda todo el día",
+ "presentes": [
+  "padre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

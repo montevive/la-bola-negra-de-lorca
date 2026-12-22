@@ -1,0 +1,20 @@
+{
+ "dia": 223,
+ "fecha": "1937-02-21",
+ "fecha_larga": "domingo 21 de febrero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "los almendros en flor por los caminos de la Vega",
+ "presentes": [
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

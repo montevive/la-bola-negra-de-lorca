@@ -1,0 +1,28 @@
+{
+ "dia": 90,
+ "fecha": "1936-10-11",
+ "fecha_larga": "domingo 11 de octubre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "otoño temprano, con las primeras hojas en las acequias",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

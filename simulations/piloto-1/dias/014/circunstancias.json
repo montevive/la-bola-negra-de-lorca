@@ -1,0 +1,24 @@
+{
+ "dia": 14,
+ "fecha": "1936-07-27",
+ "fecha_larga": "lunes 27 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "padre",
+  "madre"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca"
+ ],
+ "sucesos": [
+  "En el Casino de Granada alguien cuenta, entre risas, que a un muchacho de buena familia le han echado bola negra, y nadie dice por qué."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

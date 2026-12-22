@@ -1,0 +1,26 @@
+{
+ "dia": 88,
+ "fecha": "1936-10-09",
+ "fecha_larga": "viernes 9 de octubre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "lluvia mansa todo el día",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Hay corrida de toros en Granada y en la casa no se habla de otra cosa."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

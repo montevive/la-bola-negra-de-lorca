@@ -1,0 +1,28 @@
+{
+ "dia": 185,
+ "fecha": "1937-01-14",
+ "fecha_larga": "jueves 14 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "vilchez",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "Fernando Vílchez",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

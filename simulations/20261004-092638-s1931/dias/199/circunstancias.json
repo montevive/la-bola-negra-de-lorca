@@ -1,0 +1,26 @@
+{
+ "dia": 199,
+ "fecha": "1937-01-28",
+ "fecha_larga": "jueves 28 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,24 @@
+{
+ "dia": 18,
+ "fecha": "1936-07-31",
+ "fecha_larga": "viernes 31 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "una noche de calor sin una gota de aire",
+ "presentes": [
+  "madre",
+  "concha",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

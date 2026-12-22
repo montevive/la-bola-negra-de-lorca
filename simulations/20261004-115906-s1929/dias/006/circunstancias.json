@@ -1,0 +1,28 @@
+{
+ "dia": 6,
+ "fecha": "1936-07-19",
+ "fecha_larga": "domingo 19 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "una noche de calor sin una gota de aire",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [
+  "En el café la gente discute a gritos de política; tú te callas y escuchas."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

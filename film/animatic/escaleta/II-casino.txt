@@ -1,0 +1,234 @@
+= II Casino                           decorado: casino    luz: manana
+@ Botones primero de-pie botones-izq · Botones segundo de-pie botones-der · Don Burgundórfero sentado butaca-4 · Don Sexifonte fuera puerta · Don Pancracio fuera puerta · Socio primero fuera puerta · Socio segundo fuera puerta · Socio tercero fuera puerta · Socio cuarto fuera puerta · Padre fuera puerta · José Manuel fuera puerta · Carlos sentado asiento-coche-llegada · Señora Caroca mayor fuera calle-der · Señora Caroca menor fuera calle-der · coche en llegada-coche · cartera con Don Pancracio · llave con Don Pancracio
+
+# Salón del Casino. Al fondo, de lado a lado, un ventanal de cristales grandes que da a la calle; por él entra el sol de
+# la mañana. Butacas de cuero gastado, veladores de mármol. Los periódicos de Madrid cuelgan de sus varas, sin abrir. A la
+# derecha, una mesa con tapete verde; encima, una urna de caoba con la boca tapada por un paño y, debajo, un cajoncito con
+# cerradura. Junto a la urna, un cuenco de bolas blancas, otro de bolas negras y una bandeja de metal. Lunes, las diez.
+# Los dos Botones bajan las sillas, que estaban patas arriba sobre los veladores. Don Burgundórfero, solo, en su butaca de
+# siempre, de cara a la calle.
+[P1 general]
+& Botones primero: andar fila-3; gesto apoyarse 1.5; andar varas
+& Botones segundo: andar ante-puerta; gesto apoyarse 1.5; andar botones-der
+~ 2.5
+[P2 socios]
+BOTONES PRIMERO. {toma 2} Los lunes no viene nadie.
+[P3 apartados]
+BOTONES SEGUNDO. {toma 4} Hoy sí.
+# Entra Don Sexifonte, con el sombrero puesto y el bastón en la mano, como quien va a otra parte.
+[P4 hacia-puerta]
+> Don Sexifonte: entrar puerta; andar butaca-2 por ante-puerta
+[P5 burgundorfero]
+DON SEXIFONTE. Buenos días, mi general.
+DON BURGUNDÓRFERO. Coronel.
+[P6 socios]
+DON SEXIFONTE. Para mí, general. Iba al banco y he dicho: entro un momento a ver los periódicos.
+[P7 burgundorfero]
+DON BURGUNDÓRFERO. Están sin abrir.
+[P8 socios]
+DON SEXIFONTE. Pues eso. *(Se sienta.)*    > Don Sexifonte: sentarse
+# Entra Don Pancracio, con una cartera bajo el brazo.
+[P9 hacia-puerta]
+> Don Pancracio: entrar puerta; andar ante-puerta
+[P10 socios]
+DON SEXIFONTE. ¿No tenía usted juicio?
+[P11 hacia-urna]
+DON PANCRACIO. {toma 3} Se ha aplazado. Es decir, lo he aplazado yo.    > Don Pancracio: andar mesa-pancracio
+# Deja la cartera junto a la urna. Saca del chaleco una llave pequeña y la pone al lado. Entran el Socio Primero y el
+# Socio Segundo, hablando.
+[P12 urna-cenital]
+> Don Pancracio: dejar cartera mesa; dejar llave mesa
+[P13 hacia-puerta]
+SOCIO PRIMERO. ...a cuatro duros la tonelada, si llega.    > Socio primero: entrar puerta; andar butaca-1 por ante-puerta
+& +0.6 Socio segundo: entrar puerta; andar butaca-7 por fila-1
+[P14 general]
+SOCIO SEGUNDO. No llega. *(A todos.)* Buenos días. Pasábamos.
+[P15 burgundorfero]
+DON BURGUNDÓRFERO. Aquí todo el mundo pasaba.
+# Se sientan. El Botones Primero les acerca los periódicos. Nadie los abre.
+[P16 socios]
+> Socio primero: sentarse
+& Socio segundo: sentarse
+& Don Pancracio: andar butaca-5; sentarse
+& Botones primero: andar fila-5; gesto apoyarse 1.2; andar botones-izq
+[P17 general]
+SOCIO SEGUNDO. ¿Trae agua el Darro?
+[P18 socios]
+DON SEXIFONTE. {toma 3} Lo que baja de la sierra.
+SOCIO PRIMERO. Este año ha nevado hasta tarde.
+# Entran el Socio Tercero y el Socio Cuarto. Saludan con la cabeza y se sientan apartados.
+[P19 hacia-puerta]
+> Socio tercero: entrar puerta; gesto cabeza-baja 1; andar butaca-6; sentarse
+& +0.8 Socio cuarto: entrar puerta; gesto cabeza-baja 1; andar butaca-8; sentarse
+[P20 apartados]
+SOCIO TERCERO. {bajo} *(Bajo.)* ¿Y el padre viene?
+SOCIO CUARTO. {bajo, toma 4} Lo ha pedido él.
+SOCIO TERCERO. Entonces viene.
+[P21 socios]
+DON SEXIFONTE. {alto} *(Alto.)* En octubre se casa José Manuel.
+[P22 general]
+DON PANCRACIO. {toma 2} Buena chica.
+SOCIO PRIMERO. Buena familia.
+SOCIO SEGUNDO. Buenas tierras. Las de abajo, hasta el río.
+[P23 apartados]
+SOCIO TERCERO. El otro muchacho...
+[P24 burgundorfero]
+DON BURGUNDÓRFERO. *(Sin volverse.)* ¿Han visto ustedes la sierra esta mañana? Todavía blanca.
+[P25 apartados]
+SOCIO TERCERO. Sí.
+[P26 burgundorfero]
+DON BURGUNDÓRFERO. Blanca entera.
+# Pausa larga.
+[P27 general]
+~ 3
+[P28 apartados]
+SOCIO CUARTO. {toma 2} ¿Y Fernando?
+[P29 general]
+DON PANCRACIO. Ha mandado recado de que tenía que ir al cortijo.
+[P30 apartados]
+SOCIO CUARTO. {toma 2} Un lunes.
+[P31 general]
+DON PANCRACIO. Los cortijos no saben qué día es.
+# Entra el Padre. Todos se levantan a medias y vuelven a sentarse. Él hace una inclinación de cabeza que es para todos y
+# para ninguno y va a su butaca, de espaldas al ventanal. El Botones Segundo le trae el periódico. Lo abre.
+[P32 hacia-puerta]
+> Padre: entrar puerta; gesto cabeza-baja 1
+& Don Sexifonte: gesto apoyarse 1.2
+& Socio primero: gesto apoyarse 1.2
+& Socio segundo: gesto apoyarse 1.2
+& Don Pancracio: gesto apoyarse 1.2
+[P33 general]
+> Padre: andar butaca-3; sentarse
+& Botones segundo: andar varas; coger periodico-padre; andar junto-padre; dejar periodico-padre brazo-padre; andar botones-der
+> Padre: coger periodico-padre; gesto leer-periodico 2
+[P34 socios]
+DON SEXIFONTE. Buenos días.
+[P35 padre]
+PADRE. Buenos días.    > Padre: gesto leer-periodico 4
+# Nadie habla. Se oyen las hojas del periódico. En la calle, un motor que se acerca y se para. Todos miran al ventanal,
+# menos el Padre.
+[P36 padre]
+♪ pagina
+& Padre: postura leer-periodico
+~ 1.5
+♪ motor-llega
+[P37 calle]
+> Carlos: mover coche aparcamiento con Carlos 5
+[P38 general]
+& Don Sexifonte: mirar ventanal 3
+& Socio primero: mirar ventanal 3
+& Socio segundo: mirar ventanal 3
+& Socio tercero: mirar ventanal 3
+& Socio cuarto: mirar ventanal 3
+& Don Pancracio: mirar ventanal 3
+~ 1.5
+# Detrás de los cristales, un automóvil negro. Atada con correas detrás, la maleta grande de cuero. En el asiento de
+# delante, una figura quieta, con la bufanda puesta. José Manuel baja, se quita los guantes y entra.
+[P39 hacia-ventanal]
+~ 2
+[P40 hacia-puerta]
+> José Manuel: entrar puerta; gesto quitarse-guantes 1.5; andar ante-puerta
+[P41 hacia-puerta]
+JOSÉ MANUEL. Buenos días, señores. Llevo prisa. Hay que pasar el puerto antes del mediodía.
+[P42 pancracio]
+DON PANCRACIO. {toma 2} *(Levantándose.)* Cuando ustedes gusten.    > Don Pancracio: levantarse
+# Va a la mesa. Los Botones se ponen uno a cada lado, con los cuencos. Los socios se van poniendo en fila sin orden, como
+# quien no hace fila. A cada uno le dan una bola blanca y una negra. Cada socio cierra las dos manos, mete una bajo el
+# paño, la saca vacía y deja la otra bola en la bandeja. No suena nada.
+[P43 hacia-urna]
+> Don Pancracio: andar mesa-pancracio
+& Botones primero: andar botones-izq
+& Botones segundo: andar botones-der
+& José Manuel: andar fila-1
+& Don Sexifonte: levantarse; andar fila-2
+& Socio primero: levantarse; andar fila-3
+& Socio segundo: levantarse; andar fila-4
+& Socio tercero: levantarse; andar fila-5
+# Mientras votan, miran a la calle. Fuera, Carlos vuelve la cara hacia los cristales. Con el sol de frente, desde la
+# acera, el ventanal es un espejo: Carlos no ve a nadie. Ve un coche, una bufanda y a sí mismo. Se arregla la bufanda
+# mirándose. Dentro, los que están más cerca del cristal se apartan un paso sin darse cuenta.
+[P44 fila]
+> José Manuel: andar votar; tocar urna 1.5; andar ante-puerta
+[P45 calle]
+> Carlos: mirar ventanal 2; gesto abrocharse 2.5
+[P46 hacia-urna]
+> Don Sexifonte: andar votar; tocar urna 1.5; andar butaca-2; sentarse
+& Socio primero: quieto 2.5; andar votar; tocar urna 1.5; andar butaca-1; sentarse
+# Vota José Manuel el primero, deprisa. Votan los demás. Por la acera pasan las Señoras Carocas; se paran junto al coche y
+# miran la maleta. La mayor se arregla el sombrero en el cristal, a un palmo de la cara del Socio Tercero, sin verle.
+# Siguen.
+[P47 desde-la-calle]
+> Señora Caroca mayor: entrar calle-der; andar junto-coche; mirar coche 1.5; andar cristal; gesto manos-en-la-cara 2; salir calle-izq
+& +0.5 Señora Caroca menor: entrar calle-der; andar junto-coche; mirar coche 2; salir calle-izq
+& Socio segundo: andar votar; tocar urna 1.5; andar butaca-7; sentarse
+& Socio tercero: quieto 2.5; andar votar; tocar urna 1.5; andar butaca-6; sentarse
+# Queda el Padre. Todos le miran. Termina de leer una columna, dobla el periódico despacio, en cuatro, lo deja en el brazo
+# de la butaca y se levanta. Va a la mesa sin mirar el ventanal. Don Pancracio, sin mirarle, pone la mano abierta sobre
+# los cuencos. El Padre se queda un momento de pie. Vuelve a su butaca y abre el periódico.
+[P48 general]
+& Don Sexifonte: mirar Padre 3
+& Socio primero: mirar Padre 3
+& Socio segundo: mirar Padre 3
+& Socio tercero: mirar Padre 3
+& Socio cuarto: mirar Padre 3
+& José Manuel: mirar Padre 3
+~ 1
+[P49 padre]
+> Padre: postura ninguna; gesto doblar-periodico 3; dejar periodico-padre brazo-padre; levantarse
+[P50 hacia-urna]
+> Padre: andar votar
+& Don Pancracio: quieto 2; tocar urna 4
+> Padre: quieto 2.5
+[P51 pancracio]
+> Padre: andar butaca-3; sentarse; coger periodico-padre; postura leer-periodico
+# Don Pancracio abre con la llave el cajón de la urna y vuelca las bolas sobre el tapete. De espaldas a todos, las separa
+# con dos dedos. Una fila corta de bolas blancas. Una fila más larga de bolas negras. Una negra rueda por el tapete y cae
+# al suelo. Nadie se agacha.
+[P52 urna-cenital]
+> Don Pancracio: coger llave; tocar urna 1.5; dejar llave mesa
+♪ bolas
+> Don Pancracio: gesto apoyarse 4
+[P53 hacia-urna]
+> Don Pancracio: coger bola-negra; dejar bola-negra suelo-urna
+~ 1
+[P54 apartados]
+SOCIO CUARTO. {bajo, toma 2} *(Bajo.)* Más que la otra vez.
+# Don Pancracio barre las bolas al cajón, lo cierra y se guarda la llave en el chaleco.
+[P55 pancracio]
+> Don Pancracio: gesto apoyarse 2; coger llave
+DON PANCRACIO. Se comunicará por escrito.
+[P56 hacia-puerta]
+JOSÉ MANUEL. *(Poniéndose los guantes.)* Bueno, pues...    > José Manuel: gesto quitarse-guantes 2
+[P57 padre]
+DON SEXIFONTE. {bajo} *(Acercándose al Padre, bajo.)* Yo, la blanca. Usted ya lo sabe.    > Don Sexifonte: levantarse; andar junto-padre
+# El Padre no levanta los ojos.
+~ 1
+[P58 general]
+SOCIO PRIMERO. *(Al pasar.)* Blanca.
+SOCIO SEGUNDO. {toma 2} Blanca, por supuesto.
+[P59 pancracio]
+DON PANCRACIO. Aquí todos somos amigos de la casa.
+# El Padre pasa una hoja.
+[P60 padre]
+♪ pagina
+~ 1.5
+[P61 hacia-puerta]
+JOSÉ MANUEL. {toma 2} Papá, me voy.
+[P62 padre]
+PADRE. Que no se quite la bufanda en el puerto.
+# José Manuel sale y sube al coche. Carlos no se vuelve. El coche arranca y la maleta se va con él. En el ventanal queda
+# la calle vacía, con sol. El Botones Primero recoge la bola negra del suelo, la mira y la echa en el cuenco de las negras.
+[P63 hacia-puerta]
+> José Manuel: salir puerta
+[P64 hacia-ventanal]
+♪ motor-se-va
+> Carlos: mover coche fin-calle con Carlos 6
+~ 1.5
+[P65 hacia-urna]
+> Botones primero: andar suelo-urna; coger bola-negra; mirar bola-negra 1.5; andar botones-izq; dejar bola-negra cuenco-negras
+[P66 burgundorfero]
+DON BURGUNDÓRFERO. *(Mirando a la calle.)* En la sierra todavía nieva.
+# El Padre lee.
+[P67 padre]
+~ 3
+# Telón.

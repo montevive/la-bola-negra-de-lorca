@@ -1,0 +1,24 @@
+{
+ "dia": 107,
+ "fecha": "1936-10-28",
+ "fecha_larga": "miércoles 28 de octubre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "lluvia mansa todo el día",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

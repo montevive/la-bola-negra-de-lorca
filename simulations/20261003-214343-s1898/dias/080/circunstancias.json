@@ -1,0 +1,26 @@
+{
+ "dia": 80,
+ "fecha": "1936-10-01",
+ "fecha_larga": "jueves 1 de octubre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "lluvia mansa todo el día",
+ "presentes": [
+  "manuel",
+  "vilchez",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Fernando Vílchez",
+  "Luis Rosales"
+ ],
+ "sucesos": [
+  "Llega un telegrama de Margarita Xirgu desde México: la compañía te espera y hay pasaje para dentro de unos días. Tienes que decidir hoy qué haces con la obra que tienes entre manos: si la das por terminada, si la aparcas o si te la llevas sin acabar."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": true,
+ "fuentes": []
+}

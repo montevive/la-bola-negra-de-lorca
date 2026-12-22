@@ -1,0 +1,28 @@
+{
+ "dia": 196,
+ "fecha": "1937-01-25",
+ "fecha_larga": "lunes 25 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Alguien comenta en el Casino que el hijo de una buena familia se ha ido a Madrid «porque aquí no le dejan vivir»."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

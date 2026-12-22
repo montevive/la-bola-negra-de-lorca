@@ -1,0 +1,24 @@
+{
+ "dia": 47,
+ "fecha": "1936-08-29",
+ "fecha_larga": "sábado 29 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "isabel",
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Isabel",
+  "Fernando Vílchez"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

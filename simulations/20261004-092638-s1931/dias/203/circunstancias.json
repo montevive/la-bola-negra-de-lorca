@@ -1,0 +1,28 @@
+{
+ "dia": 203,
+ "fecha": "1937-02-01",
+ "fecha_larga": "lunes 1 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "los almendros en flor por los caminos de la Vega",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

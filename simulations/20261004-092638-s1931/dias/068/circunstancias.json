@@ -1,0 +1,26 @@
+{
+ "dia": 68,
+ "fecha": "1936-09-19",
+ "fecha_larga": "sábado 19 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "días más templados y noches frescas",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Alguien comenta en el Casino que el hijo de una buena familia se ha ido a Madrid «porque aquí no le dejan vivir»."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

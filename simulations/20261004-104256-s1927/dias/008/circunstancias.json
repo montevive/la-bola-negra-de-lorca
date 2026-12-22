@@ -1,0 +1,24 @@
+{
+ "dia": 8,
+ "fecha": "1936-07-21",
+ "fecha_larga": "martes 21 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [
+  "padre",
+  "concha"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Concha, con sus niños"
+ ],
+ "sucesos": [
+  "Sube a la Huerta un fotógrafo de un periódico de Madrid para hacerte un retrato."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

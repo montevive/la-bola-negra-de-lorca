@@ -1,0 +1,30 @@
+{
+ "dia": 31,
+ "fecha": "1936-08-13",
+ "fecha_larga": "jueves 13 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Hace dos años que murió Ignacio Sánchez Mejías. Te acuerdas de él toda la mañana."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 31 (Ignacio murió el 13 de agosto de 1934)"
+ ]
+}

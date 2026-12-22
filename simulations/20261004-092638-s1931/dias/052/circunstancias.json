@@ -1,0 +1,26 @@
+{
+ "dia": 52,
+ "fecha": "1936-09-03",
+ "fecha_larga": "jueves 3 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "mañanas de niebla en el río",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Sube a la Huerta un fotógrafo de un periódico de Madrid para hacerte un retrato."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

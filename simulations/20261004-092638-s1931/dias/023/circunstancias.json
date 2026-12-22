@@ -1,0 +1,30 @@
+{
+ "dia": 23,
+ "fecha": "1936-08-05",
+ "fecha_larga": "miércoles 5 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Llega carta de Margarita Xirgu desde México: las funciones van bien y te insiste en que vayas."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

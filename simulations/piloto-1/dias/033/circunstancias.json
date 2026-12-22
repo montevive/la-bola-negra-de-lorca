@@ -1,0 +1,35 @@
+{
+ "dia": 33,
+ "fecha": "1936-08-15",
+ "fecha_larga": "sábado 15 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "calor de agosto, la Vega amarilla y quieta",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Día de la Asunción. Fiesta en la Vega; tu madre va a misa con los niños.",
+  "Recibes un paquete de libros de Madrid."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "calendario litúrgico"
+ ]
+}

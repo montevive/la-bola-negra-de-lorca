@@ -1,0 +1,24 @@
+{
+ "dia": 13,
+ "fecha": "1936-07-26",
+ "fecha_larga": "domingo 26 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "una noche de calor sin una gota de aire",
+ "presentes": [
+  "padre",
+  "madre"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca"
+ ],
+ "sucesos": [
+  "Lees en el periódico la crónica de un pleito entre dos familias de la Vega por una herencia."
+ ],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,26 @@
+{
+ "dia": 119,
+ "fecha": "1936-11-09",
+ "fecha_larga": "lunes 9 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "niebla espesa en la Vega hasta mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

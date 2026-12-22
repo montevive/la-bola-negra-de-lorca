@@ -1,0 +1,24 @@
+{
+ "dia": 222,
+ "fecha": "1937-02-20",
+ "fecha_larga": "sábado 20 de febrero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "lluvia menuda todo el día",
+ "presentes": [
+  "vilchez",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [
+  "Hay corrida de toros en Granada y en la casa no se habla de otra cosa."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

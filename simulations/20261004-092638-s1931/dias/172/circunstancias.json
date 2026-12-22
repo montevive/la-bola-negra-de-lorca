@@ -1,0 +1,22 @@
+{
+ "dia": 172,
+ "fecha": "1937-01-01",
+ "fecha_larga": "viernes 1 de enero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "helada fuerte: el agua de la alberca amanece con hielo",
+ "presentes": [
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Recibes un paquete de libros de Madrid."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

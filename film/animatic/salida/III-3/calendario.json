@@ -1,0 +1,1119 @@
+{
+ "cuadro": "III-3",
+ "titulo": "III.3 Galería",
+ "decorado": "galeria",
+ "luz": "mucha-luz",
+ "fps": 24,
+ "duracion": 70.375,
+ "personajes": {
+  "Enrique": {
+   "color": "#7fa3c2",
+   "estatura": 1.7,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     -3.0,
+     -1.2
+    ],
+    "angulo": 0.0,
+    "sentado": true,
+    "marca": "tumbona-E",
+    "asiento": 0.45,
+    "suelo": 0.0
+   }
+  },
+  "Lorenzo": {
+   "color": "#c2a07f",
+   "estatura": 1.73,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     2.3,
+     -0.5
+    ],
+    "angulo": 0.0,
+    "sentado": true,
+    "marca": "silla-L",
+    "asiento": 0.47,
+    "suelo": 0.0
+   }
+  },
+  "Anciana": {
+   "color": "#5c5348",
+   "estatura": 1.52,
+   "figura": "encorvado",
+   "falda": true,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     3.9,
+     -0.05
+    ],
+    "angulo": 0.0,
+    "sentado": false,
+    "marca": "puerta-casa",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Esquiador primero": {
+   "color": "#3b6ea5",
+   "estatura": 1.78,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -11.2,
+     -3.0
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "esqui-izq",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Esquiador segundo": {
+   "color": "#4a7db5",
+   "estatura": 1.74,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -11.2,
+     -3.0
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "esqui-izq",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Esquiador tercero": {
+   "color": "#5a8dc5",
+   "estatura": 1.8,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -11.2,
+     -3.0
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "esqui-izq",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  }
+ },
+ "objetos": {
+  "cesto": {
+   "pos": [
+    5.0,
+    3.0,
+    0.5
+   ],
+   "con": "Anciana"
+  },
+  "hoja-C": {
+   "pos": [
+    -0.0,
+    -0.03,
+    1.55
+   ],
+   "con": null
+  },
+  "manta-C": {
+   "pos": [
+    0.0,
+    -1.2,
+    0.42
+   ],
+   "con": null
+  },
+  "termometro": {
+   "pos": [
+    -3.0,
+    -1.0,
+    0.9
+   ],
+   "con": null
+  },
+  "camisa-C": {
+   "pos": [
+    5.0,
+    3.2,
+    0.6
+   ],
+   "con": "Anciana"
+  },
+  "carta": {
+   "pos": [
+    5.0,
+    3.4,
+    0.6
+   ],
+   "con": null
+  },
+  "pliego": {
+   "pos": [
+    2.75,
+    -0.95,
+    0.79
+   ],
+   "con": null
+  },
+  "pluma": {
+   "pos": [
+    2.35,
+    -0.85,
+    0.8
+   ],
+   "con": null
+  }
+ },
+ "planos": [
+  {
+   "n": 1,
+   "camara": "general",
+   "inicio": 0.0,
+   "linea": 8,
+   "fin": 3.0
+  },
+  {
+   "n": 2,
+   "camara": "hacia-cristales",
+   "inicio": 3.0,
+   "linea": 14,
+   "fin": 23.125
+  },
+  {
+   "n": 3,
+   "camara": "lorenzo",
+   "inicio": 23.125,
+   "linea": 20,
+   "fin": 25.125
+  },
+  {
+   "n": 4,
+   "camara": "enrique",
+   "inicio": 25.125,
+   "linea": 22,
+   "fin": 27.125
+  },
+  {
+   "n": 5,
+   "camara": "anciana",
+   "inicio": 27.125,
+   "linea": 25,
+   "fin": 28.541666666666668
+  },
+  {
+   "n": 6,
+   "camara": "tumbonas",
+   "inicio": 28.541666666666668,
+   "linea": 27,
+   "fin": 35.083333333333336
+  },
+  {
+   "n": 7,
+   "camara": "general",
+   "inicio": 35.083333333333336,
+   "linea": 31,
+   "fin": 41.791666666666664
+  },
+  {
+   "n": 8,
+   "camara": "anciana",
+   "inicio": 41.791666666666664,
+   "linea": 36,
+   "fin": 45.125
+  },
+  {
+   "n": 9,
+   "camara": "tumbonas",
+   "inicio": 45.125,
+   "linea": 38,
+   "fin": 50.125
+  },
+  {
+   "n": 10,
+   "camara": "general",
+   "inicio": 50.125,
+   "linea": 41,
+   "fin": 53.625
+  },
+  {
+   "n": 11,
+   "camara": "hojas",
+   "inicio": 53.625,
+   "linea": 45,
+   "fin": 62.416666666666664
+  },
+  {
+   "n": 12,
+   "camara": "hojas",
+   "inicio": 62.416666666666664,
+   "linea": 47,
+   "fin": 64.08333333333333
+  },
+  {
+   "n": 13,
+   "camara": "enrique",
+   "inicio": 64.08333333333333,
+   "linea": 49,
+   "fin": 70.375
+  }
+ ],
+ "replicas": [
+  {
+   "personaje": "Anciana",
+   "nombre": "ANCIANA",
+   "texto": "La E.",
+   "inicio": 34.125,
+   "fin": 34.666666666666664,
+   "voces": [
+    {
+     "duracion": 0.553,
+     "oido": "La Ejo",
+     "personaje": "Anciana",
+     "recorte": 0.0,
+     "similitud": 0.8,
+     "texto": "La E.",
+     "audio": "voces/57301731a129907b2acb.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 29
+  },
+  {
+   "personaje": "Anciana",
+   "nombre": "ANCIANA",
+   "texto": "La L.",
+   "inicio": 40.916666666666664,
+   "fin": 41.375,
+   "voces": [
+    {
+     "duracion": 0.466,
+     "oido": "La L",
+     "personaje": "Anciana",
+     "recorte": 1.925,
+     "similitud": 1.0,
+     "texto": "La L.",
+     "audio": "voces/a6099d9ce1abbed5af7c.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 33
+  },
+  {
+   "personaje": "Lorenzo",
+   "nombre": "LORENZO",
+   "texto": "No tiene más que una letra.",
+   "inicio": 62.416666666666664,
+   "fin": 63.666666666666664,
+   "voces": [
+    {
+     "duracion": 1.252,
+     "oido": "No tiene más que una letra.",
+     "personaje": "Lorenzo",
+     "recorte": 1.904,
+     "similitud": 1.0,
+     "texto": "No tiene más que una letra.",
+     "audio": "voces/024f7c00af6936fcb18b.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 48
+  },
+  {
+   "personaje": "Enrique",
+   "nombre": "ENRIQUE",
+   "texto": "Se llama Carlos.",
+   "inicio": 64.08333333333333,
+   "fin": 66.45833333333333,
+   "voces": [
+    {
+     "duracion": 2.385,
+     "oido": "Se llama... Carlos.",
+     "personaje": "Enrique",
+     "recorte": 0.245,
+     "similitud": 1.0,
+     "texto": "Se llama Carlos.",
+     "audio": "voces/bebfaaebddfe3685fb68.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 50
+  }
+ ],
+ "acciones": [
+  {
+   "persona": "Enrique",
+   "verbo": "postura",
+   "args": {
+    "gesto": "tumbado"
+   },
+   "nombres": {
+    "gesto": "tumbado"
+   },
+   "inicio": 0.0,
+   "fin": 0.4166666666666667,
+   "linea": 9,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "teclado"
+   },
+   "nombres": {
+    "gesto": "teclado"
+   },
+   "inicio": 0.0,
+   "fin": 8.0,
+   "linea": 10,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador primero",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -11.2,
+      -3.0
+     ],
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "esqui-izq"
+   },
+   "inicio": 3.0,
+   "fin": 3.9166666666666665,
+   "linea": 16,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador segundo",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -11.2,
+      -3.0
+     ],
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "esqui-izq"
+   },
+   "inicio": 3.5833333333333335,
+   "fin": 4.5,
+   "linea": 17,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador primero",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ],
+     [
+      -1.5,
+      -2.95
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "golpe-cristal"
+   },
+   "inicio": 3.9166666666666665,
+   "fin": 11.833333333333334,
+   "linea": 16,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador tercero",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -11.2,
+      -3.0
+     ],
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "esqui-izq"
+   },
+   "inicio": 4.208333333333333,
+   "fin": 5.125,
+   "linea": 18,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador segundo",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ],
+     [
+      9.0,
+      -4.0
+     ],
+     [
+      9.999999999993253,
+      -4.000003673205104
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5707926535897931
+   },
+   "nombres": {
+    "puerta": "esqui-der"
+   },
+   "inicio": 4.5,
+   "fin": 22.875,
+   "linea": 17,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador tercero",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -10.200000000006746,
+      -2.999996326794897
+     ],
+     [
+      9.0,
+      -4.0
+     ],
+     [
+      9.999999999993253,
+      -4.000003673205104
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5707926535897931
+   },
+   "nombres": {
+    "puerta": "esqui-der"
+   },
+   "inicio": 5.125,
+   "fin": 23.5,
+   "linea": 18,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador primero",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -1.5,
+      -2.95,
+      0.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "golpe-cristal"
+   },
+   "inicio": 11.833333333333334,
+   "fin": 12.625,
+   "linea": 16,
+   "auto": false
+  },
+  {
+   "persona": "Esquiador primero",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -1.5,
+      -2.95
+     ],
+     [
+      9.0,
+      -4.0
+     ],
+     [
+      9.999999999993253,
+      -4.000003673205104
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": 1.5707926535897931
+   },
+   "nombres": {
+    "puerta": "esqui-der"
+   },
+   "inicio": 12.625,
+   "fin": 23.125,
+   "linea": 16,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mano-arriba"
+   },
+   "nombres": {
+    "gesto": "mano-arriba"
+   },
+   "inicio": 23.125,
+   "fin": 25.125,
+   "linea": 21,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      3.9,
+      -0.05
+     ],
+     [
+      3.9,
+      -1.05
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta-casa"
+   },
+   "inicio": 27.125,
+   "fin": 28.041666666666668,
+   "linea": 26,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      3.9,
+      -1.05
+     ],
+     [
+      3.4,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -1.8708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-casa"
+   },
+   "inicio": 28.041666666666668,
+   "fin": 28.541666666666668,
+   "linea": 26,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      3.4,
+      -1.0
+     ],
+     [
+      3.41,
+      -1.337
+     ],
+     [
+      3.2418,
+      -1.47
+     ],
+     [
+      0.4368,
+      -2.161
+     ],
+     [
+      -0.4368,
+      -2.161
+     ],
+     [
+      -0.595,
+      -2.0028
+     ],
+     [
+      -0.95,
+      -0.45
+     ]
+    ],
+    "angulo_inicial": -1.8708,
+    "angulo_final": -2.6047,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-hoja-E"
+   },
+   "inicio": 28.541666666666668,
+   "fin": 34.125,
+   "linea": 28,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -3.0,
+      -1.15,
+      0.5
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "sobre-manta-E"
+   },
+   "inicio": 34.125,
+   "fin": 35.333333333333336,
+   "linea": 29,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 34.125,
+   "fin": 34.666666666666664,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Anciana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Anciana"
+   },
+   "inicio": 34.125,
+   "fin": 34.625,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Anciana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Anciana"
+   },
+   "inicio": 34.125,
+   "fin": 34.625,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -0.95,
+      -0.45
+     ],
+     [
+      -0.595,
+      -2.0028
+     ],
+     [
+      -0.4368,
+      -2.161
+     ],
+     [
+      0.4368,
+      -2.161
+     ],
+     [
+      3.2418,
+      -1.47
+     ],
+     [
+      3.41,
+      -1.337
+     ],
+     [
+      3.4,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": -2.6047,
+    "angulo_final": -1.8708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-casa"
+   },
+   "inicio": 35.333333333333336,
+   "fin": 40.916666666666664,
+   "linea": 32,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      2.6,
+      -0.9,
+      0.79
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "mesa"
+   },
+   "inicio": 40.916666666666664,
+   "fin": 42.125,
+   "linea": 33,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 40.916666666666664,
+   "fin": 41.375,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Anciana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Anciana"
+   },
+   "inicio": 40.916666666666664,
+   "fin": 41.416666666666664,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Anciana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Anciana"
+   },
+   "inicio": 40.916666666666664,
+   "fin": 41.416666666666664,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirarse-manos"
+   },
+   "nombres": {
+    "gesto": "mirarse-manos"
+   },
+   "inicio": 42.125,
+   "fin": 45.125,
+   "linea": 37,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.0,
+      -1.2,
+      0.42
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "manta-C"
+   },
+   "inicio": 45.125,
+   "fin": 48.125,
+   "linea": 39,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "quieto",
+   "args": {},
+   "nombres": {},
+   "inicio": 48.125,
+   "fin": 50.125,
+   "linea": 39,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 53.625,
+   "fin": 54.625,
+   "linea": 46,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      2.3,
+      -0.5
+     ],
+     [
+      0.55,
+      -0.45
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -2.223,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-hoja-C"
+   },
+   "inicio": 54.625,
+   "fin": 56.208333333333336,
+   "linea": 46,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "coger",
+   "args": {
+    "objeto": "hoja-C",
+    "pos": [
+     -0.0,
+     -0.03,
+     1.55
+    ]
+   },
+   "nombres": {
+    "objeto": "hoja-C"
+   },
+   "inicio": 56.208333333333336,
+   "fin": 57.416666666666664,
+   "linea": 46,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "leer-periodico"
+   },
+   "nombres": {
+    "gesto": "leer-periodico"
+   },
+   "inicio": 57.416666666666664,
+   "fin": 59.416666666666664,
+   "linea": 46,
+   "auto": false
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "doblar-periodico"
+   },
+   "nombres": {
+    "gesto": "doblar-periodico"
+   },
+   "inicio": 59.416666666666664,
+   "fin": 62.416666666666664,
+   "linea": 46,
+   "auto": false
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Lorenzo"
+    }
+   },
+   "nombres": {
+    "objetivo": "Lorenzo"
+   },
+   "inicio": 62.416666666666664,
+   "fin": 62.916666666666664,
+   "linea": 48,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Lorenzo"
+    }
+   },
+   "nombres": {
+    "objetivo": "Lorenzo"
+   },
+   "inicio": 62.416666666666664,
+   "fin": 62.916666666666664,
+   "linea": 48,
+   "auto": true
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 62.416666666666664,
+   "fin": 63.666666666666664,
+   "linea": 48,
+   "auto": true
+  },
+  {
+   "persona": "Anciana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Enrique"
+    }
+   },
+   "nombres": {
+    "objetivo": "Enrique"
+   },
+   "inicio": 64.08333333333333,
+   "fin": 64.58333333333333,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 64.08333333333333,
+   "fin": 66.45833333333333,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Lorenzo",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Enrique"
+    }
+   },
+   "nombres": {
+    "objetivo": "Enrique"
+   },
+   "inicio": 64.08333333333333,
+   "fin": 64.58333333333333,
+   "linea": 50,
+   "auto": true
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "risas",
+   "inicio": 3.0,
+   "vol": 0.0,
+   "linea": 15
+  }
+ ],
+ "avisos": [
+  "III-3-galeria.txt:32: Anciana sigue ocupado; su acción se retrasa 0.25 s",
+  "III-3-galeria.txt:37: Anciana sigue ocupado; su acción se retrasa 0.33 s"
+ ]
+}

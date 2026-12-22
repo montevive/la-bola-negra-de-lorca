@@ -1,0 +1,24 @@
+{
+ "dia": 43,
+ "fecha": "1936-08-25",
+ "fecha_larga": "martes 25 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

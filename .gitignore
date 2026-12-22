@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Runs of the agent, if you keep your data inside this folder
+agent/**/ejecuciones/
+
+# Media: what the film scripts write, and what they need and is not published
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.mp4
+*.mov
+*.jpg
+*.blend
+*.blend1
+film/**/*.png
+!film/animatic/decorados/plantas/*.png
+
+# What the examples of the READMEs leave behind
+/sound-demo/
+/review-demo/
+/film/editing/I-3/
+/film/review/ball-simulation/out/
+/film/review/ball-simulation/camara.json
+/film/review/ball-simulation/puntos.json
+/film/review/ball-simulation/walk.json
+
+# The list of files our exporter writes when it makes this copy
+/.exportado.json

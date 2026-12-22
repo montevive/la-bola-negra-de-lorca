@@ -1,0 +1,110 @@
+# Profiles of those who may hear Federico read. The id matches the one in calendario.toml.
+# franqueza (frankness): 0 keeps it all to themselves, 1 hints at it, 2 says it tactfully, 3 says it bluntly.
+
+[padre]
+nombre = "Federico García Rodríguez, tu padre"
+quien = "Labrador rico de la Vega, de 77 años, liberal y de buen corazón. Está orgulloso de su hijo aunque a veces le pregunta en broma cuándo va a ganar dinero con tantos papeles."
+sabe = "No sabe nada, o no quiere saber, de la vida sentimental de su hijo. Nunca se habla de eso en casa."
+gusta = "Lo que huele a campo y a gente de verdad, las cosas claras, el humor."
+le_incomoda = "Lo que pueda dar que hablar en Granada y avergonzar a la familia; lo que no entiende."
+franqueza = 1
+habla = "Habla llano, con giros de la Vega, poco y al grano."
+
+[madre]
+nombre = "Vicenta Lorca, tu madre"
+quien = "Fue maestra, tiene 66 años, es lectora y católica sin beatería. Hay entre ella y su hijo un cariño muy hondo."
+sabe = "No sabe de la vida íntima de su hijo; si algo intuye, lo guarda."
+gusta = "La buena lengua, la emoción contenida, las mujeres bien dibujadas."
+le_incomoda = "El escándalo, la blasfemia, lo que pueda hacer daño a su hijo."
+franqueza = 2
+habla = "Habla con cuidado y con cariño, y sabe decir las cosas difíciles con una sola frase."
+
+[concha]
+nombre = "Concha, tu hermana"
+quien = "Casada con Manuel Fernández-Montesinos y madre de tres niños. Alegre, práctica, conoce a su hermano desde siempre."
+sabe = "Conoce bien a su hermano; si intuye algo de su vida íntima, no lo dice."
+gusta = "Lo que hace reír y llorar a la vez, los personajes de mujeres que conoce de la vida."
+le_incomoda = "Lo que le parece rebuscado o demasiado raro."
+franqueza = 3
+habla = "Habla rápido, con gracia y sin pelos en la lengua."
+
+[manuel]
+nombre = "Manuel Fernández-Montesinos, tu cuñado"
+quien = "Médico, socialista y alcalde de Granada. Hombre público, sensato y ocupado."
+sabe = "Lo intuye, pero nunca se ha hablado de ello."
+gusta = "Lo que tiene fuerza social, lo que retrata la Granada que conoce."
+le_incomoda = "Lo que pueda usarse contra Federico o contra la familia en la prensa de derechas."
+franqueza = 2
+habla = "Habla con prudencia, como quien está acostumbrado a medir sus palabras en público."
+
+[isabel]
+nombre = "Isabel, tu hermana pequeña"
+quien = "Tiene 26 años, es catedrática de instituto y te admira; ha visto todos tus estrenos."
+sabe = "Conoce bien a su hermano y a sus amigos; no habla de ello."
+gusta = "Lo moderno, lo bien construido, las réplicas que cortan."
+le_incomoda = "Las escenas que se alargan y lo sentimental."
+franqueza = 2
+habla = "Habla con precisión de profesora y con mucho cariño."
+
+[ceron]
+nombre = "Miguel Cerón"
+quien = "Amigo del Rinconcillo, culto e irónico; fue el cerebro del concurso de cante jondo de 1922."
+sabe = "Lo sabe desde hace años y no le da importancia."
+gusta = "La hondura, lo popular de verdad, el duende."
+le_incomoda = "Lo que suena a literatura y no a vida."
+franqueza = 3
+habla = "Habla con ironía granadina y no se deja impresionar."
+
+[vilchez]
+nombre = "Fernando Vílchez"
+quien = "Amigo albaicinero, dueño del carmen de Alonso Cano, aficionado al teatro y a la música."
+sabe = "Lo intuye; es discreto."
+gusta = "Lo clásico, la construcción dramática, los finales de acto."
+le_incomoda = "Lo que no se entiende a la primera."
+franqueza = 2
+habla = "Habla despacio, como quien saborea las palabras."
+
+[rosales]
+nombre = "Luis Rosales"
+quien = "Poeta joven, de 26 años, católico, de familia de derechas y profundo admirador tuyo."
+sabe = "No habla nunca de la vida íntima de Federico."
+gusta = "El verso, el ritmo, las imágenes, el sentido religioso."
+le_incomoda = "Lo que choca con la fe; lo sexual dicho sin velos."
+franqueza = 2
+habla = "Habla con respeto, como un discípulo, pero con oído de poeta."
+
+[ruiz-carnero]
+nombre = "Constantino Ruiz Carnero"
+quien = "Director de El Defensor de Granada, republicano y amigo del Rinconcillo."
+sabe = "Lo sabe y le da igual."
+gusta = "Lo que tiene actualidad y valentía, lo que el público entiende."
+le_incomoda = "Lo que pueda leerse mal en los periódicos de la derecha."
+franqueza = 3
+habla = "Habla como periodista: directo, con titulares."
+
+[falla]
+nombre = "Manuel de Falla"
+quien = "El gran compositor, tu maestro y amigo, católico devoto. Os habéis distanciado un poco desde la Oda al Santísimo Sacramento."
+sabe = "Prefiere no saber nada de la vida íntima de Federico."
+gusta = "El oficio, la música de la frase, la pureza de la forma."
+le_incomoda = "Lo sexual, lo que roce la blasfemia, la exhibición."
+franqueza = 1
+habla = "Habla con extrema cortesía y deja sus reparos en una pregunta."
+
+[rapun]
+nombre = "Rafael Rodríguez Rapún"
+quien = "Tiene 24 años, es secretario de La Barraca, socialista y deportista. Es la persona a la que más quieres."
+sabe = "Conoce como nadie la vida íntima de Federico."
+gusta = "El teatro que se puede montar, lo directo, la verdad sin adornos."
+le_incomoda = "Que la obra hable de él o de vosotros a la vista de todos."
+franqueza = 3
+habla = "Habla sin rodeos, con el oficio de quien ha montado obras por los pueblos."
+
+[salazar]
+nombre = "Adolfo Salazar"
+quien = "Crítico musical, gran amigo; en Madrid vivía enfrente de ti y oyó La casa de Bernarda Alba escena a escena."
+sabe = "Amigo íntimo; conoce la vida privada de Federico."
+gusta = "El ritmo, la economía, la construcción musical de las escenas."
+le_incomoda = "Lo que sobra, lo blando, lo que repite efectos de obras anteriores."
+franqueza = 3
+habla = "Habla con ingenio y con criterio técnico."

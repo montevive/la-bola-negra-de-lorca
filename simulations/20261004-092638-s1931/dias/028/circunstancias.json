@@ -1,0 +1,36 @@
+{
+ "dia": 28,
+ "fecha": "1936-08-10",
+ "fecha_larga": "lunes 10 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel",
+  "rosales",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Luis Rosales",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Llega Rafael Rodríguez Rapún de Madrid a pasar unos días en Granada. Se aloja en la ciudad y sube a la Huerta por las tardes."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

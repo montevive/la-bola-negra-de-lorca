@@ -1,0 +1,22 @@
+{
+ "dia": 63,
+ "fecha": "1936-09-14",
+ "fecha_larga": "lunes 14 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Los niños de Concha te piden que les hagas una función de títeres en el patio."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

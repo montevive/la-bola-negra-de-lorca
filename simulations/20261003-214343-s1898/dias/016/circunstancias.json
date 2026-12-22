@@ -1,0 +1,26 @@
+{
+ "dia": 16,
+ "fecha": "1936-07-29",
+ "fecha_larga": "miércoles 29 de julio de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "manuel",
+  "ceron",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón",
+  "Luis Rosales"
+ ],
+ "sucesos": [
+  "Te encuentras en la calle de Elvira con un antiguo compañero del instituto, ahora abogado, muy pagado de sí mismo."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

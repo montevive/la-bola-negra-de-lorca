@@ -1,0 +1,58 @@
+= III.2 Fuera de la casa              decorado: exterior-noche    luz: noche
+@ Carlos fuera puerta-galeria · Enrique fuera ventanita · Nieve fuera nieve-entra
+
+# Fuera de la casa de don Andrés. Noche sin luna. A la derecha, la pared de la casa: abajo, los cristales de la galería,
+# a oscuras; arriba, una ventana pequeña, también a oscuras. A la izquierda, el cobertizo y la cuerda de la ropa. Las
+# camisas siguen tendidas, heladas, tiesas como tablas.
+# Dentro, en la galería, dan las tres en un reloj.
+[P1 general]
+~ 1.5
+♪ campanadas-3 vol -10
+~ 4
+# Se abre la puerta de la galería. Sale Carlos, con el abrigo echado por los hombros, sin bufanda. Cierra despacio, para
+# que no suene el picaporte. Anda hasta la cuerda. Sus pies dejan huellas en la nieve.
+[P2 general]
+> Carlos: entrar puerta-galeria; gesto abrocharse 1.5
+[P3 hacia-cuerda]
+> Carlos: andar ante-cuerda por junto-cuerda
+# Toca una camisa. Está dura. Busca el cuello y pasa el dedo gordo por la letra, despacio, como la Anciana.
+[P4 carlos-noche]
+> Carlos: gesto abrazar 2; gesto mirarse-manos 3
+# Se aparta de la cuerda. Mira la casa. Mira la ladera. Y contesta. Un solo plano, sin corte: la cámara se acerca
+# despacio a su cara (en Seedance; en la animática es fijo).
+[P5 frase]
+> Carlos: andar junto-cuerda; mirar fachada 2.5; mirar lejos 2.5
+CARLOS. *(Ni alto ni bajo, como quien contesta.)* Porque soy homosexual.
+# Carlos espera, como si alguien fuera a cortarle. No le corta nadie.
+~ 3.5
+# En la ventana pequeña se enciende una luz. Se abre. Enrique, con la manta sobre los hombros y la cara encendida de
+# fiebre, se asoma.
+[P6 hacia-ventanita]
+♪ ventana
+> Enrique: entrar ventanita
+[P7 hacia-ventanita]
+ENRIQUE. ¿Qué dices?
+# Carlos le mira. Abre la boca.
+[P8 desde-ventanita]
+> Carlos: mirar Enrique 2
+[P9 hacia-ventanita]
+VOZ DE LORENZO. {off} *(Dentro, desde la cama.)* Cierra, que entra frío.
+# Enrique se queda un momento en la ventana, mirando a Carlos. Cierra. La luz sigue encendida detrás del cristal. Luego
+# se apaga.
+> Enrique: mirar Carlos 2.5; salir ventanita
+♪ ventana
+~ 2
+# Empieza a nevar. Primero unos copos sueltos. Luego más. Carlos levanta la cara y la nieve le cae en la cara. No se la
+# quita.
+[P10 carlos-noche]
+♪ viento
+> Carlos: gesto cara-arriba 5
+# Se vuelve y se va, despacio, hacia lo oscuro de la ladera. No se sabe si es el camino. Detrás de él, sus huellas.
+[P11 hacia-ladera]
+> Carlos: salir lo-oscuro
+# Nieva más. Cruza la Nieve, blanca sobre lo blanco: solo se ve que algo anda, sin prisa, por donde se fue Carlos. Las
+# huellas se borran una a una.
+[P12 hacia-ladera]
+> Nieve: entrar nieve-entra; andar camino; salir lo-oscuro
+~ 1.5
+# Telón.

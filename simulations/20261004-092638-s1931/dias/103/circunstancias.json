@@ -1,0 +1,28 @@
+{
+ "dia": 103,
+ "fecha": "1936-10-24",
+ "fecha_larga": "sábado 24 de octubre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "otoño temprano, con las primeras hojas en las acequias",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

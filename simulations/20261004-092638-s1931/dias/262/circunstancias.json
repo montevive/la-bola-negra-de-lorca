@@ -1,0 +1,26 @@
+{
+ "dia": 262,
+ "fecha": "1937-04-01",
+ "fecha_larga": "jueves 1 de abril de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "los rosales empiezan a abrir",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,24 @@
+{
+ "dia": 72,
+ "fecha": "1936-09-23",
+ "fecha_larga": "miércoles 23 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "primeras lluvias de septiembre",
+ "presentes": [
+  "padre",
+  "madre",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

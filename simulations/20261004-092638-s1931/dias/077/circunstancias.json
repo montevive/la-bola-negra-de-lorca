@@ -1,0 +1,22 @@
+{
+ "dia": 77,
+ "fecha": "1936-09-28",
+ "fecha_larga": "lunes 28 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "días más templados y noches frescas",
+ "presentes": [
+  "padre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

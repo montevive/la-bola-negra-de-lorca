@@ -1,0 +1,284 @@
+# Timeline from July 1936 to July 1938 with no war (alternate history).
+# Anchors with source "Gibson" are documented in Gibson's biography; those marked "ucronía" are plausible inventions.
+
+[[ancla]]
+fecha = 1936-07-14
+tipo = "visitas"
+presentes = ["padre", "madre", "concha"]
+texto = "Llegas por la mañana a la Huerta de San Vicente, desde Madrid. Han instalado un teléfono y al poco te llama Constantino Ruiz Carnero, director de El Defensor de Granada, para darte la bienvenida. Traes en la maleta las cuatro cuartillas de La bola negra."
+fuente = "Gibson, cap. 35"
+
+[[ancla]]
+fecha = 1936-07-15
+texto = "El Defensor de Granada anuncia en primera plana tu llegada: «El ilustre autor de Bodas de sangre se propone pasar una breve temporada con sus familiares». Sigues pensando en reunirte con Margarita Xirgu en México, pero no tienes prisa."
+fuente = "Gibson, cap. 35"
+
+[[ancla]]
+fecha = 1936-07-16
+tipo = "fuera"
+presentes = ["ceron"]
+texto = "Bajas al centro de Granada. En la calle te encuentras con tu viejo amigo Miguel Cerón y os vais a tomar algo."
+fuente = "Gibson, cap. 35 (fecha aproximada)"
+
+[[ancla]]
+fecha = 1936-07-17
+tipo = "visitas"
+presentes = ["vilchez", "ceron"]
+texto = "Lees La casa de Bernarda Alba a unos amigos en el carmen de Alonso Cano, en el Albaicín, que es de Fernando Vílchez. Allí conociste a Falla hace quince años. Le dejas a Vílchez la copia a máquina."
+fuente = "Gibson, cap. 35 (fecha aproximada)"
+
+[[ancla]]
+fecha = 1936-07-18
+anual = true
+tipo = "visitas"
+presentes = ["padre", "madre", "concha", "manuel", "ceron", "vilchez", "ruiz-carnero"]
+texto = "Es san Federico, tu santo y el de tu padre. En la Huerta se celebra con gran jolgorio, como todos los años: familia, amigos, música hasta tarde."
+fuente = "Gibson, cap. 35"
+
+[[ancla]]
+fecha = 1936-07-25
+texto = "Día de Santiago. Llega carta de Isabel desde Madrid: por fin le han dado la plaza de catedrática que esperaba."
+fuente = "ucronía (Isabel esperaba la plaza en julio de 1936, Gibson, cap. 35)"
+
+[[ancla]]
+fecha = 1936-08-03
+tipo = "visitas"
+presentes = ["isabel", "padre", "madre", "concha"]
+texto = "Llega Isabel de Madrid para pasar el resto del verano en la Huerta."
+fuente = "ucronía"
+
+[[ancla]]
+fecha = 1936-08-10
+tipo = "visitas"
+presentes = ["rapun", "padre", "madre", "concha", "isabel"]
+texto = "Llega Rafael Rodríguez Rapún de Madrid a pasar unos días en Granada. Se aloja en la ciudad y sube a la Huerta por las tardes."
+fuente = "ucronía"
+
+[[ancla]]
+fecha = 1936-08-13
+texto = "Hace dos años que murió Ignacio Sánchez Mejías. Te acuerdas de él toda la mañana."
+fuente = "Gibson, cap. 31 (Ignacio murió el 13 de agosto de 1934)"
+
+[[ancla]]
+fecha = 1936-08-15
+anual = true
+tipo = "visitas"
+texto = "Día de la Asunción. Fiesta en la Vega; tu madre va a misa con los niños."
+fuente = "calendario litúrgico"
+
+[[ancla]]
+fecha = 1936-08-17
+texto = "Rafael vuelve a Madrid. Os despedís en la estación."
+fuente = "ucronía"
+
+[[ancla]]
+fecha = 1936-09-01
+tipo = "visitas"
+presentes = ["salazar", "padre", "madre", "isabel"]
+texto = "Adolfo Salazar pasa por Granada camino de Málaga y sube a la Huerta a verte."
+fuente = "ucronía"
+
+[[ancla]]
+fecha = 1936-09-27
+tipo = "fuera"
+presentes = ["ceron", "rosales"]
+texto = "Último domingo de septiembre: la Virgen de las Angustias, patrona de Granada, sale en procesión. Toda la ciudad está en la calle."
+fuente = "tradición granadina; Gibson, cap. 22 (devoción de Lorca por la Virgen de las Angustias)"
+
+[[ancla]]
+fecha = 1936-12-24
+anual = true
+tipo = "visitas"
+presentes = ["padre", "madre", "concha", "manuel", "isabel"]
+texto = "Nochebuena. Toda la familia a la mesa, los niños cantando villancicos y misa del gallo para quien quiera ir."
+fuente = "calendario litúrgico"
+
+[[ancla]]
+fecha = 1937-03-25
+tipo = "fuera"
+presentes = ["ceron"]
+texto = "Jueves Santo. Las cofradías suben por la Carrera del Darro y el Albaicín se llena de gente y de cera."
+fuente = "calendario litúrgico (Semana Santa de 1937)"
+
+[[ancla]]
+fecha = 1937-05-27
+tipo = "fuera"
+presentes = ["ceron", "vilchez"]
+texto = "Jueves de Corpus. Granada está en fiestas: la Tarasca, la procesión, las casetas de la feria y los toros."
+fuente = "tradición granadina (Corpus de 1937)"
+
+[[ancla]]
+fecha = 1937-06-05
+tipo = "visitas"
+presentes = ["padre", "madre", "concha"]
+texto = "Cumples treinta y nueve años. Tu madre te prepara la comida que te gusta y llegan telegramas de Madrid."
+fuente = "Lorca nació el 5 de junio de 1898"
+
+[[ancla]]
+fecha = 1937-08-13
+texto = "Hace tres años que murió Ignacio Sánchez Mejías. Te acuerdas de él toda la mañana."
+fuente = "Gibson, cap. 31 (Ignacio murió el 13 de agosto de 1934)"
+
+[[ancla]]
+fecha = 1937-09-26
+tipo = "fuera"
+presentes = ["ceron", "rosales"]
+texto = "Último domingo de septiembre: la Virgen de las Angustias, patrona de Granada, sale en procesión. Toda la ciudad está en la calle."
+fuente = "tradición granadina"
+
+[[ancla]]
+fecha = 1938-04-14
+tipo = "fuera"
+presentes = ["ceron"]
+texto = "Jueves Santo. Las cofradías suben por la Carrera del Darro y el Albaicín se llena de gente y de cera."
+fuente = "calendario litúrgico (Semana Santa de 1938)"
+
+[[ancla]]
+fecha = 1938-06-05
+tipo = "visitas"
+presentes = ["padre", "madre", "concha"]
+texto = "Cumples cuarenta años. Tu madre te prepara la comida que te gusta y llegan telegramas de Madrid."
+fuente = "Lorca nació el 5 de junio de 1898"
+
+[[ancla]]
+fecha = 1938-06-16
+tipo = "fuera"
+presentes = ["ceron", "vilchez"]
+texto = "Jueves de Corpus. Granada está en fiestas: la Tarasca, la procesión, las casetas de la feria y los toros."
+fuente = "tradición granadina (Corpus de 1938)"
+
+[ultimo_dia]
+texto = "Llega un telegrama de Margarita Xirgu desde México: la compañía te espera y hay pasaje para dentro de unos días. Tienes que decidir hoy qué haces con la obra que tienes entre manos: si la das por terminada, si la aparcas o si te la llevas sin acabar."
+
+# People: probability that they are with you on a day at the Huerta and on a day out, in Granada.
+[[persona]]
+id = "padre"
+nombre = "tu padre, Federico García Rodríguez"
+huerta = 0.95
+fuera = 0.0
+
+[[persona]]
+id = "madre"
+nombre = "tu madre, Vicenta Lorca"
+huerta = 0.95
+fuera = 0.0
+
+[[persona]]
+id = "concha"
+nombre = "tu hermana Concha, con sus niños"
+huerta = 0.75
+fuera = 0.0
+
+[[persona]]
+id = "manuel"
+nombre = "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+huerta = 0.4
+fuera = 0.2
+
+[[persona]]
+id = "isabel"
+nombre = "tu hermana Isabel"
+huerta = 0.9
+fuera = 0.0
+desde = 1936-08-03
+
+[[persona]]
+id = "ceron"
+nombre = "Miguel Cerón"
+huerta = 0.08
+fuera = 0.4
+
+[[persona]]
+id = "vilchez"
+nombre = "Fernando Vílchez"
+huerta = 0.05
+fuera = 0.3
+
+[[persona]]
+id = "rosales"
+nombre = "Luis Rosales"
+huerta = 0.06
+fuera = 0.25
+
+[[persona]]
+id = "ruiz-carnero"
+nombre = "Constantino Ruiz Carnero, director de El Defensor de Granada"
+huerta = 0.03
+fuera = 0.25
+
+[[persona]]
+id = "falla"
+nombre = "Manuel de Falla"
+huerta = 0.0
+fuera = 0.08
+
+[[persona]]
+id = "rapun"
+nombre = "Rafael Rodríguez Rapún"
+huerta = 0.85
+fuera = 0.85
+desde = 1936-08-10
+hasta = 1936-08-16
+
+[[persona]]
+id = "salazar"
+nombre = "Adolfo Salazar"
+huerta = 0.0
+fuera = 0.0
+
+[tiempo]
+julio = ["un calor seco que no deja respirar a mediodía", "calor, con algo de fresco al anochecer", "bochorno y nubes de tormenta por la tarde", "una noche de calor sin una gota de aire"]
+agosto = ["calor de agosto, la Vega amarilla y quieta", "tormenta de verano por la tarde: huele a tierra mojada", "un viento caliente que viene de la sierra", "noche de luna llena muy clara"]
+septiembre = ["días más templados y noches frescas", "primeras lluvias de septiembre", "un sol más suave sobre la Vega", "mañanas de niebla en el río"]
+octubre = ["otoño temprano, con las primeras hojas en las acequias", "lluvia mansa todo el día"]
+noviembre = ["niebla espesa en la Vega hasta mediodía", "lluvia fría de noviembre", "un sol pálido y las hojas de los álamos en el suelo"]
+diciembre = ["frío seco, con la Sierra Nevada blanca", "escarcha en los surcos al amanecer", "un día gris de brasero"]
+enero = ["helada fuerte: el agua de la alberca amanece con hielo", "frío limpio y cielo muy azul sobre la Sierra", "nieva en la Sierra y baja un aire helado"]
+febrero = ["los almendros en flor por los caminos de la Vega", "frío de febrero, con sol a mediodía", "lluvia menuda todo el día"]
+marzo = ["viento de marzo, que levanta polvo en los caminos", "primeros días templados: la Vega se pone verde", "aguaceros sueltos y sol entre nube y nube"]
+abril = ["lluvias de abril y olor a tierra", "los rosales empiezan a abrir", "días templados, con la Sierra todavía nevada"]
+mayo = ["huele a jazmín y a celinda por toda la casa", "el primer calor de mayo", "tardes largas y templadas"]
+junio = ["un calor que empieza a apretar a mediodía", "noches tibias con olor a dama de noche", "la siega en la Vega y polvo dorado en el aire"]
+
+[tipos]
+trabajo = "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa."
+racha = "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante."
+visitas = "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer."
+fuera = "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo."
+abatimiento = "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco."
+calor = "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato."
+frio = "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero."
+
+[sucesos]
+lista = [
+  "Llega carta de Rafael desde Madrid: cuenta cosas de La Barraca y de los amigos, y pregunta cuándo vuelves.",
+  "Llega carta de Margarita Xirgu desde México: las funciones van bien y te insiste en que vayas.",
+  "Llega carta de Francisco desde El Cairo, con dibujos de las pirámides para los niños.",
+  "En el Casino de Granada alguien cuenta, entre risas, que a un muchacho de buena familia le han echado bola negra, y nadie dice por qué.",
+  "Lees en el periódico la crónica de un pleito entre dos familias de la Vega por una herencia.",
+  "Tu madre te cuenta la historia de una novia de su juventud que se quedó para vestir santos.",
+  "Viene a comer un amigo de tu padre, terrateniente, que habla mal de los jornaleros y de la República.",
+  "Los niños de Concha te piden que les hagas una función de títeres en el patio.",
+  "Pasas la tarde al piano; te sale una canción vieja que no recordabas.",
+  "Un muchacho de la Vega que estudia en Madrid viene a pedirte que leas sus versos.",
+  "Sube a la Huerta un fotógrafo de un periódico de Madrid para hacerte un retrato.",
+  "Te escribe un empresario teatral que quiere estrenar algo tuyo en otoño, en Madrid.",
+  "Hay corrida de toros en Granada y en la casa no se habla de otra cosa.",
+  "Se oye una pelea en la acequia por el turno del riego.",
+  "Pasa por el camino el entierro de un niño de un cortijo vecino.",
+  "Te encuentras en la calle de Elvira con un antiguo compañero del instituto, ahora abogado, muy pagado de sí mismo.",
+  "La criada canta mientras lava una copla que no conocías.",
+  "En el café la gente discute a gritos de política; tú te callas y escuchas.",
+  "Recibes un paquete de libros de Madrid.",
+  "Un vecino de la Vega te cuenta la historia de dos hermanos que no se hablan desde hace veinte años.",
+  "Se celebra una boda en un cortijo cercano y se oye la música hasta muy tarde.",
+  "Alguien comenta en el Casino que el hijo de una buena familia se ha ido a Madrid «porque aquí no le dejan vivir».",
+  "Te escribe Adolfo Salazar desde Madrid con noticias de música y de teatro.",
+  "Pasas la mañana con los niños en la alberca.",
+  "Tu padre te pregunta, medio en broma, cuándo vas a ganar dinero con tantos papeles.",
+  "Una señora de Granada visita a tu madre y habla durante una hora de las bodas y los lutos de la ciudad.",
+  "Lees en una revista francesa una crítica de teatro que te da que pensar.",
+  "Llueve de pronto y toda la casa corre a recoger la ropa tendida.",
+  "Por la noche, desde el balcón, oyes a unos mozos cantar por el camino.",
+  "Un periodista de Granada te pide una entrevista sobre tus proyectos.",
+]

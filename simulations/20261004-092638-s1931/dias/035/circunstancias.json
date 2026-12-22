@@ -1,0 +1,30 @@
+{
+ "dia": 35,
+ "fecha": "1936-08-17",
+ "fecha_larga": "lunes 17 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel",
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Rafael vuelve a Madrid. Os despedís en la estación."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

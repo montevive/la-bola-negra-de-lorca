@@ -1,0 +1,26 @@
+{
+ "dia": 255,
+ "fecha": "1937-03-25",
+ "fecha_larga": "jueves 25 de marzo de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "aguaceros sueltos y sol entre nube y nube",
+ "presentes": [
+  "vilchez",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez",
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Jueves Santo. Las cofradías suben por la Carrera del Darro y el Albaicín se llena de gente y de cera."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": [
+  "calendario litúrgico (Semana Santa de 1937)"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "dia": 235,
+ "fecha": "1937-03-05",
+ "fecha_larga": "viernes 5 de marzo de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "aguaceros sueltos y sol entre nube y nube",
+ "presentes": [
+  "vilchez",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

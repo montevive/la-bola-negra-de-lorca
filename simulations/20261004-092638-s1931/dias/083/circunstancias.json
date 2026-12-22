@@ -1,0 +1,28 @@
+{
+ "dia": 83,
+ "fecha": "1936-10-04",
+ "fecha_larga": "domingo 4 de octubre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "lluvia mansa todo el día",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

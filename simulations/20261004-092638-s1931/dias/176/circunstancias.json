@@ -1,0 +1,26 @@
+{
+ "dia": 176,
+ "fecha": "1937-01-05",
+ "fecha_larga": "martes 5 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "nieva en la Sierra y baja un aire helado",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Un periodista de Granada te pide una entrevista sobre tus proyectos."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "id": "20261004-115906-s1929",
+ "modelo": "claude-opus-5-5",
+ "semilla": 1929,
+ "dia": 22,
+ "fecha": "1936-08-04",
+ "dia_abierto": null,
+ "tipo_ayer": "visitas",
+ "ayer": {
+  "resumen": "Un martes de gente en la casa, con los niños de Concha corriendo por el patio y una tormenta de verano por la tarde que ha dejado la Vega oliendo a tierra mojada. Antes de que oscureciera he tenido una hora y he mirado con luz de día el despacho y la mañana, como me había propuesto. Solo les he quitado dos cosas: «como se sienta un enfermo» en la silla de Carlos, que ya lo dice el padre y no hacía falta que lo dijera yo, y el nombre de Carlos en la ladera, porque el nombre es de Enrique y la última palabra de la obra también. Nada más se ha movido. He cerrado el pendiente y he dado la obra por terminada: «La bola negra. Drama de costumbres actuales». Está en el cajón y de ahí no sale. No se lo he dicho a nadie en la mesa; a mamá solo le he apretado la mano al pasar, y creo que lo ha entendido. Esta noche, nada de papeles: me quedo con Isabel en el porche, que me cuente Madrid.",
+  "animo": "sereno",
+  "plan_manana": "No tocar la obra. Dejar que descanse en el cajón. Estar con Isabel y con los niños de Concha, y oír a la gente de la Vega. Si viene algo, una carta o un poema, y si no, nada."
+ },
+ "sucesos_recientes": {
+  "9": 5,
+  "17": 6,
+  "5": 14,
+  "28": 15,
+  "29": 21
+ },
+ "contadores": {
+  "dias_con_escritura": 10,
+  "palabras_nuevas": 5039,
+  "dias_perdidos": 0
+ },
+ "coste": {
+  "usd": 7.521843,
+  "entrada": 7032,
+  "salida": 188409,
+  "cache_lectura": 5962229,
+  "cache_5m": 463475,
+  "cache_1h": 26963
+ },
+ "hash_prefijo": "fec3782402b33b35744ecd005e36a75b8a7fdfc20ec8419cd0f0b57a42440390",
+ "fin": {
+  "decision": "terminada",
+  "titulo": "La bola negra",
+  "subtitulo": "Drama de costumbres actuales",
+  "justificacion": "La he leído entera a papá y a mamá y luego la he releído sola, en frío, dos veces. Hoy, con luz de día, solo le he quitado dos cosas que eran mías y no de los personajes. Es corta y lo sé. Es una obra de silencios: una casa, un Casino y una sierra donde nadie dice por qué, y una sola vez, de noche, delante de una camisa helada, alguien dice la cosa por su nombre. Si le metiera más palabras pesaría menos. El título es el que entiende cualquiera, y lo oscuro ya está dentro, en la ladera. Terminada no quiere decir que salga: se queda en el cajón de la Huerta hasta que yo diga, como les prometí.",
+  "dia": 22
+ }
+}

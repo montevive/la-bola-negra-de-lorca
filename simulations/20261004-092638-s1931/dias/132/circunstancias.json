@@ -1,0 +1,22 @@
+{
+ "dia": 132,
+ "fecha": "1936-11-22",
+ "fecha_larga": "domingo 22 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "lluvia fría de noviembre",
+ "presentes": [
+  "madre"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca"
+ ],
+ "sucesos": [
+  "Un muchacho de la Vega que estudia en Madrid viene a pedirte que leas sus versos."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

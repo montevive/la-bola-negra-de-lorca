@@ -1,0 +1,18 @@
+{
+ "dia": 72,
+ "fecha": "1936-09-23",
+ "fecha_larga": "miércoles 23 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [],
+ "presentes_nombres": [],
+ "sucesos": [
+  "Llega carta de Margarita Xirgu desde México: las funciones van bien y te insiste en que vayas."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

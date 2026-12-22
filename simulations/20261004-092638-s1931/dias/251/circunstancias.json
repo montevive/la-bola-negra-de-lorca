@@ -1,0 +1,26 @@
+{
+ "dia": 251,
+ "fecha": "1937-03-21",
+ "fecha_larga": "domingo 21 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "aguaceros sueltos y sol entre nube y nube",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

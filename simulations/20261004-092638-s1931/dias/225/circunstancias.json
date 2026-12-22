@@ -1,0 +1,26 @@
+{
+ "dia": 225,
+ "fecha": "1937-02-23",
+ "fecha_larga": "martes 23 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "lluvia menuda todo el día",
+ "presentes": [
+  "madre",
+  "manuel",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

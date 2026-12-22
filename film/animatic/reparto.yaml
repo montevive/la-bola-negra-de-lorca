@@ -1,0 +1,39 @@
+# Cast of the animatic. voz: {tipo: element|preset|referencia, id}; referencia is the media_id of a sample in Spanish (voces/muestras/) that Seed Audio imitates in each line. Names do not end in a number.
+Padre:             {voz: {tipo: element, id: no-publicado}, color: "#5a4632", estatura: 1.78, figura: corpulento,
+                    descripcion: "padre de Carlos, burgués granadino de unos 60 años, voz grave, contenida y seca"}
+Carlos:            {voz: {tipo: element, id: no-publicado}, color: "#d9b75e", estatura: 1.76, modelo: personas/carlos.blend,
+                    descripcion: "20 años, rubio, voz joven, cansada y tensa"}
+Hermana:           {voz: {tipo: referencia, id: no-publicado}, color: "#8fae7a", estatura: 1.60, modelo: personas/hermana.blend, falda: sí,   # Seedance sample (voces/muestras/hermana-b.mp3)
+                    descripcion: "muchacha granadina de unos 18 años, voz clara y viva, cariñosa y un poco burlona"}
+Madre:             {voz: {tipo: referencia, id: no-publicado}, color: "#9b6b8a", estatura: 1.62, modelo: personas/madre.blend, falda: sí,   # Seedance sample (voces/muestras/madre.mp3)
+                    descripcion: "señora granadina de unos 50 años, voz cálida y apagada, de clase acomodada"}
+Criado:            {voz: {tipo: referencia, id: no-publicado}, color: "#6f7d8c", estatura: 1.70,   # Seedance sample (voces/muestras/criado.mp3)
+                    descripcion: "criado de unos 50 años de una casa burguesa de Granada, voz grave, servil y medida"}
+José Manuel:       {voz: {tipo: referencia, id: no-publicado}, color: "#b07a4a", estatura: 1.80,   # Seedance sample (voces/muestras/jose-manuel.mp3)
+                    descripcion: "hermano mayor de Carlos, unos 28 años, voz firme y segura, de hombre que se casa en octubre"}
+Don Pancracio:     {voz: {tipo: referencia, id: no-publicado}, color: "#4d4d6b", estatura: 1.70, figura: corpulento,   # Seedance sample (voces/muestras/don-pancracio.mp3)
+                    descripcion: "abogado de unos 60 años, voz engolada y lenta"}
+Don Sexifonte:     {voz: {tipo: referencia, id: no-publicado}, color: "#3f5f5a", estatura: 1.72,   # Seedance sample (voces/muestras/don-sexifonte.mp3)
+                    descripcion: "banquero de unos 60 años, voz suave y calculadora"}
+Don Burgundórfero: {voz: {tipo: referencia, id: no-publicado}, color: "#6b3f3f", estatura: 1.75, figura: corpulento,   # Seedance sample (voces/muestras/don-burgundorfero.mp3)
+                    descripcion: "militar retirado de unos 65 años, voz áspera y autoritaria"}
+Socio primero:     {voz: {tipo: referencia, id: no-publicado}, color: "#7a7a7a", estatura: 1.72, descripcion: "socio del Casino, unos 55 años, voz grave"}   # Seedance sample (voces/muestras/socio-primero.mp3)
+Socio segundo:     {voz: {tipo: referencia, id: no-publicado}, color: "#858585", estatura: 1.68, descripcion: "socio del Casino, unos 60 años, voz nasal"}   # Seedance sample (voces/muestras/socio-segundo.mp3)
+Socio tercero:     {voz: {tipo: referencia, id: no-publicado}, color: "#909090", estatura: 1.74, descripcion: "socio del Casino, unos 50 años, voz ronca"}   # Seedance sample (voces/muestras/socio-tercero.mp3)
+Socio cuarto:      {voz: {tipo: referencia, id: no-publicado}, color: "#9b9b9b", estatura: 1.70, descripcion: "socio del Casino, unos 65 años, voz cascada"}   # Seedance sample (voces/muestras/socio-cuarto.mp3)
+Botones primero:   {voz: {tipo: referencia, id: no-publicado}, color: "#a33b3b", estatura: 1.55, descripcion: "botones del Casino, muchacho de 15 años"}   # Seedance sample (voces/muestras/botones-primero.mp3)
+Botones segundo:   {voz: {tipo: referencia, id: no-publicado}, color: "#b84c4c", estatura: 1.52, descripcion: "botones del Casino, muchacho de 14 años"}   # Seedance sample (voces/muestras/botones-segundo.mp3)
+Anciana:           {voz: {tipo: referencia, id: no-publicado}, color: "#5c5348", estatura: 1.52, falda: sí, figura: encorvado,   # Seedance sample (voces/muestras/anciana.mp3)
+                    descripcion: "mujer de la sierra de unos 75 años, voz cascada y tranquila"}
+Enrique:           {voz: {tipo: referencia, id: no-publicado}, color: "#7fa3c2", estatura: 1.70,   # Seedance sample (voces/muestras/enrique.mp3)
+                    descripcion: "estudiante de Filosofía de 18 años, enfermo del pecho, voz débil y amable"}
+Lorenzo:           {voz: {tipo: referencia, id: no-publicado}, color: "#c2a07f", estatura: 1.73, alias: ["VOZ DE LORENZO"],   # Seedance sample (voces/muestras/lorenzo.mp3)
+                    descripcion: "estudiante de 18 años, voz seca e irónica"}
+Esquiadores:       {coro: [Esquiador primero, Esquiador segundo, Esquiador tercero], alias: ["LOS ESQUIADORES"]}
+Esquiador primero: {voz: {tipo: referencia, id: no-publicado}, color: "#3b6ea5", estatura: 1.78, descripcion: "joven alegre que grita desde lejos"}   # Seedance sample (voces/muestras/esquiador-primero.mp3)
+Esquiador segundo: {voz: {tipo: referencia, id: no-publicado}, color: "#4a7db5", estatura: 1.74, descripcion: "joven alegre que grita desde lejos"}   # Seedance sample (voces/muestras/esquiador-segundo.mp3)
+Esquiador tercero: {voz: {tipo: referencia, id: no-publicado}, color: "#5a8dc5", estatura: 1.80, descripcion: "muchacha alegre que grita desde lejos"}   # Seedance sample (voces/muestras/esquiador-tercero.mp3)
+# No lines: they are only seen
+Señora Caroca mayor: {color: "#8a5c7a", estatura: 1.62, falda: sí, descripcion: "señora mayor que pasa por la acera"}
+Señora Caroca menor: {color: "#a27a92", estatura: 1.58, falda: sí, descripcion: "su hermana, que pasa con ella"}
+Nieve: {color: "#f4f4f4", estatura: 1.80, descripcion: "la Nieve, blanca sobre lo blanco"}

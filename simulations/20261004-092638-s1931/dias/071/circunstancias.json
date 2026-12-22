@@ -1,0 +1,24 @@
+{
+ "dia": 71,
+ "fecha": "1936-09-22",
+ "fecha_larga": "martes 22 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "mañanas de niebla en el río",
+ "presentes": [
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

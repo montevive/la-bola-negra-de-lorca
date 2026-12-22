@@ -1,0 +1,28 @@
+{
+ "dia": 34,
+ "fecha": "1936-08-16",
+ "fecha_larga": "domingo 16 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

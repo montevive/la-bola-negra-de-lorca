@@ -1,0 +1,30 @@
+{
+ "dia": 21,
+ "fecha": "1936-08-03",
+ "fecha_larga": "lunes 3 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "calor de agosto, la Vega amarilla y quieta",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Llega Isabel de Madrid para pasar el resto del verano en la Huerta."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

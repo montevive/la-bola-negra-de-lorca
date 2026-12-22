@@ -1,0 +1,35 @@
+{
+ "dia": 21,
+ "fecha": "1936-08-03",
+ "fecha_larga": "lunes 3 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "madre",
+  "concha",
+  "manuel",
+  "isabel",
+  "ruiz-carnero",
+  "padre"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada",
+  "tu padre, Federico García Rodríguez"
+ ],
+ "sucesos": [
+  "Llega Isabel de Madrid para pasar el resto del verano en la Huerta.",
+  "Lees en una revista francesa una crítica de teatro que te da que pensar."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

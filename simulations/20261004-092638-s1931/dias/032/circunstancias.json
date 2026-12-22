@@ -1,0 +1,30 @@
+{
+ "dia": 32,
+ "fecha": "1936-08-14",
+ "fecha_larga": "viernes 14 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Un periodista de Granada te pide una entrevista sobre tus proyectos."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

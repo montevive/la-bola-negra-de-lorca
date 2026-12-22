@@ -1,0 +1,30 @@
+{
+ "dia": 126,
+ "fecha": "1936-11-16",
+ "fecha_larga": "lunes 16 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "niebla espesa en la Vega hasta mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Pasas la mañana con los niños en la alberca."
+ ],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

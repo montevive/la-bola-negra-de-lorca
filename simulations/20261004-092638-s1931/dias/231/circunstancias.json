@@ -1,0 +1,26 @@
+{
+ "dia": 231,
+ "fecha": "1937-03-01",
+ "fecha_larga": "lunes 1 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "viento de marzo, que levanta polvo en los caminos",
+ "presentes": [
+  "madre",
+  "concha",
+  "isabel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

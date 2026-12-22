@@ -1,0 +1,26 @@
+{
+ "dia": 47,
+ "fecha": "1936-08-29",
+ "fecha_larga": "sábado 29 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "tormenta de verano por la tarde: huele a tierra mojada",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

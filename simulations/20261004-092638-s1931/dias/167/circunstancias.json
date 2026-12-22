@@ -1,0 +1,22 @@
+{
+ "dia": 167,
+ "fecha": "1936-12-27",
+ "fecha_larga": "domingo 27 de diciembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "escarcha en los surcos al amanecer",
+ "presentes": [
+  "ceron",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

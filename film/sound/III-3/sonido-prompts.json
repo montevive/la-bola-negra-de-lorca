@@ -1,0 +1,307 @@
+{
+ "model": "MMAudio large_44k_v2 (hkchengrex/MMAudio @974010a), bf16, 25 euler steps, 44.1 kHz; delivered as mono 24-bit WAV",
+ "defaults": {
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+  "seed": 42,
+  "cfg": 4.5,
+  "mask_away_clip": false,
+  "long_cuts": "> 8 s: overlapping 8 s windows, equal-power 2 s crossfade",
+  "variants_if_vad": "seeds 1-2 cfg 4.5, 3-4 cfg 6.0, 5 cfg 4.5 mask_away_clip, 6 cfg 6.0 mask_away_clip"
+ },
+ "mix": "final/mezclar_sonido.py: voice (MelBand-RoFormer vocals) + foley -30 LUFS ducked 20 dB under speech + ambience -40 LUFS ducked 6 dB; stereo -16 LUFS, limiter -1 dBFS",
+ "cuts": {
+  "S01": {
+   "file": "mmaudio/S01.wav",
+   "duration_s": 3.0,
+   "frames_24fps": 72,
+   "prompt": "a pen scratching on paper at a wooden table, quiet glassed-in sunroom, faint creak of a wooden deck chair",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.89
+  },
+  "S02": {
+   "file": "mmaudio/S02.wav",
+   "duration_s": 15.0,
+   "frames_24fps": 360,
+   "prompt": "footsteps crunching in deep snow heard through a closed glass window, wooden skis knocking together, soft mountain wind outside",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "3 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     3.5,
+     11.5
+    ],
+    [
+     7.0,
+     15.0
+    ]
+   ],
+   "whisper_min_no_speech_prob": 1.0
+  },
+  "S03": {
+   "file": "mmaudio/S03.wav",
+   "duration_s": 2.5,
+   "frames_24fps": 60,
+   "prompt": "a pen tapping on paper at a wooden table, a wooden chair creaks softly, quiet glassed-in sunroom",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.84
+  },
+  "S04": {
+   "file": "mmaudio/S04.wav",
+   "duration_s": 2.5,
+   "frames_24fps": 60,
+   "prompt": "quiet glassed-in sunroom, a wool blanket rustles faintly, a wooden deck chair creaks",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.88
+  },
+  "S05": {
+   "file": "mmaudio/S05.wav",
+   "duration_s": 4.0,
+   "frames_24fps": 96,
+   "prompt": "a wooden door opens at the end of a long room, slow footsteps on wooden floorboards, a wicker basket creaking",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.88
+  },
+  "S06": {
+   "file": "mmaudio/S06.wav",
+   "duration_s": 6.291667,
+   "frames_24fps": 151,
+   "prompt": "folded clean laundry set down on a wool blanket, cloth rustling, a wicker basket creaking, slow footsteps on floorboards",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.81
+  },
+  "S07": {
+   "file": "mmaudio/S07.wav",
+   "duration_s": 6.0,
+   "frames_24fps": 144,
+   "prompt": "folded linen set down on a wooden table, a wicker basket creaking, cloth rustling, a pen on paper",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.8
+  },
+  "S08": {
+   "file": "mmaudio/S08.wav",
+   "duration_s": 3.333333,
+   "frames_24fps": 80,
+   "prompt": "a starched cotton shirt rustling in hands, a wicker basket creaking, quiet sunroom",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.82
+  },
+  "S09": {
+   "file": "mmaudio/S09.wav",
+   "duration_s": 5.0,
+   "frames_24fps": 120,
+   "prompt": "cloth rustling, a wicker basket creaking, a few slow footsteps on a wooden floor, quiet room",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.83
+  },
+  "S10": {
+   "file": "mmaudio/S10.wav",
+   "duration_s": 8.0,
+   "frames_24fps": 192,
+   "prompt": "footsteps on a wooden floor, a sheet of paper pulled off a pin on the wall, paper rustling",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 1.0
+  },
+  "S11": {
+   "file": "mmaudio/S11.wav",
+   "duration_s": 2.166667,
+   "frames_24fps": 52,
+   "prompt": "a sheet of paper rustling in hands, quiet room",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.84
+  },
+  "S12": {
+   "file": "mmaudio/S12.wav",
+   "duration_s": 9.0,
+   "frames_24fps": 216,
+   "prompt": "quiet glassed-in sunroom, a wool blanket rustles faintly, a wooden deck chair creaks",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 4,
+   "cfg": 6.0,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "2 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     1.0,
+     9.0
+    ]
+   ],
+   "regenerated": "VAD speech > 0 at v1; 6 variants generated",
+   "selection": "least VAD speech, tie-break by highest Whisper no_speech_prob (non-mask preferred unless mask >= +0.3)",
+   "candidates": {
+    "seed42_cfg4.5": {
+     "vad_speech_s": 2.02,
+     "file": "alt/S12_v1_seed42_cfg4.5.wav",
+     "whisper_min_no_speech_prob": 0.06
+    },
+    "seed1_cfg4.5": {
+     "vad_speech_s": 1.82,
+     "file": "alt/S12_seed1_cfg4.5.wav",
+     "whisper_min_no_speech_prob": 0.19
+    },
+    "seed2_cfg4.5": {
+     "vad_speech_s": 1.02,
+     "file": "alt/S12_seed2_cfg4.5.wav",
+     "whisper_min_no_speech_prob": 0.24
+    },
+    "seed3_cfg6.0": {
+     "vad_speech_s": 1.89,
+     "file": "alt/S12_seed3_cfg6.0.wav",
+     "whisper_min_no_speech_prob": 0.21
+    },
+    "seed4_cfg6.0": {
+     "vad_speech_s": 0.0,
+     "file": "alt/S12_seed4_cfg6.0.wav",
+     "whisper_min_no_speech_prob": 0.58
+    },
+    "seed5_cfg4.5_maskclip": {
+     "vad_speech_s": 2.02,
+     "file": "alt/S12_seed5_cfg4.5_maskclip.wav",
+     "whisper_min_no_speech_prob": 0.46
+    },
+    "seed6_cfg6.0_maskclip": {
+     "vad_speech_s": 0.0,
+     "file": "alt/S12_seed6_cfg6.0_maskclip.wav",
+     "whisper_min_no_speech_prob": 0.84
+    }
+   },
+   "whisper_min_no_speech_prob": 0.58
+  }
+ },
+ "ambience": {
+  "galeria": {
+   "file": "ambiente/galeria.wav",
+   "duration_s": 70.0,
+   "mode": "MMAudio text-to-audio, single 70.0 s pass",
+   "prompt": "a quiet glassed-in sunroom high in snowy mountains, steady soft wind outside the windows, constant low room tone",
+   "negative": "speech, talking, voices, music, singing, footsteps, animals, birds, bells, loud sounds, thunder, rain",
+   "cfg": 4.5,
+   "steps": 25,
+   "seed": 31,
+   "candidates_metrics": {
+    "7": {
+     "p90_p10_db": 3.77,
+     "max_minus_median_db": 10.38,
+     "transients": 9,
+     "vad": 0.0,
+     "rms_dbfs": -27.6,
+     "gen_s": 15.3
+    },
+    "11": {
+     "p90_p10_db": 3.28,
+     "max_minus_median_db": 16.67,
+     "transients": 11,
+     "vad": 0.0,
+     "rms_dbfs": -30.2,
+     "gen_s": 13.9
+    },
+    "23": {
+     "p90_p10_db": 4.01,
+     "max_minus_median_db": 12.46,
+     "transients": 12,
+     "vad": 0.0,
+     "rms_dbfs": -24.6,
+     "gen_s": 14.0
+    },
+    "31": {
+     "p90_p10_db": 2.1,
+     "max_minus_median_db": 4.44,
+     "transients": 0,
+     "vad": 0.0,
+     "rms_dbfs": -17.7,
+     "gen_s": 14.2
+    },
+    "47": {
+     "p90_p10_db": 2.81,
+     "max_minus_median_db": 3.68,
+     "transients": 1,
+     "vad": 0.0,
+     "rms_dbfs": -23.6,
+     "gen_s": 14.3
+    }
+   },
+   "alts": [
+    "alt/ambiente/galeria_seed7.wav",
+    "alt/ambiente/galeria_seed11.wav",
+    "alt/ambiente/galeria_seed23.wav",
+    "alt/ambiente/galeria_seed31.wav",
+    "alt/ambiente/galeria_seed47.wav"
+   ]
+  }
+ },
+ "note": "Ambiente: el lecho de la galería del III-1 (mismo decorado)"
+}

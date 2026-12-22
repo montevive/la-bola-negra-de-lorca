@@ -1,0 +1,24 @@
+{
+ "dia": 8,
+ "fecha": "1936-07-21",
+ "fecha_larga": "martes 21 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "una noche de calor sin una gota de aire",
+ "presentes": [
+  "padre",
+  "madre",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

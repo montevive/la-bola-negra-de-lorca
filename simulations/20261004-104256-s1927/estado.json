@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "id": "20261004-104256-s1927",
+ "modelo": "claude-sonnet-5-5",
+ "semilla": 1927,
+ "dia": 16,
+ "fecha": "1936-07-29",
+ "dia_abierto": null,
+ "tipo_ayer": "trabajo",
+ "ayer": {
+  "resumen": "Volví a mirar la obra con el calor de mediodía y la releí entera, sin prisa. Quité lo poco que quedaba de más. En la alcoba, el balcón del final, que repetía el «no entra aire» del principio. En el Casino, el gobernador que se me había quedado, el piano del final y una réplica de don Sexifonte que repetía «fino» una vez de más; ajusté la de don Burgundórfero para que siguiera teniendo sentido. Con eso las dos escenas contaron como revisadas. Miré el estado y di la obra por terminada: La bola negra, Drama de costumbres actuales. Son unas cuatro mil doscientas palabras y no la alargo para igualar a las otras. No se la leí a padre. Anoté en el cuaderno que «Piedra oscura» se queda para los sonetos.",
+  "animo": "sereno",
+  "plan_manana": "Dejarla reposar. Volver a los sonetos del amor oscuro y, si el calor deja, a Los sueños de mi prima Aurelia. Escribir a Isabel."
+ },
+ "sucesos_recientes": {
+  "23": 7,
+  "10": 8,
+  "5": 9,
+  "4": 13
+ },
+ "contadores": {
+  "dias_con_escritura": 7,
+  "palabras_nuevas": 4209,
+  "dias_perdidos": 0
+ },
+ "coste": {
+  "usd": 1.888126,
+  "entrada": 2519,
+  "salida": 77498,
+  "cache_lectura": 2120989,
+  "cache_5m": 230422,
+  "cache_1h": 26963
+ },
+ "hash_prefijo": "fec3782402b33b35744ecd005e36a75b8a7fdfc20ec8419cd0f0b57a42440390",
+ "fin": {
+  "decision": "terminada",
+  "titulo": "La bola negra",
+  "subtitulo": "Drama de costumbres actuales",
+  "justificacion": "Tiene principio y fin: la carta del Casino, el vaso de agua, la reja, la partida, la calle y la corona sin nombre. Está leída entera a madre y a Concha y recortada a partir de lo que dijeron. Hoy he quitado lo último que repetía: el balcón final de la alcoba, el gobernador, el piano del Casino. Es corta, unas cuatro mil doscientas palabras, y no la alargo para igualar a las otras. Lo que dice la dice una vez y no explica nada. El título es el que entiende todo el mundo, y es lo que hace el Casino.",
+  "dia": 16
+ }
+}

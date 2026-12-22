@@ -1,0 +1,28 @@
+{
+ "dia": 67,
+ "fecha": "1936-09-18",
+ "fecha_larga": "viernes 18 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "días más templados y noches frescas",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Pasas la tarde al piano; te sale una canción vieja que no recordabas."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,30 @@
+{
+ "dia": 32,
+ "fecha": "1936-08-14",
+ "fecha_larga": "viernes 14 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Pasas la tarde al piano; te sale una canción vieja que no recordabas."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

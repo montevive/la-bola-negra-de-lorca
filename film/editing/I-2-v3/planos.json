@@ -1,0 +1,1003 @@
+[
+  {
+    "n": 1,
+    "camara": "general",
+    "inicio": 0.0,
+    "duracion": 6.333,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Adelante.",
+        "desde": 3.208
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S11-general-P01-v1-seedvr2.mp4",
+    "recorte": [
+      1.4167,
+      7.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 2,
+    "camara": "padre",
+    "inicio": 6.333,
+    "duracion": 1.333,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Siéntate.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S2-padre-P02-v1-seedvr2.mp4",
+    "recorte": [
+      2.9,
+      4.47
+    ]
+  },
+  {
+    "n": 3,
+    "camara": "carlos",
+    "inicio": 7.667,
+    "duracion": 1.5,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/A-carlos-P03-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.4,
+      2.4
+    ]
+  },
+  {
+    "n": 4,
+    "camara": "padre",
+    "inicio": 9.167,
+    "duracion": 6.333,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Ha vuelto la gotera del cuarto de la plancha.",
+        "desde": 4.208
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S3-padre-P04-v1-seedvr2.mp4",
+    "recorte": [
+      5.25,
+      8.04
+    ]
+  },
+  {
+    "n": 5,
+    "camara": "carlos",
+    "inicio": 15.5,
+    "duracion": 0.875,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No lo sabía.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/A-carlos-P05-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.38,
+      2.38
+    ]
+  },
+  {
+    "n": 6,
+    "camara": "padre",
+    "inicio": 16.375,
+    "duracion": 12.208,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Tú no subes nunca. Hay que mandar a alguien al tejado antes de que llueva. Las goteras no se arreglan desde abajo, con cubos. Se arreglan arriba.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S4-padre-P06-v1-seedvr2.mp4",
+    "recorte": [
+      0.9,
+      13.83
+    ]
+  },
+  {
+    "n": 7,
+    "camara": "carlos",
+    "inicio": 28.583,
+    "duracion": 0.917,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Sí, papá.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/A-carlos-P07-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.96,
+      3.28
+    ]
+  },
+  {
+    "n": 8,
+    "camara": "detalle-carta",
+    "inicio": 29.5,
+    "duracion": 0.583,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S18-carta-P08-v1-seedvr2.mp4",
+    "recorte": [
+      0.3,
+      4.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 9,
+    "camara": "padre",
+    "inicio": 30.083,
+    "duracion": 1.458,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Ha escrito el Casino.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S1-padre-P09-P13-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      1.63
+    ]
+  },
+  {
+    "n": 10,
+    "camara": "carlos",
+    "inicio": 31.542,
+    "duracion": 0.75,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Ya lo sé.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-P10-P14-P20-P22-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      1.81
+    ]
+  },
+  {
+    "n": 11,
+    "camara": "padre",
+    "inicio": 32.292,
+    "duracion": 5.208,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "La he leído una vez. No hace falta leerla dos. ¿Debes dinero?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S1-padre-P09-P13-v1-seedvr2.mp4",
+    "recorte": [
+      3.16,
+      8.06
+    ]
+  },
+  {
+    "n": 12,
+    "camara": "carlos-cerrado",
+    "inicio": 37.5,
+    "duracion": 0.5,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-cerrado-P12-P16-P18-b-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.45,
+      2.15
+    ]
+  },
+  {
+    "n": 13,
+    "camara": "padre",
+    "inicio": 38.0,
+    "duracion": 5.625,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Si se debe dinero, se dice. Se paga y se acabó.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S1-padre-P09-P13-v1-seedvr2.mp4",
+    "recorte": [
+      10.12,
+      15.04
+    ]
+  },
+  {
+    "n": 14,
+    "camara": "carlos",
+    "inicio": 43.625,
+    "duracion": 1.208,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No debo nada a nadie.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-P14-tramo-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.45,
+      2.25
+    ]
+  },
+  {
+    "n": 15,
+    "camara": "padre-cerrado",
+    "inicio": 44.833,
+    "duracion": 12.292,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "¿Alguna mujer?",
+        "desde": 0.0
+      },
+      {
+        "personaje": "Carlos",
+        "texto": "No.",
+        "desde": 1.083
+      },
+      {
+        "personaje": "Padre",
+        "texto": "No te pregunto quién. Una de las que no se nombran en la mesa. Eso a los veinte años se entiende, y en el Casino se entiende mejor que en ningún sitio.",
+        "desde": 1.583
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-padre-cerrado-P15-P17-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      12.69
+    ]
+  },
+  {
+    "n": 16,
+    "camara": "carlos-cerrado",
+    "inicio": 57.125,
+    "duracion": 1.167,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No hay ninguna mujer.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-cerrado-P12-P16-P18-b-anim-r5-seedvr2.mp4",
+    "recorte": [
+      3.52,
+      6.0
+    ]
+  },
+  {
+    "n": 17,
+    "camara": "padre-cerrado",
+    "inicio": 58.292,
+    "duracion": 0.792,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Ninguna.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-padre-cerrado-P15-P17-seedvr2.mp4",
+    "recorte": [
+      14.18,
+      15.05
+    ]
+  },
+  {
+    "n": 18,
+    "camara": "carlos-cerrado",
+    "inicio": 59.083,
+    "duracion": 3.417,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Ninguna.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-cerrado-P12-P16-P18-b-anim-r5-seedvr2.mp4",
+    "recorte": [
+      6.66,
+      9.0
+    ]
+  },
+  {
+    "n": 19,
+    "camara": "padre",
+    "inicio": 62.5,
+    "duracion": 8.167,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Ahora se habla mucho en los cafés. Un muchacho dice una cosa con dos copas y la oye quien no debe.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S5-padre-P19-P21-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      6.99
+    ]
+  },
+  {
+    "n": 20,
+    "camara": "carlos",
+    "inicio": 70.667,
+    "duracion": 1.833,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Yo no hablo en los cafés.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-P10-P14-P20-P22-anim-r5-seedvr2.mp4",
+    "recorte": [
+      6.73,
+      8.99
+    ]
+  },
+  {
+    "n": 21,
+    "camara": "padre",
+    "inicio": 72.5,
+    "duracion": 3.292,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "¿Has tenido palabras con algún hijo de socio?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S5-padre-P19-P21-v1-seedvr2.mp4",
+    "recorte": [
+      10.22,
+      13.04
+    ]
+  },
+  {
+    "n": 22,
+    "camara": "carlos",
+    "inicio": 75.792,
+    "duracion": 1.5,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No he tenido palabras con nadie.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-carlos-P10-P14-P20-P22-anim-r5-seedvr2.mp4",
+    "recorte": [
+      10.08,
+      12.05
+    ]
+  },
+  {
+    "n": 23,
+    "camara": "general",
+    "inicio": 77.292,
+    "duracion": 3.25,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S12-general-P23-v1-seedvr2.mp4",
+    "recorte": [
+      1.0833,
+      5.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 24,
+    "camara": "hacia-barometro",
+    "inicio": 80.542,
+    "duracion": 6.042,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Baja.",
+        "desde": 0.792
+      },
+      {
+        "personaje": "Carlos",
+        "texto": "¿No me pregunta usted por qué?",
+        "desde": 4.083
+      },
+      {
+        "personaje": "Padre",
+        "texto": "No.",
+        "desde": 5.458
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S13-baro-P24-v1-seedvr2.mp4",
+    "recorte": [
+      1.57,
+      7.79
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 25,
+    "camara": "general",
+    "inicio": 86.583,
+    "duracion": 2.25,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S14-general-P25-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      4.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 26,
+    "camara": "padre-de-pie",
+    "inicio": 88.833,
+    "duracion": 2.125,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Fernando y tu hermano te propusieron.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S6-padre-P26-P32-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      2.0
+    ]
+  },
+  {
+    "n": 27,
+    "camara": "carlos-de-pie",
+    "inicio": 90.958,
+    "duracion": 0.625,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Sí.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S20-carlos-pie-P27-P42-v1-seedvr2.mp4",
+    "recorte": [
+      0.19,
+      1.57
+    ]
+  },
+  {
+    "n": 28,
+    "camara": "padre-de-pie",
+    "inicio": 91.583,
+    "duracion": 6.458,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "José Manuel ha firmado. José Manuel ha hecho lo que tenía que hacer.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S6-padre-P26-P32-v1-seedvr2.mp4",
+    "recorte": [
+      3.24,
+      7.53
+    ]
+  },
+  {
+    "n": 29,
+    "camara": "carlos-de-pie",
+    "inicio": 98.042,
+    "duracion": 1.458,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "José Manuel sabe por qué.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S20-carlos-pie-P27-P42-v1-seedvr2.mp4",
+    "recorte": [
+      2.58,
+      4.81
+    ]
+  },
+  {
+    "n": 30,
+    "camara": "padre-de-pie",
+    "inicio": 99.5,
+    "duracion": 3.542,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Tu hermano sabe lo que tiene que saber un hombre que se casa en octubre.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S6-padre-P26-P32-v1-seedvr2.mp4",
+    "recorte": [
+      10.3,
+      14.03
+    ]
+  },
+  {
+    "n": 31,
+    "camara": "carlos-de-pie",
+    "inicio": 103.042,
+    "duracion": 1.208,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Y usted también lo sabe.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S20-carlos-pie-P27-P42-v1-seedvr2.mp4",
+    "recorte": [
+      4.9,
+      7.02
+    ]
+  },
+  {
+    "n": 32,
+    "camara": "padre-de-pie",
+    "inicio": 104.25,
+    "duracion": 5.375,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Yo sé que tu madre dijo en Navidad que tenías mal color, y no le hice caso.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S6-padre-P26-P32-v1-seedvr2.mp4",
+    "recorte": [
+      16.14,
+      21.04
+    ]
+  },
+  {
+    "n": 33,
+    "camara": "carlos-de-pie-cerrado",
+    "inicio": 109.625,
+    "duracion": 5.125,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No es eso, papá. Me han echado bola negra porque yo...",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/D-carlos-cerrado-P33-P40-anim-r5-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      3.9
+    ]
+  },
+  {
+    "n": 34,
+    "camara": "padre-de-pie-cerrado",
+    "inicio": 114.75,
+    "duracion": 3.333,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Tú estás enfermo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/D-padre-cerrado-P34-P41-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      3.7
+    ]
+  },
+  {
+    "n": 35,
+    "camara": "padre-de-pie",
+    "inicio": 118.083,
+    "duracion": 11.0,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Duermes poco. No comes. Te pasas las tardes en el diván mirando al techo; lo dice tu hermana. No tocas el piano. Eso tiene nombre y tiene médico.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S7-padre-P35-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      12.04
+    ]
+  },
+  {
+    "n": 36,
+    "camara": "carlos-de-pie-cerrado",
+    "inicio": 129.083,
+    "duracion": 1.292,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No estoy enfermo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/D-carlos-cerrado-P33-P40-anim-r5-seedvr2.mp4",
+    "recorte": [
+      5.92,
+      8.62
+    ]
+  },
+  {
+    "n": 37,
+    "camara": "padre-de-pie",
+    "inicio": 130.375,
+    "duracion": 15.625,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Don Andrés tiene una casa en la sierra, más arriba del ventorrillo. Allí suben los hijos de familia que tienen algo en el pecho. Aire, leche, nieve hasta mayo. No hay casino. No hay cafés. El lunes te sube José Manuel en el coche.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S8-padre-P37-P39-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      17.5
+    ]
+  },
+  {
+    "n": 38,
+    "camara": "carlos-de-pie",
+    "inicio": 146.0,
+    "duracion": 0.833,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "¿Y la carta?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S20-carlos-pie-P27-P42-v1-seedvr2.mp4",
+    "recorte": [
+      8.2,
+      9.78
+    ]
+  },
+  {
+    "n": 39,
+    "camara": "padre-de-pie",
+    "inicio": 146.833,
+    "duracion": 6.708,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "La carta es asunto mío. Mañana voy a ver a don Pancracio. Esto se vota otra vez.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S8-padre-P37-P39-v1-seedvr2.mp4",
+    "recorte": [
+      18.3,
+      24.6333
+    ]
+  },
+  {
+    "n": 40,
+    "camara": "carlos-de-pie-cerrado",
+    "inicio": 153.542,
+    "duracion": 3.208,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "¿Otra vez? ¿Para qué?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/D-carlos-cerrado-P33-P40-anim-r5-seedvr2.mp4",
+    "recorte": [
+      10.58,
+      13.36
+    ]
+  },
+  {
+    "n": 41,
+    "camara": "padre-de-pie-cerrado",
+    "inicio": 156.75,
+    "duracion": 3.167,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Para que vean que en esta casa no hay nada que esconder.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/D-padre-cerrado-P34-P41-seedvr2.mp4",
+    "recorte": [
+      3.51,
+      7.51
+    ]
+  },
+  {
+    "n": 42,
+    "camara": "carlos-de-pie",
+    "inicio": 159.917,
+    "duracion": 3.292,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S20-carlos-pie-P27-P42-v1-seedvr2.mp4",
+    "recorte": [
+      9.8,
+      13.3
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 43,
+    "camara": "padre-de-pie",
+    "inicio": 163.208,
+    "duracion": 1.333,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Siéntate.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S9-padre-P43-v2-seedvr2.mp4",
+    "recorte": [
+      1.92,
+      3.64
+    ]
+  },
+  {
+    "n": 44,
+    "camara": "general",
+    "inicio": 164.542,
+    "duracion": 5.917,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S15-general-P44-v1-seedvr2.mp4",
+    "recorte": [
+      2.7917,
+      7.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 45,
+    "camara": "hacia-puerta",
+    "inicio": 170.458,
+    "duracion": 1.667,
+    "replicas": [
+      {
+        "personaje": "Criado",
+        "texto": "Mande el señor.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S16-puerta-P45-P49-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      1.7
+    ]
+  },
+  {
+    "n": 46,
+    "camara": "padre-de-pie",
+    "inicio": 172.125,
+    "duracion": 4.917,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Que suba mañana el albañil al tejado. Hay una gotera.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S10-padre-P46-P48-v1-seedvr2.mp4",
+    "recorte": [
+      1.57,
+      6.5
+    ]
+  },
+  {
+    "n": 47,
+    "camara": "hacia-puerta",
+    "inicio": 177.042,
+    "duracion": 2.042,
+    "replicas": [
+      {
+        "personaje": "Criado",
+        "texto": "Sí, señor.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S16-puerta-P45-P49-v1-seedvr2.mp4",
+    "recorte": [
+      2.6,
+      4.6
+    ]
+  },
+  {
+    "n": 48,
+    "camara": "padre-de-pie",
+    "inicio": 179.083,
+    "duracion": 6.375,
+    "replicas": [
+      {
+        "personaje": "Padre",
+        "texto": "Y dígale a la señora que el señorito no baja a cenar. Que está malo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S10-padre-P46-P48-v1-seedvr2.mp4",
+    "recorte": [
+      8.67,
+      13.85
+    ]
+  },
+  {
+    "n": 49,
+    "camara": "hacia-puerta",
+    "inicio": 185.458,
+    "duracion": 3.833,
+    "replicas": [
+      {
+        "personaje": "Criado",
+        "texto": "Sí, señor.",
+        "desde": 1.792
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S16-puerta-P45-P49-v1-seedvr2.mp4",
+    "recorte": [
+      5.7,
+      9.6
+    ]
+  },
+  {
+    "n": 50,
+    "camara": "general",
+    "inicio": 189.292,
+    "duracion": 5.542,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S17-general-P50-v1-seedvr2.mp4",
+    "recorte": [
+      2.7083,
+      6.0
+    ],
+    "efectos": "nativos"
+  },
+  {
+    "n": 51,
+    "camara": "detalle-carta",
+    "inicio": 194.833,
+    "duracion": 5.0,
+    "replicas": [],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/S19-carta-P51-v1-seedvr2.mp4",
+    "recorte": [
+      0.0,
+      5.0
+    ],
+    "efectos": "nativos"
+  }
+]

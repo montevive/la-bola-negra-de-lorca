@@ -1,0 +1,22 @@
+{
+ "dia": 66,
+ "fecha": "1936-09-17",
+ "fecha_larga": "jueves 17 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "días más templados y noches frescas",
+ "presentes": [
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [
+  "Te escribe Adolfo Salazar desde Madrid con noticias de música y de teatro."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

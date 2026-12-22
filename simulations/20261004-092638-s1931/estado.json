@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "id": "20261004-092638-s1931",
+ "modelo": "claude-sonnet-5-5",
+ "semilla": 1931,
+ "dia": 278,
+ "fecha": "1937-04-17",
+ "dia_abierto": 279,
+ "tipo_ayer": "visitas",
+ "ayer": {
+  "resumen": "Sábado de casa llena, con mamá, Concha y los niños. La Sierra sigue nevada y los días son templados. Paseé, jugué con los niños y toqué un rato. Al anochecer tuve una hora tranquila y no toqué manuscrito, plan ni título. La obra está madura y es corta y seca, y no la relleno. Dejé una nota en el cuaderno.",
+  "animo": "sereno",
+  "plan_manana": "Pasear, oír, tocar. Si surge algo para la obra, anotarlo. Decidir sin prisa entre cerrarla corta o aparcarla."
+ },
+ "sucesos_recientes": {
+  "27": 269,
+  "2": 233,
+  "8": 264,
+  "13": 147,
+  "1": 104,
+  "25": 62,
+  "23": 126,
+  "29": 272,
+  "24": 36,
+  "17": 37,
+  "4": 218,
+  "16": 139,
+  "22": 182,
+  "0": 265,
+  "10": 241,
+  "21": 196,
+  "12": 222,
+  "5": 138,
+  "18": 207,
+  "9": 132,
+  "19": 221,
+  "15": 163,
+  "20": 256,
+  "26": 204,
+  "6": 261,
+  "14": 239,
+  "28": 249,
+  "7": 270
+ },
+ "contadores": {
+  "dias_con_escritura": 33,
+  "palabras_nuevas": 9135,
+  "dias_perdidos": 0
+ },
+ "coste": {
+  "usd": 14.503319,
+  "entrada": 45752,
+  "salida": 434147,
+  "cache_lectura": 21764219,
+  "cache_5m": 2243871,
+  "cache_1h": 26943
+ },
+ "hash_prefijo": "751e6b3d1eadae7edb9aebd255e8272c150bb1b3eb4b5f4ec018b6abb35990fe",
+ "fin": null
+}

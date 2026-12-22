@@ -1,0 +1,20 @@
+{
+ "dia": 162,
+ "fecha": "1936-12-22",
+ "fecha_larga": "martes 22 de diciembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "frío seco, con la Sierra Nevada blanca",
+ "presentes": [
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

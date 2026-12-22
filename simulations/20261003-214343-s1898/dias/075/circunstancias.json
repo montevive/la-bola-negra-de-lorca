@@ -1,0 +1,22 @@
+{
+ "dia": 75,
+ "fecha": "1936-09-26",
+ "fecha_larga": "sábado 26 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "mañanas de niebla en el río",
+ "presentes": [
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

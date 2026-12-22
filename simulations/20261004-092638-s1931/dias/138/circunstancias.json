@@ -1,0 +1,28 @@
+{
+ "dia": 138,
+ "fecha": "1936-11-28",
+ "fecha_larga": "sábado 28 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "un sol pálido y las hojas de los álamos en el suelo",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [
+  "Tu madre te cuenta la historia de una novia de su juventud que se quedó para vestir santos."
+ ],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

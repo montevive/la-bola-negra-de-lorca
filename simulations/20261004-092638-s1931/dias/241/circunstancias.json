@@ -1,0 +1,26 @@
+{
+ "dia": 241,
+ "fecha": "1937-03-11",
+ "fecha_larga": "jueves 11 de marzo de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "viento de marzo, que levanta polvo en los caminos",
+ "presentes": [
+  "manuel",
+  "ceron",
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón",
+  "Fernando Vílchez"
+ ],
+ "sucesos": [
+  "Sube a la Huerta un fotógrafo de un periódico de Madrid para hacerte un retrato."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,20 @@
+{
+ "dia": 184,
+ "fecha": "1937-01-13",
+ "fecha_larga": "miércoles 13 de enero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

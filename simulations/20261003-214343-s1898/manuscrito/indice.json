@@ -1,0 +1,1112 @@
+{
+ "seq": 92,
+ "piezas": [
+  {
+   "id": "personajes",
+   "acto": 0,
+   "cuadro": 1,
+   "orden": 0,
+   "titulo": "Personajes",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 1,
+     "palabras": 71,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    },
+    {
+     "n": 2,
+     "dia": 9,
+     "seq": 17,
+     "palabras": 73,
+     "cambio": 0.0139,
+     "clase": "escritura",
+     "nota": "Añadido el Camarero; el resto, intacto."
+    },
+    {
+     "n": 3,
+     "dia": 10,
+     "seq": 19,
+     "palabras": 77,
+     "cambio": 0.0267,
+     "clase": "revision",
+     "nota": "Añadidas las dos Carocas que hablan en el paseo."
+    },
+    {
+     "n": 4,
+     "dia": 13,
+     "seq": 30,
+     "palabras": 83,
+     "cambio": 0.0375,
+     "clase": "revision",
+     "nota": "Personajes del andén."
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "Gabinete de familia burguesa",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 2,
+     "palabras": 177,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    }
+   ]
+  },
+  {
+   "id": "a1-despacho",
+   "acto": 1,
+   "cuadro": 2,
+   "orden": 20,
+   "titulo": "Despacho del padre",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 5,
+     "seq": 3,
+     "palabras": 462,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Reescrito: la pieza de ayer no estaba en el manuscrito."
+    },
+    {
+     "n": 2,
+     "dia": 6,
+     "seq": 5,
+     "palabras": 476,
+     "cambio": 0.0171,
+     "clase": "revision",
+     "nota": "Carlos tropieza antes de decir la palabra (reparo de Concha: que no parezca el autor). Quito el telón: el acto sigue en el gabinete."
+    },
+    {
+     "n": 3,
+     "dia": 18,
+     "seq": 48,
+     "palabras": 469,
+     "cambio": 0.0074,
+     "clase": "revision",
+     "nota": "Quito el eco «eso pregunta usted / eso pregunto»: sobra."
+    },
+    {
+     "n": 4,
+     "dia": 20,
+     "seq": 54,
+     "palabras": 463,
+     "cambio": 0.0064,
+     "clase": "revision",
+     "nota": "Quito lo que explica de más a la hermana; ya lo dirán sus gestos."
+    },
+    {
+     "n": 5,
+     "dia": 33,
+     "seq": 70,
+     "palabras": 451,
+     "cambio": 0.0153,
+     "clase": "revision",
+     "nota": "Una llave menos."
+    }
+   ]
+  },
+  {
+   "id": "a1-naranjas",
+   "acto": 1,
+   "cuadro": 3,
+   "orden": 30,
+   "titulo": "El gabinete, al anochecer",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 6,
+     "seq": 6,
+     "palabras": 347,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Cierre del acto I: la hermana sabía y no lo dice; toca el piano para que la madre encuentre música. Responde al reparo de Concha sobre qué hace la hermana."
+    },
+    {
+     "n": 2,
+     "dia": 6,
+     "seq": 7,
+     "palabras": 343,
+     "cambio": 0.0087,
+     "clase": "revision",
+     "nota": "Quito el símil fácil."
+    },
+    {
+     "n": 3,
+     "dia": 7,
+     "seq": 8,
+     "palabras": 342,
+     "cambio": 0.019,
+     "clase": "revision",
+     "nota": "Quito la mitad de la naranja dicha por Carlos: era símbolo explicado."
+    },
+    {
+     "n": 4,
+     "dia": 18,
+     "seq": 45,
+     "palabras": 321,
+     "cambio": 0.0317,
+     "clase": "revision",
+     "nota": "Quito el aforismo de las puertas gruesas: lo fácil y bonito. Ella estaba en el pasillo y basta."
+    }
+   ]
+  },
+  {
+   "id": "a2-salon",
+   "acto": 2,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "El salón de socios",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 8,
+     "seq": 10,
+     "palabras": 938,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Salón de socios escrito de un tirón. El coro habla de calor, remolacha, un forastero, el tresillo; la palabra clave es \"simpático\". El botones y la bola que rueda. Cierra con el padre y Pancracio camino del almuerzo."
+    },
+    {
+     "n": 2,
+     "dia": 8,
+     "seq": 12,
+     "palabras": 919,
+     "cambio": 0.0145,
+     "clase": "revision",
+     "nota": "Tras leer a Manuel y Concha: quito relleno, aclaro quién mira."
+    },
+    {
+     "n": 3,
+     "dia": 10,
+     "seq": 22,
+     "palabras": 908,
+     "cambio": 0.006,
+     "clase": "revision",
+     "nota": "Quitado lo que explicaba (Cerón) y un «naturalmente» de más."
+    },
+    {
+     "n": 4,
+     "dia": 13,
+     "seq": 33,
+     "palabras": 882,
+     "cambio": 0.0145,
+     "clase": "revision",
+     "nota": "Leído a todos: el salón se alarga. Quitado Sexifonte sobre cómo se sienta y un \"naturalmente\". | mover el día 13: Entra la cena como primer cuadro del II."
+    },
+    {
+     "n": 5,
+     "dia": 13,
+     "seq": 41,
+     "palabras": 881,
+     "cambio": 0.0017,
+     "clase": "revision",
+     "nota": "Continuidad con el despacho."
+    },
+    {
+     "n": 6,
+     "dia": 18,
+     "seq": 46,
+     "palabras": 889,
+     "cambio": 0.0068,
+     "clase": "revision",
+     "nota": "Las cuartillas dicen primavera: el calor pasa a ser anormal, no estación."
+    },
+    {
+     "n": 7,
+     "dia": 33,
+     "seq": 68,
+     "palabras": 797,
+     "cambio": 0.0546,
+     "clase": "revision",
+     "nota": "Quitado Larache y el forastero. | mover el día 58: Hago sitio."
+    },
+    {
+     "n": 8,
+     "dia": 59,
+     "seq": 88,
+     "palabras": 778,
+     "cambio": 0.0121,
+     "clase": "revision",
+     "nota": "Aligero el Casino: sobraba una vuelta del calor (reparo del padre)."
+    }
+   ]
+  },
+  {
+   "id": "a2-almuerzo",
+   "acto": 2,
+   "cuadro": 4,
+   "orden": 10,
+   "titulo": "La mesa del rincón",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 9,
+     "seq": 13,
+     "palabras": 943,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Almuerzo del padre y Pancracio: pedir una cosa hablando de otra; Pancracio dice \"simpático\" al final; paga el padre."
+    },
+    {
+     "n": 2,
+     "dia": 9,
+     "seq": 14,
+     "palabras": 943,
+     "cambio": 0.0021,
+     "clase": "revision",
+     "nota": "Coherencia con la familia."
+    },
+    {
+     "n": 3,
+     "dia": 9,
+     "seq": 16,
+     "palabras": 939,
+     "cambio": 0.0043,
+     "clase": "revision",
+     "nota": "Menos puñalada: el padre no mira. | mover el día 13: Entra la cena como primer cuadro del II."
+    },
+    {
+     "n": 4,
+     "dia": 13,
+     "seq": 40,
+     "palabras": 937,
+     "cambio": 0.0032,
+     "clase": "revision",
+     "nota": "Continuidad: la carta llegó el día del despacho; el almuerzo es al día siguiente."
+    },
+    {
+     "n": 5,
+     "dia": 18,
+     "seq": 47,
+     "palabras": 938,
+     "cambio": 0.0027,
+     "clase": "revision",
+     "nota": "Quito «julio»: la obra es de primavera."
+    },
+    {
+     "n": 6,
+     "dia": 18,
+     "seq": 52,
+     "palabras": 865,
+     "cambio": 0.0405,
+     "clase": "revision",
+     "nota": "Concha: el almuerzo se alarga. Quito el pleito del sobrino y la leche de burra."
+    },
+    {
+     "n": 7,
+     "dia": 41,
+     "seq": 72,
+     "palabras": 801,
+     "cambio": 0.0408,
+     "clase": "revision",
+     "nota": "Quitado lo que repite la broma de la pepitoria y la de Remedios (reparo de Isabel). | mover el día 58: Hago sitio."
+    },
+    {
+     "n": 8,
+     "dia": 59,
+     "seq": 89,
+     "palabras": 776,
+     "cambio": 0.0159,
+     "clase": "revision",
+     "nota": "Recorto a don Pancracio (reparo de Manuel, Isabel y mío) y junto sus dos réplicas seguidas."
+    },
+    {
+     "n": 9,
+     "dia": 75,
+     "seq": 92,
+     "palabras": 716,
+     "cambio": 0.0402,
+     "clase": "revision",
+     "nota": "Quitar vueltas tras la lectura a madre e Isabel: el almuerzo se hacía largo."
+    }
+   ]
+  },
+  {
+   "id": "a2-calle",
+   "acto": 2,
+   "cuadro": 5,
+   "orden": 10,
+   "titulo": "El paseo",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 10,
+     "seq": 18,
+     "palabras": 893,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrita de un tirón tras un día de madurar. Cierra el acto II."
+    },
+    {
+     "n": 2,
+     "dia": 10,
+     "seq": 21,
+     "palabras": 865,
+     "cambio": 0.0228,
+     "clase": "revision",
+     "nota": "Tras leer: recortado el hielo y quitado el Spinoza de libro (Concha). | mover el día 13: Entra la cena como primer cuadro del II."
+    },
+    {
+     "n": 3,
+     "dia": 18,
+     "seq": 44,
+     "palabras": 860,
+     "cambio": 0.0087,
+     "clase": "revision",
+     "nota": "Fernando salió del Casino a mediodía: la jaqueca es de hoy. Enrique, menos explícito."
+    },
+    {
+     "n": 4,
+     "dia": 41,
+     "seq": 73,
+     "palabras": 771,
+     "cambio": 0.0607,
+     "clase": "revision",
+     "nota": "Recortado el matrimonio de Loja y las cerezas; Enrique ya no explica el libro. | mover el día 58: Hago sitio."
+    }
+   ]
+  },
+  {
+   "id": "a3-despacho",
+   "acto": 3,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "El despacho, ocho días después",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 11,
+     "seq": 23,
+     "palabras": 431,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Versión corta de a3-despacho, ~480 palabras, ya recortada."
+    },
+    {
+     "n": 2,
+     "dia": 18,
+     "seq": 49,
+     "palabras": 427,
+     "cambio": 0.014,
+     "clase": "revision",
+     "nota": "Quito la réplica que explicaba el sobre."
+    },
+    {
+     "n": 3,
+     "dia": 20,
+     "seq": 53,
+     "palabras": 427,
+     "cambio": 0.0047,
+     "clase": "revision",
+     "nota": "Quito la doble réplica seguida del padre."
+    },
+    {
+     "n": 4,
+     "dia": 22,
+     "seq": 59,
+     "palabras": 421,
+     "cambio": 0.0094,
+     "clase": "revision",
+     "nota": "Carlos no vio a los botones del Casino: el símil era un guiño mío para el público, no suyo. Fuera. Que la bola la recuerde quien la vio."
+    },
+    {
+     "n": 5,
+     "dia": 26,
+     "seq": 66,
+     "palabras": 418,
+     "cambio": 0.006,
+     "clase": "revision",
+     "nota": "Quito «aunque fueran malas»: Carlos explica de más."
+    },
+    {
+     "n": 6,
+     "dia": 33,
+     "seq": 69,
+     "palabras": 404,
+     "cambio": 0.0195,
+     "clase": "revision",
+     "nota": "Una llave menos."
+    }
+   ]
+  },
+  {
+   "id": "a3-gabinete",
+   "acto": 3,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "El gabinete, a las seis",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 12,
+     "seq": 24,
+     "palabras": 391,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Último cuadro. Escrito de un tirón; la madre bondadosa, sin saber, y la hermana sin contestar."
+    },
+    {
+     "n": 2,
+     "dia": 12,
+     "seq": 26,
+     "palabras": 374,
+     "cambio": 0.0248,
+     "clase": "revision",
+     "nota": "Quitado lo que explica (la pena) y el cajón, que repite el final del despacho. | mover el día 13: Entra el andén entre el despacho y el gabinete."
+    },
+    {
+     "n": 3,
+     "dia": 13,
+     "seq": 29,
+     "palabras": 374,
+     "cambio": 0.0027,
+     "clase": "revision",
+     "nota": "Cerrar paréntesis de acotación."
+    },
+    {
+     "n": 4,
+     "dia": 18,
+     "seq": 50,
+     "palabras": 375,
+     "cambio": 0.0067,
+     "clase": "revision",
+     "nota": "Ya no hay naranja entera: hay cáscaras."
+    },
+    {
+     "n": 5,
+     "dia": 45,
+     "seq": 76,
+     "palabras": 367,
+     "cambio": 0.0135,
+     "clase": "revision",
+     "nota": "Isabel: el vals ya cierra solo; quitada la luz que se apaga."
+    }
+   ]
+  },
+  {
+   "id": "a3-estacion",
+   "acto": 3,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "El andén",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 13,
+     "seq": 27,
+     "palabras": 544,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena nueva del III: el andén. Lorenzo, sin Enrique; el libro abierto; \"Es lo mismo que dan siempre\"; la postal."
+    },
+    {
+     "n": 2,
+     "dia": 13,
+     "seq": 32,
+     "palabras": 469,
+     "cambio": 0.0997,
+     "clase": "revision",
+     "nota": "Quitado lo que explicaba y las repeticiones (peseta, página, piedras). Queda: libro, postal, billete, \"que haya mar\"."
+    },
+    {
+     "n": 3,
+     "dia": 22,
+     "seq": 62,
+     "palabras": 462,
+     "cambio": 0.014,
+     "clase": "revision",
+     "nota": "Isabel: «Yo no sé si podría» explica. Que después del billete pagado sólo quede el silencio."
+    },
+    {
+     "n": 4,
+     "dia": 45,
+     "seq": 75,
+     "palabras": 441,
+     "cambio": 0.0233,
+     "clase": "revision",
+     "nota": "Isabel: la cara que mira hacia atrás subrayaba; quitada."
+    }
+   ]
+  },
+  {
+   "id": "a2-cena",
+   "acto": 2,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "La cena",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 13,
+     "seq": 34,
+     "palabras": 528,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena nueva: la cena que el padre prometió (\"esta noche cenamos todos\"). Madre, José Manuel, mariposa. | mover el día 13: Primer cuadro del II."
+    },
+    {
+     "n": 2,
+     "dia": 13,
+     "seq": 39,
+     "palabras": 519,
+     "cambio": 0.0124,
+     "clase": "revision",
+     "nota": "Remedios ya es la mujer de Pancracio; quitado el temblor, que decía de más."
+    },
+    {
+     "n": 3,
+     "dia": 13,
+     "seq": 43,
+     "palabras": 528,
+     "cambio": 0.0411,
+     "clase": "revision",
+     "nota": "Dada al hermano una sombra pequeña; recortado el nieto y la mirada a la mariposa."
+    },
+    {
+     "n": 4,
+     "dia": 22,
+     "seq": 63,
+     "palabras": 496,
+     "cambio": 0.0312,
+     "clase": "revision",
+     "nota": "Isabel: la insistencia de la madre se alarga. Con el nieto y el «Déjalo comer» basta."
+    },
+    {
+     "n": 5,
+     "dia": 26,
+     "seq": 65,
+     "palabras": 471,
+     "cambio": 0.0321,
+     "clase": "revision",
+     "nota": "Leída a mamá e Isabel: la madre aprieta de más con el nieto; fuera. Fuera también «parece que ha muerto alguien»."
+    }
+   ]
+  },
+  {
+   "id": "a2-noche",
+   "acto": 2,
+   "cuadro": 6,
+   "orden": 10,
+   "titulo": "El puente, de noche",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 21,
+     "seq": 55,
+     "palabras": 336,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena a solas, luna llena, corta, sin nombrar nada."
+    },
+    {
+     "n": 2,
+     "dia": 21,
+     "seq": 56,
+     "palabras": 326,
+     "cambio": 0.0151,
+     "clase": "revision",
+     "nota": "Limpiar errores y meta-acotación."
+    },
+    {
+     "n": 3,
+     "dia": 21,
+     "seq": 58,
+     "palabras": 311,
+     "cambio": 0.0267,
+     "clase": "revision",
+     "nota": "Quitar lo que subraya y una de las dos bellezas."
+    },
+    {
+     "n": 4,
+     "dia": 22,
+     "seq": 61,
+     "palabras": 299,
+     "cambio": 0.0197,
+     "clase": "revision",
+     "nota": "Isabel: al borde de lo sentimental. Fuera las ramas en la orilla; queda el agua que no tiene prisa. | mover el día 58: Hago sitio a una escena del hermano tras la cena."
+    },
+    {
+     "n": 5,
+     "dia": 59,
+     "seq": 87,
+     "palabras": 292,
+     "cambio": 0.0118,
+     "clase": "revision",
+     "nota": "Quito la frase bonita; el puente no debe ablandarse (Isabel)."
+    }
+   ]
+  },
+  {
+   "id": "a2-hermano",
+   "acto": 2,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "El cuarto de Carlos",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 58,
+     "seq": 81,
+     "palabras": 536,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena nueva: el hermano, bondadoso y brutal. Paga la 'cosa de esos' plantada en la cena. Sin nombrar."
+    },
+    {
+     "n": 2,
+     "dia": 58,
+     "seq": 83,
+     "palabras": 523,
+     "cambio": 0.0425,
+     "clase": "revision",
+     "nota": "Quitado lo que subraya. Queda el mosquito."
+    },
+    {
+     "n": 3,
+     "dia": 58,
+     "seq": 84,
+     "palabras": 527,
+     "cambio": 0.0057,
+     "clase": "revision",
+     "nota": "Final: no cierra el balcón."
+    },
+    {
+     "n": 4,
+     "dia": 59,
+     "seq": 86,
+     "palabras": 522,
+     "cambio": 0.0105,
+     "clase": "revision",
+     "nota": "Quito la explicación del miedo: se retrataba solo (reparo de Concha)."
+    }
+   ]
+  }
+ ],
+ "lecturas": [
+  {
+   "dia": 6,
+   "seq": 4,
+   "oyentes": [
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete": 1,
+    "a1-despacho": 1
+   }
+  },
+  {
+   "dia": 7,
+   "seq": 9,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-naranjas": 3
+   }
+  },
+  {
+   "dia": 8,
+   "seq": 11,
+   "oyentes": [
+    "manuel",
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-salon": 1
+   }
+  },
+  {
+   "dia": 9,
+   "seq": 15,
+   "oyentes": [
+    "madre",
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-almuerzo": 2
+   }
+  },
+  {
+   "dia": 10,
+   "seq": 20,
+   "oyentes": [
+    "concha",
+    "manuel",
+    "ceron"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-salon": 2,
+    "a2-almuerzo": 3,
+    "a2-calle": 1
+   }
+  },
+  {
+   "dia": 12,
+   "seq": 25,
+   "oyentes": [
+    "padre",
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-despacho": 1,
+    "a3-gabinete": 1
+   }
+  },
+  {
+   "dia": 13,
+   "seq": 31,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "manuel",
+    "vilchez"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-naranjas": 3,
+    "a2-salon": 3,
+    "a2-almuerzo": 3,
+    "a2-calle": 2,
+    "a3-despacho": 1,
+    "a3-estacion": 1,
+    "a3-gabinete": 3
+   }
+  },
+  {
+   "dia": 13,
+   "seq": 42,
+   "oyentes": [
+    "madre",
+    "concha",
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-cena": 2
+   }
+  },
+  {
+   "dia": 18,
+   "seq": 51,
+   "oyentes": [
+    "concha",
+    "manuel"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 3,
+    "a1-naranjas": 4,
+    "a2-cena": 3,
+    "a2-salon": 6,
+    "a2-almuerzo": 5,
+    "a2-calle": 3,
+    "a3-despacho": 2,
+    "a3-estacion": 2,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 21,
+   "seq": 57,
+   "oyentes": [
+    "concha",
+    "isabel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-noche": 2
+   }
+  },
+  {
+   "dia": 22,
+   "seq": 60,
+   "oyentes": [
+    "isabel"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-naranjas": 4,
+    "a2-cena": 3,
+    "a2-salon": 6,
+    "a2-almuerzo": 6,
+    "a2-calle": 3,
+    "a2-noche": 3,
+    "a3-despacho": 4,
+    "a3-estacion": 2,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 26,
+   "seq": 64,
+   "oyentes": [
+    "madre",
+    "isabel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-cena": 4,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 32,
+   "seq": 67,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "isabel",
+    "rapun"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-naranjas": 4,
+    "a2-cena": 5,
+    "a2-salon": 6,
+    "a2-almuerzo": 6,
+    "a2-calle": 3,
+    "a2-noche": 4,
+    "a3-despacho": 5,
+    "a3-estacion": 3,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 41,
+   "seq": 71,
+   "oyentes": [
+    "concha",
+    "isabel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-salon": 7,
+    "a2-almuerzo": 6,
+    "a2-calle": 3
+   }
+  },
+  {
+   "dia": 45,
+   "seq": 74,
+   "oyentes": [
+    "isabel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-despacho": 6,
+    "a3-estacion": 3,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 58,
+   "seq": 82,
+   "oyentes": [
+    "isabel",
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-cena": 5,
+    "a2-hermano": 1
+   }
+  },
+  {
+   "dia": 59,
+   "seq": 85,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "manuel",
+    "isabel"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 5,
+    "a1-naranjas": 4,
+    "a2-cena": 5,
+    "a2-hermano": 3,
+    "a2-salon": 7,
+    "a2-almuerzo": 7,
+    "a2-calle": 4,
+    "a2-noche": 4,
+    "a3-despacho": 6,
+    "a3-estacion": 4,
+    "a3-gabinete": 5
+   }
+  },
+  {
+   "dia": 66,
+   "seq": 90,
+   "oyentes": [
+    "vilchez",
+    "ruiz-carnero"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 5,
+    "a1-naranjas": 4,
+    "a2-cena": 5,
+    "a2-hermano": 4,
+    "a2-salon": 8,
+    "a2-almuerzo": 8,
+    "a2-calle": 4,
+    "a2-noche": 5,
+    "a3-despacho": 6,
+    "a3-estacion": 4,
+    "a3-gabinete": 5
+   }
+  },
+  {
+   "dia": 75,
+   "seq": 91,
+   "oyentes": [
+    "madre",
+    "isabel"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 5,
+    "a1-naranjas": 4,
+    "a2-cena": 5,
+    "a2-hermano": 4,
+    "a2-salon": 8,
+    "a2-almuerzo": 8,
+    "a2-calle": 4,
+    "a2-noche": 5,
+    "a3-despacho": 6,
+    "a3-estacion": 4,
+    "a3-gabinete": 5
+   }
+  }
+ ],
+ "planes": [
+  {
+   "n": 1,
+   "dia": 2,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 2,
+   "dia": 6,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 3,
+   "dia": 7,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 4,
+   "dia": 8,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 5,
+   "dia": 9,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 6,
+   "dia": 10,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 7,
+   "dia": 12,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 8,
+   "dia": 13,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  },
+  {
+   "n": 9,
+   "dia": 22,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  },
+  {
+   "n": 10,
+   "dia": 58,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  }
+ ]
+}

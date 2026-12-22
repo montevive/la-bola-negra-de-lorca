@@ -1,0 +1,52 @@
+= III.3 Galería                       decorado: galeria    luz: mucha-luz
+@ Enrique sentado tumbona-E · Lorenzo sentado silla-L · Anciana fuera puerta-casa · Esquiador primero fuera esqui-izq · Esquiador segundo fuera esqui-izq · Esquiador tercero fuera esqui-izq · cesto con Anciana · camisa-C con Anciana
+
+# La galería, como el primer día. Mucha luz. Tres tumbonas. En la tercera, la manta parda doblada encima de la lona. En la
+# pared, las tres hojas de temperatura. Detrás de los cristales, la ladera blanca hasta el cielo, lisa, sin una huella.
+# La cuerda de la ropa, vacía.
+# Enrique, tendido, con la manta hasta la barbilla. Lorenzo, sentado a la mesa, con la pluma en la mano. No escribe.
+[P1 general]
+& Enrique: postura tumbado
+& Lorenzo: gesto teclado 8
+~ 3
+# Fuera, voces y risas. Suben los Esquiadores con los esquíes al hombro y cruzan la ladera por donde se fue. Uno da con
+# los nudillos en el cristal y saluda. Siguen arriba. En la nieve quedan sus huellas.
+[P2 hacia-cristales]
+♪ risas
+> Esquiador primero: entrar esqui-izq; andar golpe-cristal; tocar golpe-cristal 0.8; salir esqui-der
+& +0.6 Esquiador segundo: entrar esqui-izq; salir esqui-der
+& +1.2 Esquiador tercero: entrar esqui-izq; salir esqui-der
+# Lorenzo levanta la mano. Enrique no.
+[P3 lorenzo]
+> Lorenzo: gesto mano-arriba 2
+[P4 enrique]
+~ 2
+# Entra la Anciana con el cesto apoyado en la cadera. Trae la ropa de la cuerda, todavía tiesa.
+[P5 anciana]
+> Anciana: entrar puerta-casa; andar ante-casa
+[P6 tumbonas]
+> Anciana: andar ante-hoja-E
+ANCIANA. La E.    > Anciana: tocar sobre-manta-E 1.2
+# Deja un montón sobre la manta de Enrique.
+[P7 general]
+> Anciana: andar ante-casa
+ANCIANA. La L.    > Anciana: tocar mesa 1.2
+# Deja otro en la mesa. En el cesto queda una camisa. La saca, busca el cuello y pasa el dedo gordo por la letra. Mira la
+# tercera tumbona. Se queda de pie con la camisa en la mano.
+[P8 anciana]
+> Anciana: gesto mirarse-manos 3
+[P9 tumbonas]
+> Anciana: mirar manta-C 3; quieto 2
+# Pausa larga.
+[P10 general]
+~ 3.5
+# Lorenzo deja la pluma. Se levanta, va a la pared y descuelga la tercera hoja. El lápiz se queda colgando del clavo, en
+# su cordel, y se mueve un poco. Lorenzo mira la hoja. La dobla despacio, en cuatro.
+[P11 hojas]
+> Lorenzo: levantarse; andar ante-hoja-C; coger hoja-C; gesto leer-periodico 2; gesto doblar-periodico 3
+[P12 hojas]
+LORENZO. No tiene más que una letra.
+[P13 enrique]
+ENRIQUE. *(Desde la tumbona, sin incorporarse.)* Se llama Carlos.
+~ 2.5
+# Telón.

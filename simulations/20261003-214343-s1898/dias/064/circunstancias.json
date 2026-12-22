@@ -1,0 +1,24 @@
+{
+ "dia": 64,
+ "fecha": "1936-09-15",
+ "fecha_larga": "martes 15 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "primeras lluvias de septiembre",
+ "presentes": [
+  "vilchez",
+  "rosales",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez",
+  "Luis Rosales",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

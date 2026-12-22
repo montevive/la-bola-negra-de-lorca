@@ -1,0 +1,26 @@
+{
+ "dia": 137,
+ "fecha": "1936-11-27",
+ "fecha_larga": "viernes 27 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "lluvia fría de noviembre",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

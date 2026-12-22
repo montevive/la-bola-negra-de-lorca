@@ -1,0 +1,108 @@
+[modelo]
+agente = "claude-sonnet-5-5"
+oyente = "claude-sonnet-5-5"
+# Effort on work ("trabajo") or streak ("racha") days, on all other days, and for listeners
+esfuerzo_trabajo = "high"
+esfuerzo_resto = "medium"
+esfuerzo_oyente = "low"
+max_tokens = 32000
+max_tokens_tope = 128000
+max_tokens_oyente = 4000
+fallback_servidor = true
+
+[limites]
+max_dias = 730
+max_pasos_dia = 25
+presupuesto_usd = 40.0
+max_lecturas_dia = 2
+max_palabras_pieza = 2500
+max_palabras_leer_obra = 3000
+max_palabras_ver_manuscrito = 6000
+max_palabras_entrada_cuaderno = 150
+max_palabras_plan = 1500
+max_resultados_busqueda = 20
+max_entradas_ver_cuaderno = 30
+entradas_cuaderno_en_dia = 8
+
+[simulacion]
+semilla = 1936
+fecha_inicio = 1936-07-14
+lugar = "Huerta de San Vicente"
+fragmento_intocable = true
+tipo_dia_inicial = "visitas"
+probabilidad_suceso = 0.3
+dias_sin_repetir_suceso = 10
+# Outside these months, the «calor» (heat) day type counts as «frío» (cold)
+meses_calor = [6, 7, 8, 9]
+
+# New words that fit in a day, by day type
+[cupos]
+trabajo = 1500
+racha = 3000
+visitas = 500
+fuera = 0
+abatimiento = 300
+calor = 700
+frio = 700
+
+[condiciones]
+# The length is the agent's choice: it is shown the target, but not held to it unless exigir_extension = true
+exigir_extension = false
+proporcion_palabras = 0.7
+cambio_minimo_revision = 0.03
+cambio_importante = 0.10
+dias_minimos = 15
+exigir_titulo = true
+exigir_lectura_completa = true
+exigir_sin_pendientes = true
+# It can set the play aside on any day; with true, only on the last one
+aparcar_solo_ultimo_dia = false
+
+# Probability of tomorrow's day type given today's (each row sums to 1)
+[markov.trabajo]
+trabajo = 0.40
+racha = 0.15
+visitas = 0.15
+fuera = 0.10
+abatimiento = 0.08
+calor = 0.12
+
+[markov.racha]
+trabajo = 0.20
+racha = 0.50
+visitas = 0.10
+fuera = 0.05
+abatimiento = 0.08
+calor = 0.07
+
+[markov.visitas]
+trabajo = 0.35
+racha = 0.05
+visitas = 0.30
+fuera = 0.15
+abatimiento = 0.05
+calor = 0.10
+
+[markov.fuera]
+trabajo = 0.35
+racha = 0.05
+visitas = 0.20
+fuera = 0.25
+abatimiento = 0.08
+calor = 0.07
+
+[markov.abatimiento]
+trabajo = 0.20
+racha = 0.10
+visitas = 0.15
+fuera = 0.10
+abatimiento = 0.35
+calor = 0.10
+
+[markov.calor]
+trabajo = 0.25
+racha = 0.10
+visitas = 0.15
+fuera = 0.10
+abatimiento = 0.10
+calor = 0.30

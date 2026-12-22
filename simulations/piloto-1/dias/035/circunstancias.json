@@ -1,0 +1,24 @@
+{
+ "dia": 35,
+ "fecha": "1936-08-17",
+ "fecha_larga": "lunes 17 de agosto de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Rafael vuelve a Madrid. Os despedís en la estación."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

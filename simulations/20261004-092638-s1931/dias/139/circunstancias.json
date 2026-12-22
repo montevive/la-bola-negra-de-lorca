@@ -1,0 +1,28 @@
+{
+ "dia": 139,
+ "fecha": "1936-11-29",
+ "fecha_larga": "domingo 29 de noviembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "niebla espesa en la Vega hasta mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "La criada canta mientras lava una copla que no conocías."
+ ],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

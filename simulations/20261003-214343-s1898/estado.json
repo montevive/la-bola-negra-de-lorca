@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "id": "20261003-214343-s1898",
+ "modelo": "claude-sonnet-5-5",
+ "semilla": 1898,
+ "dia": 80,
+ "fecha": "1936-10-01",
+ "dia_abierto": null,
+ "tipo_ayer": "fuera",
+ "ayer": {
+  "resumen": "Día lluvioso en Granada con Manuel, Vílchez y Rosales. Llegó el telegrama de Margarita desde México. Era el último día del verano y aparqué La bola negra, corta y seca (5.794 palabras), con su título y subtítulo, sin rellenar. No me la llevo a medias. Si algún día vuelve, que sea por la escena de la madre.",
+  "animo": "sereno",
+  "plan_manana": "Pensar la respuesta a Margarita y el viaje. La obra queda en reposo."
+ },
+ "sucesos_recientes": {
+  "23": 7,
+  "15": 59,
+  "20": 38,
+  "26": 21,
+  "25": 37,
+  "5": 77,
+  "19": 31,
+  "8": 32,
+  "13": 41,
+  "16": 43,
+  "7": 63,
+  "1": 74,
+  "18": 78
+ },
+ "contadores": {
+  "dias_con_escritura": 12,
+  "palabras_nuevas": 6700,
+  "dias_perdidos": 0
+ },
+ "coste": {
+  "usd": 6.155593,
+  "entrada": 15531,
+  "salida": 215732,
+  "cache_lectura": 8173181,
+  "cache_5m": 889914,
+  "cache_1h": 26946
+ },
+ "hash_prefijo": "56b9fad0ece752e3b8552a102aa948df80eb93df2d5bc591cc29b5fab26ee868",
+ "fin": {
+  "decision": "aparcada",
+  "titulo": "La bola negra",
+  "subtitulo": "Drama de costumbres actuales",
+  "justificacion": "Está limpia y sostenida, de despacho a vals sin error, pero corta: 5.794 palabras, lejos de la medida de mis dramas. No la relleno. Falta, si acaso, la escena de la madre y lo que sabe, y esa no ha llegado de verdad. La dejo aparcada, con su título, para que vuelva cuando llegue esa escena y no antes. Me voy a México con la compañía y no me llevo la obra a medias.",
+  "dia": 80
+ }
+}

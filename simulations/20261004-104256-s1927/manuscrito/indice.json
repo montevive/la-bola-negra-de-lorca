@@ -1,0 +1,420 @@
+{
+ "seq": 30,
+ "piezas": [
+  {
+   "id": "personajes",
+   "acto": 0,
+   "cuadro": 0,
+   "orden": 0,
+   "titulo": "Personajes",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 1,
+     "palabras": 71,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    },
+    {
+     "n": 2,
+     "dia": 2,
+     "seq": 4,
+     "palabras": 73,
+     "cambio": 0.0139,
+     "clase": "revision",
+     "nota": "Añado el Criado, que toca el timbre en el despacho."
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "Gabinete de familia burguesa",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 2,
+     "palabras": 177,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    }
+   ]
+  },
+  {
+   "id": "a1-despacho",
+   "acto": 1,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "Despacho del padre",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 2,
+     "seq": 3,
+     "palabras": 752,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena del despacho, escrita de un tirón. Seca, sin gritos; el padre pregunta «por qué» y no «qué has hecho». Pendiente: leerla a Concha, quitar lo que sobre."
+    },
+    {
+     "n": 2,
+     "dia": 2,
+     "seq": 6,
+     "palabras": 711,
+     "cambio": 0.0403,
+     "clase": "revision",
+     "nota": "Quito frases redondas de Carlos tras la lectura a Concha: demasiado ensayadas."
+    }
+   ]
+  },
+  {
+   "id": "a1-madre",
+   "acto": 1,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "El vaso de agua",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 4,
+     "seq": 7,
+     "palabras": 479,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena de la madre: la que ha mirado siempre y calla. Aparece el novio solo nombrado (Ricardo)."
+    },
+    {
+     "n": 2,
+     "dia": 15,
+     "seq": 23,
+     "palabras": 479,
+     "cambio": 0.0,
+     "clase": "revision",
+     "nota": "Revisión de lectura: sin cambio de texto; pieza releída y dada por buena."
+    },
+    {
+     "n": 3,
+     "dia": 15,
+     "seq": 26,
+     "palabras": 457,
+     "cambio": 0.0235,
+     "clase": "revision",
+     "nota": "Mamá: a la madre le sobran las frases que se sabe demasiado bien. Quitadas dos."
+    },
+    {
+     "n": 4,
+     "dia": 16,
+     "seq": 27,
+     "palabras": 449,
+     "cambio": 0.011,
+     "clase": "revision",
+     "nota": "Quitado el final del balcón: repetía el «no entra aire» del principio. Termina en el vaso."
+    }
+   ]
+  },
+  {
+   "id": "a1-hermana",
+   "acto": 1,
+   "cuadro": 4,
+   "orden": 10,
+   "titulo": "La reja",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 5,
+     "seq": 8,
+     "palabras": 398,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena de la hermana, más corta."
+    },
+    {
+     "n": 2,
+     "dia": 6,
+     "seq": 10,
+     "palabras": 372,
+     "cambio": 0.0494,
+     "clase": "revision",
+     "nota": "Leído a Concha. Quito 'qué asco de casa', el vaso y el emblema final; el papel queda sin romper."
+    }
+   ]
+  },
+  {
+   "id": "a2-casino",
+   "acto": 2,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "La partida",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 6,
+     "seq": 11,
+     "palabras": 879,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Casino la misma noche del acto I. Rodeos, nadie responsable, la bola es del Casino."
+    },
+    {
+     "n": 2,
+     "dia": 6,
+     "seq": 12,
+     "palabras": 865,
+     "cambio": 0.0138,
+     "clase": "revision",
+     "nota": "Quito el gag del jueves, confuso."
+    },
+    {
+     "n": 3,
+     "dia": 15,
+     "seq": 22,
+     "palabras": 862,
+     "cambio": 0.0029,
+     "clase": "revision",
+     "nota": "El 'no entra aire' ya está en la alcoba; no repetirlo."
+    },
+    {
+     "n": 4,
+     "dia": 16,
+     "seq": 28,
+     "palabras": 857,
+     "cambio": 0.0029,
+     "clase": "revision",
+     "nota": "Quitado el gobernador que quedaba: solo el violinista, como en el III."
+    },
+    {
+     "n": 5,
+     "dia": 16,
+     "seq": 29,
+     "palabras": 837,
+     "cambio": 0.013,
+     "clase": "revision",
+     "nota": "Quitado el piano final (efecto de más) y una réplica de don Sexifonte que repetía «fino» una vez de sobra."
+    },
+    {
+     "n": 6,
+     "dia": 16,
+     "seq": 30,
+     "palabras": 838,
+     "cambio": 0.0018,
+     "clase": "revision",
+     "nota": "Ajuste tras quitar la réplica de don Sexifonte."
+    }
+   ]
+  },
+  {
+   "id": "a2-calle",
+   "acto": 2,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "La calle",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 9,
+     "seq": 13,
+     "palabras": 602,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Calle escrita"
+    },
+    {
+     "n": 2,
+     "dia": 9,
+     "seq": 15,
+     "palabras": 564,
+     "cambio": 0.0515,
+     "clase": "revision",
+     "nota": "Quitado predicador y la blanca tras lectura."
+    }
+   ]
+  },
+  {
+   "id": "a3-casa",
+   "acto": 3,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "La corona",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 14,
+     "seq": 16,
+     "palabras": 1094,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Acto tercero de un tirón, con la nota del cuaderno; quitado lo que explicaba. Enrique con dieciocho años, como en la lista de personajes."
+    },
+    {
+     "n": 2,
+     "dia": 14,
+     "seq": 17,
+     "palabras": 1069,
+     "cambio": 0.0153,
+     "clase": "revision",
+     "nota": "Quitado lo que sobraba: el milagro, la frase redonda sobre la costumbre, el 'aunque no lo creáis'; aclarada la hora de la muerte."
+    },
+    {
+     "n": 3,
+     "dia": 14,
+     "seq": 19,
+     "palabras": 1035,
+     "cambio": 0.02,
+     "clase": "revision",
+     "nota": "Recortada la tirada de Carlos a la mitad y quitado 'Así se ve', por lo que dijo madre al oírlo."
+    },
+    {
+     "n": 4,
+     "dia": 14,
+     "seq": 20,
+     "palabras": 1037,
+     "cambio": 0.0039,
+     "clase": "revision",
+     "nota": "Dos claridades."
+    },
+    {
+     "n": 5,
+     "dia": 15,
+     "seq": 21,
+     "palabras": 1025,
+     "cambio": 0.0068,
+     "clase": "revision",
+     "nota": "Quitado lo que repite: el gobernador (queda solo el violinista, que ya sonó en el Casino) y la segunda campanada, que repetía el efecto del padre sin contar."
+    },
+    {
+     "n": 6,
+     "dia": 15,
+     "seq": 25,
+     "palabras": 1015,
+     "cambio": 0.0049,
+     "clase": "revision",
+     "nota": "Concha vio venir el trueno que no llega; queda solo en el despacho. El final termina en la lámpara."
+    }
+   ]
+  }
+ ],
+ "lecturas": [
+  {
+   "dia": 2,
+   "seq": 5,
+   "oyentes": [
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete": 1,
+    "a1-despacho": 1
+   }
+  },
+  {
+   "dia": 6,
+   "seq": 9,
+   "oyentes": [
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-madre": 1,
+    "a1-hermana": 1
+   }
+  },
+  {
+   "dia": 9,
+   "seq": 14,
+   "oyentes": [
+    "madre",
+    "ceron"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-calle": 1
+   }
+  },
+  {
+   "dia": 14,
+   "seq": 18,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-casa": 2
+   }
+  },
+  {
+   "dia": 15,
+   "seq": 24,
+   "oyentes": [
+    "madre",
+    "concha"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 2,
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-madre": 2,
+    "a1-hermana": 2,
+    "a2-casino": 3,
+    "a2-calle": 2,
+    "a3-casa": 5
+   }
+  }
+ ],
+ "planes": [
+  {
+   "n": 1,
+   "dia": 1,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 2,
+   "dia": 2,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 3,
+   "dia": 6,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 4,
+   "dia": 14,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 5,
+   "dia": 15,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  }
+ ]
+}

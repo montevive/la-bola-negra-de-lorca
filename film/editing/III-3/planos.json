@@ -1,0 +1,193 @@
+[
+ {
+  "n": 1,
+  "camara": "general",
+  "inicio": 0.0,
+  "duracion": 3.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/01-a.mp4"
+ },
+ {
+  "n": 2,
+  "camara": "hacia-cristales",
+  "inicio": 3.0,
+  "duracion": 20.125,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/02-b.mp4",
+  "recorte": [
+   0.0,
+   15.0
+  ]
+ },
+ {
+  "n": 3,
+  "camara": "lorenzo",
+  "inicio": 23.125,
+  "duracion": 2.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/03-c.mp4",
+  "recorte": [
+   0.5,
+   3.0
+  ]
+ },
+ {
+  "n": 4,
+  "camara": "enrique",
+  "inicio": 25.125,
+  "duracion": 2.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/04-b.mp4",
+  "recorte": [
+   0.0,
+   2.5
+  ]
+ },
+ {
+  "n": 5,
+  "camara": "anciana",
+  "inicio": 27.125,
+  "duracion": 1.417,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/05-h.mp4",
+  "recorte": [
+   0.0,
+   4.0
+  ]
+ },
+ {
+  "n": 6,
+  "camara": "tumbonas",
+  "inicio": 28.542,
+  "duracion": 6.542,
+  "replicas": [
+   {
+    "personaje": "Anciana",
+    "texto": "La E.",
+    "desde": 5.583
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/06-b.mp4",
+  "recorte": [
+   0.0,
+   6.3
+  ]
+ },
+ {
+  "n": 7,
+  "camara": "general",
+  "inicio": 35.083,
+  "duracion": 6.708,
+  "replicas": [
+   {
+    "personaje": "Anciana",
+    "texto": "La L.",
+    "desde": 5.833
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/07-c.mp4",
+  "recorte": [
+   0.0,
+   6.0
+  ]
+ },
+ {
+  "n": 8,
+  "camara": "anciana",
+  "inicio": 41.792,
+  "duracion": 3.333,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/08-b.mp4"
+ },
+ {
+  "n": 9,
+  "camara": "tumbonas",
+  "inicio": 45.125,
+  "duracion": 5.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/09-c.mp4"
+ },
+ {
+  "n": 10,
+  "camara": "general",
+  "inicio": 50.125,
+  "duracion": 3.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/10-b.mp4",
+  "fuera": true
+ },
+ {
+  "n": 11,
+  "camara": "hojas",
+  "inicio": 53.625,
+  "duracion": 8.792,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/11-e.mp4",
+  "recorte": [
+   0.0,
+   8.0
+  ]
+ },
+ {
+  "n": 12,
+  "camara": "hojas",
+  "inicio": 62.417,
+  "duracion": 1.667,
+  "replicas": [
+   {
+    "personaje": "Lorenzo",
+    "texto": "No tiene más que una letra.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/11-d.mp4",
+  "recorte": [
+   7.8,
+   10.0
+  ]
+ },
+ {
+  "n": 13,
+  "camara": "enrique",
+  "inicio": 64.083,
+  "duracion": 6.292,
+  "replicas": [
+   {
+    "personaje": "Enrique",
+    "texto": "Se llama Carlos.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/13-l.mp4",
+  "recorte": [
+   0.0,
+   9.0
+  ]
+ }
+]

@@ -1,0 +1,2843 @@
+{
+ "cuadro": "I-3",
+ "titulo": "I.3 Cuarto de la plancha",
+ "decorado": "plancha",
+ "luz": "noche",
+ "fps": 24,
+ "duracion": 146.875,
+ "personajes": {
+  "Madre": {
+   "color": "#9b6b8a",
+   "estatura": 1.62,
+   "figura": "normal",
+   "falda": true,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     -1.2,
+     0.9
+    ],
+    "angulo": -3.1416,
+    "sentado": false,
+    "marca": "ante-arca",
+    "asiento": null,
+    "suelo": 0.0
+   },
+   "modelo": "personas/madre.blend"
+  },
+  "Hermana": {
+   "color": "#8fae7a",
+   "estatura": 1.6,
+   "figura": "normal",
+   "falda": true,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     -0.4,
+     0.55
+    ],
+    "angulo": -3.1416,
+    "sentado": true,
+    "marca": "en-taburete",
+    "asiento": 0.45,
+    "suelo": 0.0
+   },
+   "modelo": "personas/hermana.blend"
+  },
+  "Carlos": {
+   "color": "#d9b75e",
+   "estatura": 1.76,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.2,
+     -1.3
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta",
+    "asiento": null,
+    "suelo": 0.0
+   },
+   "modelo": "personas/carlos.blend"
+  }
+ },
+ "objetos": {
+  "maleta": {
+   "pos": [
+    0.85,
+    -1.07,
+    0.64
+   ],
+   "con": null
+  },
+  "interruptor": {
+   "pos": [
+    -2.235,
+    -0.51,
+    1.31
+   ],
+   "con": null
+  },
+  "bufanda": {
+   "pos": [
+    -1.2,
+    1.5,
+    0.45
+   ],
+   "con": null
+  },
+  "bolas": {
+   "pos": [
+    -1.0,
+    1.45,
+    0.42
+   ],
+   "con": null
+  },
+  "tijeras": {
+   "pos": [
+    0.325,
+    0.575,
+    0.835
+   ],
+   "con": null
+  },
+  "camisa": {
+   "pos": [
+    1.075,
+    0.75,
+    0.845
+   ],
+   "con": null
+  },
+  "azahar": {
+   "pos": [
+    -0.725,
+    0.3,
+    0.03
+   ],
+   "con": null
+  },
+  "calcetines": {
+   "pos": [
+    -1.375,
+    1.475,
+    0.41
+   ],
+   "con": null
+  }
+ },
+ "planos": [
+  {
+   "n": 1,
+   "camara": "general",
+   "inicio": 0.0,
+   "linea": 9,
+   "fin": 4.375
+  },
+  {
+   "n": 2,
+   "camara": "madre",
+   "inicio": 4.375,
+   "linea": 13,
+   "fin": 6.458333333333333
+  },
+  {
+   "n": 3,
+   "camara": "hermana",
+   "inicio": 6.458333333333333,
+   "linea": 15,
+   "fin": 7.833333333333333
+  },
+  {
+   "n": 4,
+   "camara": "madre",
+   "inicio": 7.833333333333333,
+   "linea": 17,
+   "fin": 12.958333333333334
+  },
+  {
+   "n": 5,
+   "camara": "hermana-cerrado",
+   "inicio": 12.958333333333334,
+   "linea": 19,
+   "fin": 15.208333333333334
+  },
+  {
+   "n": 6,
+   "camara": "hacia-arca",
+   "inicio": 15.208333333333334,
+   "linea": 21,
+   "fin": 20.083333333333332
+  },
+  {
+   "n": 7,
+   "camara": "general",
+   "inicio": 20.083333333333332,
+   "linea": 24,
+   "fin": 23.666666666666668
+  },
+  {
+   "n": 8,
+   "camara": "madre",
+   "inicio": 23.666666666666668,
+   "linea": 28,
+   "fin": 26.375
+  },
+  {
+   "n": 9,
+   "camara": "hermana",
+   "inicio": 26.375,
+   "linea": 30,
+   "fin": 28.416666666666668
+  },
+  {
+   "n": 10,
+   "camara": "madre",
+   "inicio": 28.416666666666668,
+   "linea": 32,
+   "fin": 33.958333333333336
+  },
+  {
+   "n": 11,
+   "camara": "hermana",
+   "inicio": 33.958333333333336,
+   "linea": 34,
+   "fin": 35.125
+  },
+  {
+   "n": 12,
+   "camara": "madre",
+   "inicio": 35.125,
+   "linea": 36,
+   "fin": 44.083333333333336
+  },
+  {
+   "n": 13,
+   "camara": "hermana",
+   "inicio": 44.083333333333336,
+   "linea": 38,
+   "fin": 45.5
+  },
+  {
+   "n": 14,
+   "camara": "madre-cerrado",
+   "inicio": 45.5,
+   "linea": 40,
+   "fin": 49.375
+  },
+  {
+   "n": 15,
+   "camara": "hermana-cerrado",
+   "inicio": 49.375,
+   "linea": 43,
+   "fin": 56.291666666666664
+  },
+  {
+   "n": 16,
+   "camara": "madre",
+   "inicio": 56.291666666666664,
+   "linea": 47,
+   "fin": 58.166666666666664
+  },
+  {
+   "n": 17,
+   "camara": "general",
+   "inicio": 58.166666666666664,
+   "linea": 49,
+   "fin": 64.58333333333333
+  },
+  {
+   "n": 18,
+   "camara": "madre-cerrado",
+   "inicio": 64.58333333333333,
+   "linea": 51,
+   "fin": 68.83333333333333
+  },
+  {
+   "n": 19,
+   "camara": "hermana-cerrado",
+   "inicio": 68.83333333333333,
+   "linea": 53,
+   "fin": 70.58333333333333
+  },
+  {
+   "n": 20,
+   "camara": "madre",
+   "inicio": 70.58333333333333,
+   "linea": 55,
+   "fin": 76.66666666666667
+  },
+  {
+   "n": 21,
+   "camara": "hacia-arca",
+   "inicio": 76.66666666666667,
+   "linea": 59,
+   "fin": 82.58333333333333
+  },
+  {
+   "n": 22,
+   "camara": "hermana",
+   "inicio": 82.58333333333333,
+   "linea": 61,
+   "fin": 86.41666666666667
+  },
+  {
+   "n": 23,
+   "camara": "madre",
+   "inicio": 86.41666666666667,
+   "linea": 63,
+   "fin": 88.20833333333333
+  },
+  {
+   "n": 24,
+   "camara": "general",
+   "inicio": 88.20833333333333,
+   "linea": 66,
+   "fin": 93.33333333333333
+  },
+  {
+   "n": 25,
+   "camara": "hacia-techo",
+   "inicio": 93.33333333333333,
+   "linea": 69,
+   "fin": 94.70833333333333
+  },
+  {
+   "n": 26,
+   "camara": "madre",
+   "inicio": 94.70833333333333,
+   "linea": 71,
+   "fin": 99.29166666666667
+  },
+  {
+   "n": 27,
+   "camara": "general",
+   "inicio": 99.29166666666667,
+   "linea": 75,
+   "fin": 105.5
+  },
+  {
+   "n": 28,
+   "camara": "madre-cerrado",
+   "inicio": 105.5,
+   "linea": 80,
+   "fin": 108.125
+  },
+  {
+   "n": 29,
+   "camara": "hacia-maleta",
+   "inicio": 108.125,
+   "linea": 83,
+   "fin": 108.625
+  },
+  {
+   "n": 30,
+   "camara": "madre",
+   "inicio": 108.625,
+   "linea": 87,
+   "fin": 110.95833333333333
+  },
+  {
+   "n": 31,
+   "camara": "hacia-maleta",
+   "inicio": 110.95833333333333,
+   "linea": 92,
+   "fin": 120.83333333333333
+  },
+  {
+   "n": 32,
+   "camara": "hacia-puerta",
+   "inicio": 120.83333333333333,
+   "linea": 96,
+   "fin": 124.83333333333333
+  },
+  {
+   "n": 33,
+   "camara": "madre-cerrado",
+   "inicio": 124.83333333333333,
+   "linea": 99,
+   "fin": 129.58333333333334
+  },
+  {
+   "n": 34,
+   "camara": "hacia-puerta",
+   "inicio": 129.58333333333334,
+   "linea": 101,
+   "fin": 130.33333333333334
+  },
+  {
+   "n": 35,
+   "camara": "madre",
+   "inicio": 130.33333333333334,
+   "linea": 103,
+   "fin": 135.33333333333334
+  },
+  {
+   "n": 36,
+   "camara": "hacia-puerta",
+   "inicio": 135.33333333333334,
+   "linea": 107,
+   "fin": 138.04166666666666
+  },
+  {
+   "n": 37,
+   "camara": "general",
+   "inicio": 138.04166666666666,
+   "linea": 110,
+   "fin": 146.875
+  }
+ ],
+ "replicas": [
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Seis camisas de día.",
+   "inicio": 4.375,
+   "fin": 6.041666666666667,
+   "voces": [
+    {
+     "duracion": 1.67,
+     "oido": "Seis camisas de día.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Seis camisas de día.",
+     "audio": "voces/bcf5ec6016662a7be684.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 14
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Seis.",
+   "inicio": 6.458333333333333,
+   "fin": 7.416666666666667,
+   "voces": [
+    {
+     "duracion": 0.976,
+     "oido": "6",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 0.0,
+     "texto": "Seis.",
+     "audio": "voces/28ba0870dafc923102e5.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 16
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Dos de franela para dormir. Allí arriba refresca de noche hasta en junio.",
+   "inicio": 7.833333333333333,
+   "fin": 12.541666666666666,
+   "voces": [
+    {
+     "duracion": 4.724,
+     "oido": "Dos de franela para dormir. Allí arriba refresca de noche hasta en junio.",
+     "personaje": "Madre",
+     "recorte": 0.426,
+     "similitud": 1.0,
+     "texto": "Dos de franela para dormir. Allí arriba refresca de noche hasta en junio.",
+     "audio": "voces/fe59beea34439f9c7cb6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 18
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Hasta junio va a estar?",
+   "inicio": 12.958333333333334,
+   "fin": 14.833333333333334,
+   "voces": [
+    {
+     "duracion": 1.859,
+     "oido": "Hasta junio va a estar.",
+     "personaje": "Hermana",
+     "recorte": 0.531,
+     "similitud": 1.0,
+     "texto": "¿Hasta junio va a estar?",
+     "audio": "voces/4f2c3ba0a14c5c03340d.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 20
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Los jerseis. El gris y el de cuello alto. Abre la mano.",
+   "inicio": 15.208333333333334,
+   "fin": 19.666666666666668,
+   "voces": [
+    {
+     "duracion": 4.467,
+     "oido": "Los jerseys, el gris y el de cuello alto. Abre la mano.",
+     "personaje": "Madre",
+     "recorte": 0.103,
+     "similitud": 0.981,
+     "texto": "Los jerseis. El gris y el de cuello alto. Abre la mano.",
+     "audio": "voces/a1c58a39be4e4f466d4c.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 22
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Entre las camisas. Que no se vean desde arriba.",
+   "inicio": 23.666666666666668,
+   "fin": 26.0,
+   "voces": [
+    {
+     "duracion": 2.325,
+     "oido": "Entre las camisas, que no se vean desde arriba.",
+     "personaje": "Madre",
+     "recorte": 0.285,
+     "similitud": 1.0,
+     "texto": "Entre las camisas. Que no se vean desde arriba.",
+     "audio": "voces/bed6e21e84d6086a0b3d.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 29
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Si las va a llevar puestas.",
+   "inicio": 26.375,
+   "fin": 28.0,
+   "voces": [
+    {
+     "duracion": 1.627,
+     "oido": "¿Si las va a llevar puestas?",
+     "personaje": "Hermana",
+     "recorte": 0.161,
+     "similitud": 1.0,
+     "texto": "Si las va a llevar puestas.",
+     "audio": "voces/548e6295dcc392c4b36a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 31
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "La polilla entra igual. ¿Cuántas cintas llevas?",
+   "inicio": 28.416666666666668,
+   "fin": 33.541666666666664,
+   "voces": [
+    {
+     "duracion": 5.13,
+     "oido": "La polilla entra igual. ¿Cuántas cintas llevas?",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "La polilla entra igual. ¿Cuántas cintas llevas?",
+     "audio": "voces/0b2807ac5902eae2cabc.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 33
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Cuatro.",
+   "inicio": 33.958333333333336,
+   "fin": 34.75,
+   "voces": [
+    {
+     "duracion": 0.778,
+     "oido": "Cuatro.",
+     "personaje": "Hermana",
+     "recorte": 0.152,
+     "similitud": 1.0,
+     "texto": "Cuatro.",
+     "audio": "voces/9244715c443460192756.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 35
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Todas. Camisas, calzoncillos, pañuelos. Allí se lava todo junto, en un caldero, y luego cada uno coge lo suyo por la letra.",
+   "inicio": 35.125,
+   "fin": 43.666666666666664,
+   "voces": [
+    {
+     "duracion": 8.55,
+     "oido": "Todas, camisas, caldoncitos, pañuelos, ahí se lava todo junto en un caldero y luego cada uno coge lo suyo por la letra.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 0.965,
+     "texto": "Todas. Camisas, calzoncillos, pañuelos. Allí se lava todo junto, en un caldero, y luego cada uno coge lo suyo por la letra.",
+     "audio": "voces/274151f778f9fbca6963.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 37
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Como en el colegio.",
+   "inicio": 44.083333333333336,
+   "fin": 45.083333333333336,
+   "voces": [
+    {
+     "duracion": 1.007,
+     "oido": "Como en el colegio",
+     "personaje": "Hermana",
+     "recorte": 1.457,
+     "similitud": 1.0,
+     "texto": "Como en el colegio.",
+     "audio": "voces/9f17d5cd182ae6f72c8f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 39
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Con hilo rojo. El azul se va con la lejía.",
+   "inicio": 45.5,
+   "fin": 48.958333333333336,
+   "voces": [
+    {
+     "duracion": 3.47,
+     "oido": "Con hilo rojo. El azul se va con la lejía.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Con hilo rojo. El azul se va con la lejía.",
+     "audio": "voces/d70200b230b0845407d1.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 41
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Mamá. Lo del diván se lo dije yo a papá.",
+   "inicio": 51.375,
+   "fin": 55.875,
+   "voces": [
+    {
+     "duracion": 4.52,
+     "oido": "Mamá, lo del diván se lo dije yo a papá.",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Mamá. Lo del diván se lo dije yo a papá.",
+     "audio": "voces/d6babc865614a4bd94e5.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 46
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Pásame las tijeras.",
+   "inicio": 56.291666666666664,
+   "fin": 57.75,
+   "voces": [
+    {
+     "duracion": 1.47,
+     "oido": "Pásame las tijeras.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Pásame las tijeras.",
+     "audio": "voces/706a7d12892d4bff7d4f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 48
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Me preguntó qué hacía Carlos por las tardes. Yo le dije que miraba al techo. No sabía para qué me lo preguntaba.",
+   "inicio": 58.166666666666664,
+   "fin": 64.16666666666667,
+   "voces": [
+    {
+     "duracion": 6.012,
+     "oido": "Me preguntó qué hacía Carlos por las tardes. Yo le dije que miraba al techo. No sabía para qué me lo preguntaba.",
+     "personaje": "Hermana",
+     "recorte": 0.468,
+     "similitud": 1.0,
+     "texto": "Me preguntó qué hacía Carlos por las tardes. Yo le dije que miraba al techo. No sabía para qué me lo preguntaba.",
+     "audio": "voces/15a8b08d88366f1307c2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 50
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Este botón está flojo.",
+   "inicio": 64.58333333333333,
+   "fin": 68.45833333333333,
+   "voces": [
+    {
+     "duracion": 3.859,
+     "oido": "Este botón está flojo.",
+     "personaje": "Madre",
+     "recorte": 0.197,
+     "similitud": 1.0,
+     "texto": "Este botón está flojo.",
+     "audio": "voces/75c887e78487ba3f2936.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 52
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Mamá, ¿qué tiene Carlos?",
+   "inicio": 68.83333333333333,
+   "fin": 70.20833333333333,
+   "voces": [
+    {
+     "duracion": 1.356,
+     "oido": "Mamá, ¿qué tiene Carlos?",
+     "personaje": "Hermana",
+     "recorte": 0.479,
+     "similitud": 1.0,
+     "texto": "Mamá, ¿qué tiene Carlos?",
+     "audio": "voces/24c1d2436328ef7c679f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 54
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Frío. Siempre ha tenido los pies fríos. Los calcetines de lana están en el fondo, con lo de tu hermano.",
+   "inicio": 70.58333333333333,
+   "fin": 76.29166666666667,
+   "voces": [
+    {
+     "duracion": 5.69,
+     "oido": "Siempre ha tenido los pies fríos. Los calcetes de lama están en el fondo, con lo de tu hermano.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 0.953,
+     "texto": "Frío. Siempre ha tenido los pies fríos. Los calcetines de lana están en el fondo, con lo de tu hermano.",
+     "audio": "voces/2de03197e0dd1eef9828.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 56
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Las sábanas de José Manuel ya están marcadas.",
+   "inicio": 82.58333333333333,
+   "fin": 86.0,
+   "voces": [
+    {
+     "duracion": 3.413,
+     "oido": "Las sábanas de José Manuel ya están marcadas.",
+     "personaje": "Hermana",
+     "recorte": 0.137,
+     "similitud": 1.0,
+     "texto": "Las sábanas de José Manuel ya están marcadas.",
+     "audio": "voces/88177c80f11b3462c5b2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 62
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Desde Navidad.",
+   "inicio": 86.41666666666667,
+   "fin": 87.79166666666667,
+   "voces": [
+    {
+     "duracion": 1.39,
+     "oido": "¿Desde Navidad?",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Desde Navidad.",
+     "audio": "voces/b7eb7a68dc03c67bd5d7.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 64
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Ya no gotea?",
+   "inicio": 93.33333333333333,
+   "fin": 94.29166666666667,
+   "voces": [
+    {
+     "duracion": 0.961,
+     "oido": "¿Ya no gotea?",
+     "personaje": "Hermana",
+     "recorte": 1.989,
+     "similitud": 1.0,
+     "texto": "¿Ya no gotea?",
+     "audio": "voces/320d1375cbd9917f4d2b.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 70
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Subió el albañil el sábado. Cambió una teja.",
+   "inicio": 94.70833333333333,
+   "fin": 98.91666666666667,
+   "voces": [
+    {
+     "duracion": 4.19,
+     "oido": "Subió el albañil el sábado, cambió una teja.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Subió el albañil el sábado. Cambió una teja.",
+     "audio": "voces/94d76ce5b7cac446d06e.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 72
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Eso se deshace y mancha.",
+   "inicio": 105.5,
+   "fin": 107.70833333333333,
+   "voces": [
+    {
+     "duracion": 2.209,
+     "oido": "Eso se deshace y mancha.",
+     "personaje": "Madre",
+     "recorte": 0.121,
+     "similitud": 1.0,
+     "texto": "Eso se deshace y mancha.",
+     "audio": "voces/6495fa21be2c157d398f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 81
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Siéntate encima.",
+   "inicio": 108.625,
+   "fin": 110.54166666666667,
+   "voces": [
+    {
+     "duracion": 1.935,
+     "oido": "Siéntate encima.",
+     "personaje": "Madre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Siéntate encima.",
+     "audio": "voces/7875ba09bc107228957a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 88
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "La bufanda va arriba. Mañana te la pones al salir; en el puerto hace aire.",
+   "inicio": 124.83333333333333,
+   "fin": 129.16666666666666,
+   "voces": [
+    {
+     "duracion": 4.354,
+     "oido": "La bufanda va arriba, mañana te la pones al salir. En el puerto hace aire.",
+     "personaje": "Madre",
+     "recorte": 0.176,
+     "similitud": 1.0,
+     "texto": "La bufanda va arriba. Mañana te la pones al salir; en el puerto hace aire.",
+     "audio": "voces/e0cc003a037afee6b49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 100
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí, mamá.",
+   "inicio": 129.58333333333334,
+   "fin": 129.91666666666666,
+   "voces": [
+    {
+     "duracion": 0.35,
+     "oido": "Sí, mamá.",
+     "personaje": "Carlos",
+     "recorte": 0.162,
+     "similitud": 1.0,
+     "texto": "Sí, mamá.",
+     "audio": "voces/693c33fa641274565f4e.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 102
+  },
+  {
+   "personaje": "Madre",
+   "nombre": "MADRE",
+   "texto": "Acuéstate. Tu hermano quiere salir temprano.",
+   "inicio": 130.33333333333334,
+   "fin": 134.91666666666666,
+   "voces": [
+    {
+     "duracion": 4.604,
+     "oido": "Acuéstate, tu hermano quiere salir temprano.",
+     "personaje": "Madre",
+     "recorte": 0.106,
+     "similitud": 1.0,
+     "texto": "Acuéstate. Tu hermano quiere salir temprano.",
+     "audio": "voces/63850e2d2519d2c1fade.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 104
+  }
+ ],
+ "acciones": [
+  {
+   "persona": "Hermana",
+   "verbo": "postura",
+   "args": {
+    "gesto": "coser"
+   },
+   "nombres": {
+    "gesto": "coser"
+   },
+   "inicio": 0.0,
+   "fin": 0.4166666666666667,
+   "linea": 11,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "doblar-ropa"
+   },
+   "nombres": {
+    "gesto": "doblar-ropa"
+   },
+   "inicio": 0.0,
+   "fin": 2.0,
+   "linea": 12,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      -0.1082,
+      -0.15
+     ],
+     [
+      0.7,
+      0.05
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-mesa"
+   },
+   "inicio": 2.0,
+   "fin": 4.375,
+   "linea": 12,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 4.375,
+   "fin": 4.875,
+   "linea": 14,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "doblar-ropa"
+   },
+   "nombres": {
+    "gesto": "doblar-ropa"
+   },
+   "inicio": 4.375,
+   "fin": 6.875,
+   "linea": 14,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 4.375,
+   "fin": 6.041666666666667,
+   "linea": 14,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 6.458333333333333,
+   "fin": 7.416666666666667,
+   "linea": 16,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 7.833333333333333,
+   "fin": 8.333333333333334,
+   "linea": 18,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 7.833333333333333,
+   "fin": 12.541666666666666,
+   "linea": 18,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "doblar-ropa"
+   },
+   "nombres": {
+    "gesto": "doblar-ropa"
+   },
+   "inicio": 8.833333333333334,
+   "fin": 10.833333333333334,
+   "linea": 18,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 12.958333333333334,
+   "fin": 14.833333333333334,
+   "linea": 20,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 12.958333333333334,
+   "fin": 13.458333333333334,
+   "linea": 20,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 15.208333333333334,
+   "fin": 15.708333333333334,
+   "linea": 22,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.7,
+      0.05
+     ],
+     [
+      -0.1082,
+      -0.15
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -1.2,
+      0.9
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-arca"
+   },
+   "inicio": 15.208333333333334,
+   "fin": 17.583333333333332,
+   "linea": 22,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 15.208333333333334,
+   "fin": 19.666666666666668,
+   "linea": 22,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "coger",
+   "args": {
+    "objeto": "bolas",
+    "pos": [
+     -1.0,
+     1.45,
+     0.42
+    ]
+   },
+   "nombres": {
+    "objeto": "bolas"
+   },
+   "inicio": 17.583333333333332,
+   "fin": 18.791666666666668,
+   "linea": 22,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirarse-manos"
+   },
+   "nombres": {
+    "gesto": "mirarse-manos"
+   },
+   "inicio": 20.083333333333332,
+   "fin": 22.083333333333332,
+   "linea": 26,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      -0.1082,
+      -0.15
+     ],
+     [
+      0.7,
+      0.05
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-mesa"
+   },
+   "inicio": 20.083333333333332,
+   "fin": 22.458333333333332,
+   "linea": 25,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 22.458333333333332,
+   "fin": 23.666666666666668,
+   "linea": 27,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 23.666666666666668,
+   "fin": 24.166666666666668,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 23.666666666666668,
+   "fin": 26.0,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 26.375,
+   "fin": 28.0,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 26.375,
+   "fin": 26.875,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 28.416666666666668,
+   "fin": 28.916666666666668,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "bolas",
+    "pos": [
+     0.8,
+     0.8,
+     0.83
+    ]
+   },
+   "nombres": {
+    "objeto": "bolas",
+    "marca": "mesa"
+   },
+   "inicio": 28.416666666666668,
+   "fin": 29.625,
+   "linea": 33,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 28.416666666666668,
+   "fin": 33.541666666666664,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 33.958333333333336,
+   "fin": 34.75,
+   "linea": 35,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 33.958333333333336,
+   "fin": 34.458333333333336,
+   "linea": 35,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 35.125,
+   "fin": 35.625,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 35.125,
+   "fin": 43.666666666666664,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 44.083333333333336,
+   "fin": 45.083333333333336,
+   "linea": 39,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 44.083333333333336,
+   "fin": 44.583333333333336,
+   "linea": 39,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 45.5,
+   "fin": 46.0,
+   "linea": 41,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 45.5,
+   "fin": 48.958333333333336,
+   "linea": 41,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 51.375,
+   "fin": 55.875,
+   "linea": 46,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 51.375,
+   "fin": 51.875,
+   "linea": 46,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 56.291666666666664,
+   "fin": 56.791666666666664,
+   "linea": 48,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 56.291666666666664,
+   "fin": 57.75,
+   "linea": 48,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "postura",
+   "args": {
+    "gesto": "ninguna"
+   },
+   "nombres": {
+    "gesto": "ninguna"
+   },
+   "inicio": 58.166666666666664,
+   "fin": 58.583333333333336,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 58.166666666666664,
+   "fin": 64.16666666666667,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 58.166666666666664,
+   "fin": 58.666666666666664,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.45
+   },
+   "nombres": {},
+   "inicio": 58.583333333333336,
+   "fin": 59.583333333333336,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "coger",
+   "args": {
+    "objeto": "tijeras",
+    "pos": [
+     0.325,
+     0.575,
+     0.835
+    ]
+   },
+   "nombres": {
+    "objeto": "tijeras"
+   },
+   "inicio": 59.583333333333336,
+   "fin": 60.791666666666664,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "tijeras",
+    "pos": [
+     0.8,
+     0.8,
+     0.83
+    ]
+   },
+   "nombres": {
+    "objeto": "tijeras",
+    "marca": "mesa"
+   },
+   "inicio": 60.791666666666664,
+   "fin": 62.0,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -0.4,
+      0.55
+     ],
+     [
+      -0.4,
+      0.55
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "en-taburete"
+   },
+   "inicio": 62.0,
+   "fin": 62.5,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.45
+   },
+   "nombres": {},
+   "inicio": 62.5,
+   "fin": 63.5,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "postura",
+   "args": {
+    "gesto": "coser"
+   },
+   "nombres": {
+    "gesto": "coser"
+   },
+   "inicio": 63.5,
+   "fin": 63.916666666666664,
+   "linea": 50,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 64.58333333333333,
+   "fin": 65.08333333333333,
+   "linea": 52,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "coger",
+   "args": {
+    "objeto": "camisa",
+    "pos": [
+     1.075,
+     0.75,
+     0.845
+    ]
+   },
+   "nombres": {
+    "objeto": "camisa"
+   },
+   "inicio": 64.58333333333333,
+   "fin": 65.79166666666667,
+   "linea": 52,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 64.58333333333333,
+   "fin": 68.45833333333333,
+   "linea": 52,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirar-al-trasluz"
+   },
+   "nombres": {
+    "gesto": "mirar-al-trasluz"
+   },
+   "inicio": 65.79166666666667,
+   "fin": 68.79166666666667,
+   "linea": 52,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 68.83333333333333,
+   "fin": 70.20833333333333,
+   "linea": 54,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 68.83333333333333,
+   "fin": 69.33333333333333,
+   "linea": 54,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 70.58333333333333,
+   "fin": 71.08333333333333,
+   "linea": 56,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "camisa",
+    "pos": [
+     0.8,
+     0.8,
+     0.83
+    ]
+   },
+   "nombres": {
+    "objeto": "camisa",
+    "marca": "mesa"
+   },
+   "inicio": 70.58333333333333,
+   "fin": 71.79166666666667,
+   "linea": 56,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 70.58333333333333,
+   "fin": 76.29166666666667,
+   "linea": 56,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "postura",
+   "args": {
+    "gesto": "ninguna"
+   },
+   "nombres": {
+    "gesto": "ninguna"
+   },
+   "inicio": 76.66666666666667,
+   "fin": 77.08333333333333,
+   "linea": 60,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.45
+   },
+   "nombres": {},
+   "inicio": 77.08333333333333,
+   "fin": 78.08333333333333,
+   "linea": 60,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -0.4,
+      0.55
+     ],
+     [
+      -1.2,
+      0.9
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-arca"
+   },
+   "inicio": 78.08333333333333,
+   "fin": 78.875,
+   "linea": 60,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "coger",
+   "args": {
+    "objeto": "calcetines",
+    "pos": [
+     -1.375,
+     1.475,
+     0.41
+    ]
+   },
+   "nombres": {
+    "objeto": "calcetines"
+   },
+   "inicio": 78.875,
+   "fin": 80.08333333333333,
+   "linea": 60,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "cabeza-baja"
+   },
+   "nombres": {
+    "gesto": "cabeza-baja"
+   },
+   "inicio": 80.08333333333333,
+   "fin": 82.58333333333333,
+   "linea": 60,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 82.58333333333333,
+   "fin": 86.0,
+   "linea": 62,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 82.58333333333333,
+   "fin": 83.08333333333333,
+   "linea": 62,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 86.41666666666667,
+   "fin": 86.91666666666667,
+   "linea": 64,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 86.41666666666667,
+   "fin": 87.79166666666667,
+   "linea": 64,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      -0.1082,
+      -0.15
+     ],
+     [
+      0.15,
+      0.05
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-mesa"
+   },
+   "inicio": 88.20833333333333,
+   "fin": 90.125,
+   "linea": 68,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "calcetines",
+    "pos": [
+     0.8,
+     0.8,
+     0.83
+    ]
+   },
+   "nombres": {
+    "objeto": "calcetines",
+    "marca": "mesa"
+   },
+   "inicio": 90.125,
+   "fin": 91.33333333333333,
+   "linea": 68,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      1.2,
+      -0.2,
+      3.19
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "mancha"
+   },
+   "inicio": 91.33333333333333,
+   "fin": 93.33333333333333,
+   "linea": 68,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 93.33333333333333,
+   "fin": 94.29166666666667,
+   "linea": 70,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 93.33333333333333,
+   "fin": 93.83333333333333,
+   "linea": 70,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 94.70833333333333,
+   "fin": 95.20833333333333,
+   "linea": 72,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 94.70833333333333,
+   "fin": 98.91666666666667,
+   "linea": 72,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "coger",
+   "args": {
+    "objeto": "azahar",
+    "pos": [
+     -0.725,
+     0.3,
+     0.03
+    ]
+   },
+   "nombres": {
+    "objeto": "azahar"
+   },
+   "inicio": 99.29166666666667,
+   "fin": 100.5,
+   "linea": 77,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.7,
+      0.05
+     ],
+     [
+      0.71,
+      -0.0577
+     ],
+     [
+      0.6221,
+      -0.2698
+     ],
+     [
+      0.4698,
+      -0.4221
+     ],
+     [
+      0.2577,
+      -0.51
+     ],
+     [
+      0.0423,
+      -0.51
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -1.2,
+      0.9
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-arca"
+   },
+   "inicio": 99.29166666666667,
+   "fin": 102.0,
+   "linea": 76,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.1500000000148416,
+      0.050004040525613656
+     ],
+     [
+      0.85,
+      -0.45
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-maleta"
+   },
+   "inicio": 100.5,
+   "fin": 101.29166666666667,
+   "linea": 77,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "azahar",
+    "pos": [
+     0.85,
+     -1.07,
+     0.82
+    ]
+   },
+   "nombres": {
+    "objeto": "azahar",
+    "marca": "encima-maleta"
+   },
+   "inicio": 101.29166666666667,
+   "fin": 102.5,
+   "linea": 77,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "coger",
+   "args": {
+    "objeto": "bufanda",
+    "pos": [
+     -1.2,
+     1.5,
+     0.45
+    ]
+   },
+   "nombres": {
+    "objeto": "bufanda"
+   },
+   "inicio": 102.0,
+   "fin": 103.20833333333333,
+   "linea": 76,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "girarse",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    },
+    "angulo_inicial": -3.1416,
+    "angulo_final": 0.9884433806509134
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 103.20833333333333,
+   "fin": 104.0,
+   "linea": 78,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 105.5,
+   "fin": 106.0,
+   "linea": 81,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 105.5,
+   "fin": 107.70833333333333,
+   "linea": 81,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.85,
+      -0.45
+     ],
+     [
+      0.81,
+      -0.4318
+     ],
+     [
+      0.7,
+      0.05
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-mesa"
+   },
+   "inicio": 108.125,
+   "fin": 108.625,
+   "linea": 85,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.2,
+      0.9
+     ],
+     [
+      -0.85,
+      0.0082
+     ],
+     [
+      -0.6918,
+      -0.15
+     ],
+     [
+      0.85,
+      -0.45
+     ]
+    ],
+    "angulo_inicial": 0.9884433806509134,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-maleta"
+   },
+   "inicio": 108.125,
+   "fin": 110.625,
+   "linea": 86,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 108.625,
+   "fin": 109.125,
+   "linea": 88,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 108.625,
+   "fin": 110.54166666666667,
+   "linea": 88,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "bufanda",
+    "pos": [
+     0.85,
+     -1.07,
+     0.82
+    ]
+   },
+   "nombres": {
+    "objeto": "bufanda",
+    "marca": "encima-maleta"
+   },
+   "inicio": 110.625,
+   "fin": 111.83333333333333,
+   "linea": 86,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "quieto",
+   "args": {},
+   "nombres": {},
+   "inicio": 110.95833333333333,
+   "fin": 113.95833333333333,
+   "linea": 94,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.85,
+      -1.07,
+      0.64
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "maleta"
+   },
+   "inicio": 111.83333333333333,
+   "fin": 113.33333333333333,
+   "linea": 86,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.85,
+      -0.45
+     ],
+     [
+      0.4,
+      -0.45
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-correa"
+   },
+   "inicio": 113.33333333333333,
+   "fin": 113.83333333333333,
+   "linea": 93,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "apoyarse"
+   },
+   "nombres": {
+    "gesto": "apoyarse"
+   },
+   "inicio": 113.83333333333333,
+   "fin": 119.83333333333333,
+   "linea": 93,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.7,
+      0.05
+     ],
+     [
+      0.87,
+      -0.3796
+     ],
+     [
+      0.85,
+      -0.82
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "sobre-maleta"
+   },
+   "inicio": 113.95833333333333,
+   "fin": 114.79166666666667,
+   "linea": 94,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.8
+   },
+   "nombres": {},
+   "inicio": 114.79166666666667,
+   "fin": 115.79166666666667,
+   "linea": 94,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.2,
+      -1.3
+     ],
+     [
+      -1.2000000000067463,
+      -1.2999963267948966
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta"
+   },
+   "inicio": 120.83333333333333,
+   "fin": 121.75,
+   "linea": 98,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.2000000000067463,
+      -1.2999963267948966
+     ],
+     [
+      -1.85,
+      -1.3
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "en-la-puerta"
+   },
+   "inicio": 121.75,
+   "fin": 122.33333333333333,
+   "linea": 98,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.85,
+      -1.07,
+      0.64
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "maleta"
+   },
+   "inicio": 122.33333333333333,
+   "fin": 124.83333333333333,
+   "linea": 98,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 124.83333333333333,
+   "fin": 125.33333333333333,
+   "linea": 100,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 124.83333333333333,
+   "fin": 125.33333333333333,
+   "linea": 100,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 124.83333333333333,
+   "fin": 129.16666666666666,
+   "linea": 100,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 129.58333333333334,
+   "fin": 129.91666666666666,
+   "linea": 102,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 129.58333333333334,
+   "fin": 130.08333333333334,
+   "linea": 102,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 129.58333333333334,
+   "fin": 130.08333333333334,
+   "linea": 102,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 130.33333333333334,
+   "fin": 130.83333333333334,
+   "linea": 104,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Madre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Madre"
+   },
+   "inicio": 130.33333333333334,
+   "fin": 130.83333333333334,
+   "linea": 104,
+   "auto": true
+  },
+  {
+   "persona": "Madre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 130.33333333333334,
+   "fin": 134.91666666666666,
+   "linea": 104,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -1.85,
+      -1.3
+     ],
+     [
+      -2.2,
+      -1.3
+     ],
+     [
+      -3.199999999993254,
+      -1.3000036732051035
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 4.712392653589793
+   },
+   "nombres": {
+    "puerta": "puerta"
+   },
+   "inicio": 136.83333333333334,
+   "fin": 138.04166666666666,
+   "linea": 109,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.8
+   },
+   "nombres": {},
+   "inicio": 138.04166666666666,
+   "fin": 139.04166666666666,
+   "linea": 111,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "manos-en-la-cara"
+   },
+   "nombres": {
+    "gesto": "manos-en-la-cara"
+   },
+   "inicio": 138.04166666666666,
+   "fin": 141.54166666666666,
+   "linea": 112,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.4,
+      -0.45
+     ],
+     [
+      -1.85,
+      -0.51
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-interruptor"
+   },
+   "inicio": 141.54166666666666,
+   "fin": 143.58333333333334,
+   "linea": 113,
+   "auto": false
+  },
+  {
+   "persona": "Madre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.235,
+      -0.51,
+      1.31
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "interruptor"
+   },
+   "inicio": 143.58333333333334,
+   "fin": 144.375,
+   "linea": 113,
+   "auto": false
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "interruptor",
+   "inicio": 144.375,
+   "vol": 0.0,
+   "linea": 114
+  }
+ ],
+ "atrezo": [
+  {
+   "estado": "maleta-poca",
+   "inicio": 0.0,
+   "linea": 10
+  },
+  {
+   "estado": "maleta-media",
+   "inicio": 49.375,
+   "linea": 44
+  },
+  {
+   "estado": "maleta-llena",
+   "inicio": 88.20833333333333,
+   "linea": 67
+  },
+  {
+   "estado": "maleta-tapada",
+   "inicio": 111.83333333333333,
+   "linea": 84
+  },
+  {
+   "estado": "maleta-cerrada",
+   "inicio": 120.83333333333333,
+   "linea": 97
+  }
+ ],
+ "avisos": [
+  "I-3-plancha.txt:93: Madre sigue ocupado; su acción se retrasa 2.38 s",
+  "I-3-plancha.txt:113: Madre sigue ocupado; su acción se retrasa 2.50 s"
+ ]
+}

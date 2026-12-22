@@ -1,0 +1,30 @@
+{
+ "dia": 254,
+ "fecha": "1937-03-24",
+ "fecha_larga": "miércoles 24 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "primeros días templados: la Vega se pone verde",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "isabel",
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Fernando Vílchez"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

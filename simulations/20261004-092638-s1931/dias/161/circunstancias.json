@@ -1,0 +1,24 @@
+{
+ "dia": 161,
+ "fecha": "1936-12-21",
+ "fecha_larga": "lunes 21 de diciembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "frío seco, con la Sierra Nevada blanca",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

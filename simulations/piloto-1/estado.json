@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "id": "piloto-1",
+ "modelo": "claude-sonnet-5-5",
+ "semilla": 1936,
+ "dia": 80,
+ "fecha": "1936-10-01",
+ "dia_abierto": null,
+ "tipo_ayer": "racha",
+ "ayer": {
+  "resumen": "Último día del verano, con lluvia mansa y el telegrama de Margarita. Releí la obra entera: tiene el arco y los huesos, pero no la extensión ni la sociedad entera que le conté a Rivas, y no la voy a inflar. No la doy por terminada: la dejo aparcada con su título, La bola negra, y su subtítulo. Dejé el plan al día y una nota de decisión en el cuaderno, con lo que habrá que mirar cuando vuelva: el Casino, José Manuel y Lorenzo, y nada de coplas. Me llevo la copia en la maleta. Nadie dice quién echó la bola, y eso se queda como está.",
+  "animo": "sereno",
+  "plan_manana": "Contestar a Margarita, hablar con mis padres del viaje y preparar la maleta con las cuartillas de La bola negra. Piano esta noche."
+ },
+ "sucesos_recientes": {
+  "9": 59,
+  "25": 66,
+  "7": 6,
+  "12": 7,
+  "2": 10,
+  "3": 36,
+  "4": 15,
+  "28": 18,
+  "11": 20,
+  "29": 76,
+  "5": 45,
+  "18": 33,
+  "23": 74,
+  "13": 37,
+  "19": 48,
+  "8": 54,
+  "24": 61,
+  "1": 63,
+  "22": 68,
+  "26": 71,
+  "15": 73,
+  "16": 79
+ },
+ "contadores": {
+  "dias_con_escritura": 16,
+  "palabras_nuevas": 4270,
+  "dias_perdidos": 0
+ },
+ "coste": {
+  "usd": 5.819852,
+  "entrada": 19735,
+  "salida": 202973,
+  "cache_lectura": 7494743,
+  "cache_5m": 857567,
+  "cache_1h": 26946
+ },
+ "hash_prefijo": "56b9fad0ece752e3b8552a102aa948df80eb93df2d5bc591cc29b5fab26ee868",
+ "fin": {
+  "decision": "aparcada",
+  "titulo": "La bola negra",
+  "subtitulo": "Drama de costumbres actuales",
+  "justificacion": "Tiene arco y huesos: la carta, la corbata, el Casino donde nadie dice quién, el sol de la acera, «una cosa aburrida» y el vals que sale a las dos aceras. Pero son 3.657 palabras y la obra que quiero, la que enfrente a toda una sociedad con lo que hace con un hombre como Carlos, pide más de lo que ahora sé escribir sin inflar ni repetirme. Prefiero aparcarla bien puesta antes que acabarla a la fuerza. Me la llevo en la maleta y la dejo madurar.",
+  "dia": 80
+ }
+}

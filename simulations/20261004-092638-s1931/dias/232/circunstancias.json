@@ -1,0 +1,26 @@
+{
+ "dia": 232,
+ "fecha": "1937-03-02",
+ "fecha_larga": "martes 2 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "primeros días templados: la Vega se pone verde",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños"
+ ],
+ "sucesos": [
+  "Viene a comer un amigo de tu padre, terrateniente, que habla mal de los jornaleros y de la República."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

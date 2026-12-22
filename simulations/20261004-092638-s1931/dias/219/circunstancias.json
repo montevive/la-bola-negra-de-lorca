@@ -1,0 +1,28 @@
+{
+ "dia": 219,
+ "fecha": "1937-02-17",
+ "fecha_larga": "miércoles 17 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "los almendros en flor por los caminos de la Vega",
+ "presentes": [
+  "padre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Un periodista de Granada te pide una entrevista sobre tus proyectos."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

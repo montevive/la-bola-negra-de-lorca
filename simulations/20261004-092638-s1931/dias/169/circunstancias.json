@@ -1,0 +1,28 @@
+{
+ "dia": 169,
+ "fecha": "1936-12-29",
+ "fecha_larga": "martes 29 de diciembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "escarcha en los surcos al amanecer",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

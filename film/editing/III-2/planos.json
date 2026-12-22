@@ -1,0 +1,154 @@
+[
+ {
+  "n": 1,
+  "camara": "general",
+  "inicio": 0.0,
+  "duracion": 5.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/01-a.mp4",
+  "recorte": [
+   0.0,
+   5.5
+  ]
+ },
+ {
+  "n": 2,
+  "camara": "general",
+  "inicio": 5.5,
+  "duracion": 2.417,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/01-a.mp4",
+  "recorte": [
+   5.5,
+   7.917
+  ]
+ },
+ {
+  "n": 3,
+  "camara": "hacia-cuerda",
+  "inicio": 7.917,
+  "duracion": 10.833,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/03-b.mp4"
+ },
+ {
+  "n": 4,
+  "camara": "carlos-noche",
+  "inicio": 18.75,
+  "duracion": 5.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/04-a.mp4"
+ },
+ {
+  "n": 5,
+  "camara": "frase",
+  "inicio": 23.75,
+  "duracion": 11.167,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Porque soy homosexual.",
+    "desde": 6.458
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/05-a.mp4",
+  "recorte": [
+   0.0,
+   12.0
+  ]
+ },
+ {
+  "n": 6,
+  "camara": "hacia-ventanita",
+  "inicio": 34.917,
+  "duracion": 0.917,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/06-c.mp4",
+  "recorte": [
+   0.0,
+   3.2
+  ]
+ },
+ {
+  "n": 7,
+  "camara": "hacia-ventanita",
+  "inicio": 35.833,
+  "duracion": 0.875,
+  "replicas": [
+   {
+    "personaje": "Enrique",
+    "texto": "¿Qué dices?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/06-c.mp4",
+  "recorte": [
+   3.2,
+   4.4
+  ]
+ },
+ {
+  "n": 8,
+  "camara": "desde-ventanita",
+  "inicio": 36.708,
+  "duracion": 2.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/08-a.mp4"
+ },
+ {
+  "n": 9,
+  "camara": "hacia-ventanita",
+  "inicio": 38.708,
+  "duracion": 9.375,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/09-a.mp4"
+ },
+ {
+  "n": 10,
+  "camara": "carlos-noche",
+  "inicio": 48.083,
+  "duracion": 5.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/10-a.mp4"
+ },
+ {
+  "n": 11,
+  "camara": "hacia-ladera",
+  "inicio": 53.083,
+  "duracion": 11.708,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/11-a.mp4"
+ },
+ {
+  "n": 12,
+  "camara": "hacia-ladera",
+  "inicio": 64.792,
+  "duracion": 17.25,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/12-e.mp4"
+ }
+]

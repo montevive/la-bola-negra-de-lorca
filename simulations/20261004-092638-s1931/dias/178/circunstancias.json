@@ -1,0 +1,26 @@
+{
+ "dia": 178,
+ "fecha": "1937-01-07",
+ "fecha_larga": "jueves 7 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel",
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel",
+  "Fernando Vílchez"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

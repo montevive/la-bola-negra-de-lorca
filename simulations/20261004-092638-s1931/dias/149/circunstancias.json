@@ -1,0 +1,24 @@
+{
+ "dia": 149,
+ "fecha": "1936-12-09",
+ "fecha_larga": "miércoles 9 de diciembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un día gris de brasero",
+ "presentes": [
+  "ceron",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Luis Rosales"
+ ],
+ "sucesos": [
+  "Te encuentras en la calle de Elvira con un antiguo compañero del instituto, ahora abogado, muy pagado de sí mismo."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

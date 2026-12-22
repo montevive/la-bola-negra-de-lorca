@@ -1,0 +1,118 @@
+{
+ "modelo": {
+  "agente": "claude-sonnet-5-5",
+  "oyente": "claude-sonnet-5-5",
+  "esfuerzo_trabajo": "high",
+  "esfuerzo_resto": "medium",
+  "esfuerzo_oyente": "low",
+  "max_tokens": 32000,
+  "max_tokens_tope": 128000,
+  "max_tokens_oyente": 4000,
+  "fallback_servidor": true
+ },
+ "limites": {
+  "max_dias": 730,
+  "max_pasos_dia": 25,
+  "presupuesto_usd": 40.0,
+  "max_lecturas_dia": 2,
+  "max_palabras_pieza": 2500,
+  "max_palabras_leer_obra": 3000,
+  "max_palabras_ver_manuscrito": 6000,
+  "max_palabras_entrada_cuaderno": 150,
+  "max_palabras_plan": 1500,
+  "max_resultados_busqueda": 20,
+  "max_entradas_ver_cuaderno": 30,
+  "entradas_cuaderno_en_dia": 8
+ },
+ "simulacion": {
+  "semilla": 1931,
+  "fecha_inicio": "1936-07-14",
+  "lugar": "Huerta de San Vicente",
+  "fragmento_intocable": true,
+  "tipo_dia_inicial": "visitas",
+  "probabilidad_suceso": 0.3,
+  "dias_sin_repetir_suceso": 10,
+  "meses_calor": [
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "cupos": {
+  "trabajo": 1500,
+  "racha": 3000,
+  "visitas": 500,
+  "fuera": 0,
+  "abatimiento": 300,
+  "calor": 700,
+  "frio": 700
+ },
+ "condiciones": {
+  "proporcion_palabras": 0.7,
+  "cambio_minimo_revision": 0.03,
+  "cambio_importante": 0.1,
+  "dias_minimos": 15,
+  "exigir_titulo": true,
+  "exigir_lectura_completa": true,
+  "exigir_sin_pendientes": true
+ },
+ "markov": {
+  "trabajo": {
+   "trabajo": 0.4,
+   "racha": 0.15,
+   "visitas": 0.15,
+   "fuera": 0.1,
+   "abatimiento": 0.08,
+   "calor": 0.12
+  },
+  "racha": {
+   "trabajo": 0.2,
+   "racha": 0.5,
+   "visitas": 0.1,
+   "fuera": 0.05,
+   "abatimiento": 0.08,
+   "calor": 0.07
+  },
+  "visitas": {
+   "trabajo": 0.35,
+   "racha": 0.05,
+   "visitas": 0.3,
+   "fuera": 0.15,
+   "abatimiento": 0.05,
+   "calor": 0.1
+  },
+  "fuera": {
+   "trabajo": 0.35,
+   "racha": 0.05,
+   "visitas": 0.2,
+   "fuera": 0.25,
+   "abatimiento": 0.08,
+   "calor": 0.07
+  },
+  "abatimiento": {
+   "trabajo": 0.2,
+   "racha": 0.1,
+   "visitas": 0.15,
+   "fuera": 0.1,
+   "abatimiento": 0.35,
+   "calor": 0.1
+  },
+  "calor": {
+   "trabajo": 0.25,
+   "racha": 0.1,
+   "visitas": 0.15,
+   "fuera": 0.1,
+   "abatimiento": 0.1,
+   "calor": 0.3
+  }
+ },
+ "rutas": {
+  "datos": "<repo>",
+  "teatro": "<repo>/obras/teatro-completo",
+  "perfil": "<repo>/analisis/perfil-federico-garcia-lorca.md",
+  "perfil_ucronico": "<repo>/analisis/perfil-ucronico.md",
+  "fragmento": "<repo>/obras/teatro-completo/34-la-bola-negra.md",
+  "ejecuciones": "<repo>/ejecuciones"
+ }
+}

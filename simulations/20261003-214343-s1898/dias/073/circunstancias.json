@@ -1,0 +1,28 @@
+{
+ "dia": 73,
+ "fecha": "1936-09-24",
+ "fecha_larga": "jueves 24 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "primeras lluvias de septiembre",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón"
+ ],
+ "sucesos": [],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

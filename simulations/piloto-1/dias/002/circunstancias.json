@@ -1,0 +1,29 @@
+{
+ "dia": 2,
+ "fecha": "1936-07-15",
+ "fecha_larga": "miércoles 15 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños"
+ ],
+ "sucesos": [
+  "El Defensor de Granada anuncia en primera plana tu llegada: «El ilustre autor de Bodas de sangre se propone pasar una breve temporada con sus familiares». Sigues pensando en reunirte con Margarita Xirgu en México, pero no tienes prisa.",
+  "Un muchacho de la Vega que estudia en Madrid viene a pedirte que leas sus versos."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 35"
+ ]
+}

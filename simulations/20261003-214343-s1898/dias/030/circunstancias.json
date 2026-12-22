@@ -1,0 +1,24 @@
+{
+ "dia": 30,
+ "fecha": "1936-08-12",
+ "fecha_larga": "miércoles 12 de agosto de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "calor de agosto, la Vega amarilla y quieta",
+ "presentes": [
+  "ceron",
+  "ruiz-carnero",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

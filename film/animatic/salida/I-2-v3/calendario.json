@@ -1,0 +1,3265 @@
+{
+ "cuadro": "I-2",
+ "titulo": "I.2 Despacho",
+ "decorado": "despacho",
+ "luz": "tarde",
+ "fps": 24,
+ "duracion": 199.83333333333334,
+ "personajes": {
+  "Padre": {
+   "color": "#5a4632",
+   "estatura": 1.78,
+   "figura": "corpulento",
+   "falda": false,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     0.3,
+     0.6
+    ],
+    "angulo": 0.0,
+    "sentado": true,
+    "marca": "butaca-padre",
+    "asiento": 0.48,
+    "suelo": 0.0
+   }
+  },
+  "Carlos": {
+   "color": "#d9b75e",
+   "estatura": 1.76,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.55,
+     -1.7
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Criado": {
+   "color": "#6f7d8c",
+   "estatura": 1.7,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.55,
+     -1.7
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  }
+ },
+ "objetos": {
+  "barómetro": {
+   "pos": [
+    -2.48,
+    0.35,
+    1.45
+   ],
+   "con": null
+  },
+  "carta": {
+   "pos": [
+    0.3,
+    0.0,
+    0.82
+   ],
+   "con": null
+  },
+  "periódico": {
+   "pos": [
+    0.0,
+    0.02,
+    0.82
+   ],
+   "con": "Padre"
+  },
+  "timbre": {
+   "pos": [
+    -0.2,
+    0.32,
+    0.86
+   ],
+   "con": null
+  }
+ },
+ "planos": [
+  {
+   "n": 1,
+   "camara": "general",
+   "inicio": 0.0,
+   "linea": 8,
+   "fin": 6.333333333333333
+  },
+  {
+   "n": 2,
+   "camara": "padre",
+   "inicio": 6.333333333333333,
+   "linea": 17,
+   "fin": 7.666666666666667
+  },
+  {
+   "n": 3,
+   "camara": "carlos",
+   "inicio": 7.666666666666667,
+   "linea": 20,
+   "fin": 9.166666666666666
+  },
+  {
+   "n": 4,
+   "camara": "padre",
+   "inicio": 9.166666666666666,
+   "linea": 22,
+   "fin": 15.5
+  },
+  {
+   "n": 5,
+   "camara": "carlos",
+   "inicio": 15.5,
+   "linea": 26,
+   "fin": 16.375
+  },
+  {
+   "n": 6,
+   "camara": "padre",
+   "inicio": 16.375,
+   "linea": 28,
+   "fin": 28.583333333333332
+  },
+  {
+   "n": 7,
+   "camara": "carlos",
+   "inicio": 28.583333333333332,
+   "linea": 30,
+   "fin": 29.5
+  },
+  {
+   "n": 8,
+   "camara": "detalle-carta",
+   "inicio": 29.5,
+   "linea": 33,
+   "fin": 30.083333333333332
+  },
+  {
+   "n": 9,
+   "camara": "padre",
+   "inicio": 30.083333333333332,
+   "linea": 36,
+   "fin": 31.541666666666668
+  },
+  {
+   "n": 10,
+   "camara": "carlos",
+   "inicio": 31.541666666666668,
+   "linea": 38,
+   "fin": 32.291666666666664
+  },
+  {
+   "n": 11,
+   "camara": "padre",
+   "inicio": 32.291666666666664,
+   "linea": 40,
+   "fin": 37.5
+  },
+  {
+   "n": 12,
+   "camara": "carlos-cerrado",
+   "inicio": 37.5,
+   "linea": 42,
+   "fin": 38.0
+  },
+  {
+   "n": 13,
+   "camara": "padre",
+   "inicio": 38.0,
+   "linea": 44,
+   "fin": 43.625
+  },
+  {
+   "n": 14,
+   "camara": "carlos",
+   "inicio": 43.625,
+   "linea": 46,
+   "fin": 44.833333333333336
+  },
+  {
+   "n": 15,
+   "camara": "padre-cerrado",
+   "inicio": 44.833333333333336,
+   "linea": 48,
+   "fin": 57.125
+  },
+  {
+   "n": 16,
+   "camara": "carlos-cerrado",
+   "inicio": 57.125,
+   "linea": 52,
+   "fin": 58.291666666666664
+  },
+  {
+   "n": 17,
+   "camara": "padre-cerrado",
+   "inicio": 58.291666666666664,
+   "linea": 54,
+   "fin": 59.083333333333336
+  },
+  {
+   "n": 18,
+   "camara": "carlos-cerrado",
+   "inicio": 59.083333333333336,
+   "linea": 56,
+   "fin": 62.5
+  },
+  {
+   "n": 19,
+   "camara": "padre",
+   "inicio": 62.5,
+   "linea": 59,
+   "fin": 70.66666666666667
+  },
+  {
+   "n": 20,
+   "camara": "carlos",
+   "inicio": 70.66666666666667,
+   "linea": 61,
+   "fin": 72.5
+  },
+  {
+   "n": 21,
+   "camara": "padre",
+   "inicio": 72.5,
+   "linea": 63,
+   "fin": 75.79166666666667
+  },
+  {
+   "n": 22,
+   "camara": "carlos",
+   "inicio": 75.79166666666667,
+   "linea": 65,
+   "fin": 77.29166666666667
+  },
+  {
+   "n": 23,
+   "camara": "general",
+   "inicio": 77.29166666666667,
+   "linea": 68,
+   "fin": 80.54166666666667
+  },
+  {
+   "n": 24,
+   "camara": "hacia-barometro",
+   "inicio": 80.54166666666667,
+   "linea": 70,
+   "fin": 86.58333333333333
+  },
+  {
+   "n": 25,
+   "camara": "general",
+   "inicio": 86.58333333333333,
+   "linea": 80,
+   "fin": 88.83333333333333
+  },
+  {
+   "n": 26,
+   "camara": "padre-de-pie",
+   "inicio": 88.83333333333333,
+   "linea": 82,
+   "fin": 90.95833333333333
+  },
+  {
+   "n": 27,
+   "camara": "carlos-de-pie",
+   "inicio": 90.95833333333333,
+   "linea": 84,
+   "fin": 91.58333333333333
+  },
+  {
+   "n": 28,
+   "camara": "padre-de-pie",
+   "inicio": 91.58333333333333,
+   "linea": 86,
+   "fin": 98.04166666666667
+  },
+  {
+   "n": 29,
+   "camara": "carlos-de-pie",
+   "inicio": 98.04166666666667,
+   "linea": 88,
+   "fin": 99.5
+  },
+  {
+   "n": 30,
+   "camara": "padre-de-pie",
+   "inicio": 99.5,
+   "linea": 90,
+   "fin": 103.04166666666667
+  },
+  {
+   "n": 31,
+   "camara": "carlos-de-pie",
+   "inicio": 103.04166666666667,
+   "linea": 92,
+   "fin": 104.25
+  },
+  {
+   "n": 32,
+   "camara": "padre-de-pie",
+   "inicio": 104.25,
+   "linea": 94,
+   "fin": 109.625
+  },
+  {
+   "n": 33,
+   "camara": "carlos-de-pie-cerrado",
+   "inicio": 109.625,
+   "linea": 96,
+   "fin": 114.75
+  },
+  {
+   "n": 34,
+   "camara": "padre-de-pie-cerrado",
+   "inicio": 114.75,
+   "linea": 98,
+   "fin": 118.08333333333333
+  },
+  {
+   "n": 35,
+   "camara": "padre-de-pie",
+   "inicio": 118.08333333333333,
+   "linea": 101,
+   "fin": 129.08333333333334
+  },
+  {
+   "n": 36,
+   "camara": "carlos-de-pie-cerrado",
+   "inicio": 129.08333333333334,
+   "linea": 103,
+   "fin": 130.375
+  },
+  {
+   "n": 37,
+   "camara": "padre-de-pie",
+   "inicio": 130.375,
+   "linea": 105,
+   "fin": 146.0
+  },
+  {
+   "n": 38,
+   "camara": "carlos-de-pie",
+   "inicio": 146.0,
+   "linea": 107,
+   "fin": 146.83333333333334
+  },
+  {
+   "n": 39,
+   "camara": "padre-de-pie",
+   "inicio": 146.83333333333334,
+   "linea": 109,
+   "fin": 153.54166666666666
+  },
+  {
+   "n": 40,
+   "camara": "carlos-de-pie-cerrado",
+   "inicio": 153.54166666666666,
+   "linea": 111,
+   "fin": 156.75
+  },
+  {
+   "n": 41,
+   "camara": "padre-de-pie-cerrado",
+   "inicio": 156.75,
+   "linea": 113,
+   "fin": 159.91666666666666
+  },
+  {
+   "n": 42,
+   "camara": "carlos-de-pie",
+   "inicio": 159.91666666666666,
+   "linea": 116,
+   "fin": 163.20833333333334
+  },
+  {
+   "n": 43,
+   "camara": "padre-de-pie",
+   "inicio": 163.20833333333334,
+   "linea": 119,
+   "fin": 164.54166666666666
+  },
+  {
+   "n": 44,
+   "camara": "general",
+   "inicio": 164.54166666666666,
+   "linea": 123,
+   "fin": 170.45833333333334
+  },
+  {
+   "n": 45,
+   "camara": "hacia-puerta",
+   "inicio": 170.45833333333334,
+   "linea": 129,
+   "fin": 172.125
+  },
+  {
+   "n": 46,
+   "camara": "padre-de-pie",
+   "inicio": 172.125,
+   "linea": 131,
+   "fin": 177.04166666666666
+  },
+  {
+   "n": 47,
+   "camara": "hacia-puerta",
+   "inicio": 177.04166666666666,
+   "linea": 133,
+   "fin": 179.08333333333334
+  },
+  {
+   "n": 48,
+   "camara": "padre-de-pie",
+   "inicio": 179.08333333333334,
+   "linea": 135,
+   "fin": 185.45833333333334
+  },
+  {
+   "n": 49,
+   "camara": "hacia-puerta",
+   "inicio": 185.45833333333334,
+   "linea": 138,
+   "fin": 189.29166666666666
+  },
+  {
+   "n": 50,
+   "camara": "general",
+   "inicio": 189.29166666666666,
+   "linea": 144,
+   "fin": 194.83333333333334
+  },
+  {
+   "n": 51,
+   "camara": "detalle-carta",
+   "inicio": 194.83333333333334,
+   "linea": 148,
+   "fin": 199.83333333333334
+  }
+ ],
+ "replicas": [
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Adelante.",
+   "inicio": 3.2083333333333335,
+   "fin": 3.9583333333333335,
+   "voces": [
+    {
+     "duracion": 0.768,
+     "oido": "Adelante.",
+     "personaje": "Padre",
+     "recorte": 0.542,
+     "similitud": 1.0,
+     "texto": "Adelante.",
+     "audio": "voces/63a83a4e941224cd9f45.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 13
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Siéntate.",
+   "inicio": 6.333333333333333,
+   "fin": 7.25,
+   "voces": [
+    {
+     "duracion": 0.931,
+     "oido": "Siéntate.",
+     "personaje": "Padre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Siéntate.",
+     "audio": "voces/3c392c096b6e070b6c89.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 18
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Ha vuelto la gotera del cuarto de la plancha.",
+   "inicio": 13.375,
+   "fin": 15.083333333333334,
+   "voces": [
+    {
+     "duracion": 1.708,
+     "oido": "ha vuelto la gotera del cuarto de la plancha",
+     "personaje": "Padre",
+     "recorte": 0.453,
+     "similitud": 1.0,
+     "texto": "Ha vuelto la gotera del cuarto de la plancha.",
+     "audio": "voces/08647cc979fc570cbbb4.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 25
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No lo sabía.",
+   "inicio": 15.5,
+   "fin": 16.0,
+   "voces": [
+    {
+     "duracion": 0.49,
+     "oido": "No lo sabía.",
+     "personaje": "Carlos",
+     "recorte": 0.516,
+     "similitud": 1.0,
+     "texto": "No lo sabía.",
+     "audio": "voces/904e82467c9efb79ec5a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 27
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Tú no subes nunca. Hay que mandar a alguien al tejado antes de que llueva. Las goteras no se arreglan desde abajo, con cubos. Se arreglan arriba.",
+   "inicio": 16.375,
+   "fin": 28.166666666666668,
+   "voces": [
+    {
+     "duracion": 11.808,
+     "oido": "tú no subes nunca hay que mandar a alguien al tejado antes de que llueva las goteras no se arreglan desde abajo con cubos se arreglan arriba",
+     "personaje": "Padre",
+     "recorte": 0.49,
+     "similitud": 1.0,
+     "texto": "Tú no subes nunca. Hay que mandar a alguien al tejado antes de que llueva. Las goteras no se arreglan desde abajo, con cubos. Se arreglan arriba.",
+     "audio": "voces/b5c272bf96f5a3d4602f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 29
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí, papá.",
+   "inicio": 28.583333333333332,
+   "fin": 29.125,
+   "voces": [
+    {
+     "duracion": 0.536,
+     "oido": "Sí, papá.",
+     "personaje": "Carlos",
+     "recorte": 1.687,
+     "similitud": 1.0,
+     "texto": "Sí, papá.",
+     "audio": "voces/f74c2ceab4a5e62571a8.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 31
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Ha escrito el Casino.",
+   "inicio": 30.083333333333332,
+   "fin": 31.166666666666668,
+   "voces": [
+    {
+     "duracion": 1.068,
+     "oido": "Ha escrito el casino.",
+     "personaje": "Padre",
+     "recorte": 1.442,
+     "similitud": 1.0,
+     "texto": "Ha escrito el Casino.",
+     "audio": "voces/1ea329db84d30e30a989.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 37
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ya lo sé.",
+   "inicio": 31.541666666666668,
+   "fin": 31.875,
+   "voces": [
+    {
+     "duracion": 0.336,
+     "oido": "Ya lo sé.",
+     "personaje": "Carlos",
+     "recorte": 0.511,
+     "similitud": 1.0,
+     "texto": "Ya lo sé.",
+     "audio": "voces/0f2157de5afa9cd71fb3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 39
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "La he leído una vez. No hace falta leerla dos. ¿Debes dinero?",
+   "inicio": 32.291666666666664,
+   "fin": 37.125,
+   "voces": [
+    {
+     "duracion": 4.823,
+     "oido": "La he leído una vez. No hace falta leerla dos. ¿Debes dinero?",
+     "personaje": "Padre",
+     "recorte": 0.522,
+     "similitud": 1.0,
+     "texto": "La he leído una vez. No hace falta leerla dos. ¿Debes dinero?",
+     "audio": "voces/d8b4751b12c37dff0bf2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 41
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No.",
+   "inicio": 37.5,
+   "fin": 37.583333333333336,
+   "voces": [
+    {
+     "duracion": 0.101,
+     "oido": "No.",
+     "personaje": "Carlos",
+     "recorte": 1.469,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7ab9a2e07d5c886fb49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 43
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Si se debe dinero, se dice. Se paga y se acabó.",
+   "inicio": 38.0,
+   "fin": 43.25,
+   "voces": [
+    {
+     "duracion": 5.233,
+     "oido": "Si se debe dinero, se dice. Se paga y se acabó.",
+     "personaje": "Padre",
+     "recorte": 0.495,
+     "similitud": 1.0,
+     "texto": "Si se debe dinero, se dice. Se paga y se acabó.",
+     "audio": "voces/c62759692664118d7102.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 45
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No debo nada a nadie.",
+   "inicio": 43.625,
+   "fin": 44.416666666666664,
+   "voces": [
+    {
+     "duracion": 0.789,
+     "oido": "No debo nada a nadie.",
+     "personaje": "Carlos",
+     "recorte": 0.304,
+     "similitud": 1.0,
+     "texto": "No debo nada a nadie.",
+     "audio": "voces/c3fccb4c40c2aef4d52f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 47
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "¿Alguna mujer?",
+   "inicio": 44.833333333333336,
+   "fin": 45.5,
+   "voces": [
+    {
+     "duracion": 0.687,
+     "oido": "¿Alguna mujer?",
+     "personaje": "Padre",
+     "recorte": 0.503,
+     "similitud": 1.0,
+     "texto": "¿Alguna mujer?",
+     "audio": "voces/6cfc23a09e02250900e5.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 49
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No.",
+   "inicio": 45.916666666666664,
+   "fin": 46.0,
+   "voces": [
+    {
+     "duracion": 0.101,
+     "oido": "No.",
+     "personaje": "Carlos",
+     "recorte": 1.469,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7ab9a2e07d5c886fb49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 50
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "No te pregunto quién. Una de las que no se nombran en la mesa. Eso a los veinte años se entiende, y en el Casino se entiende mejor que en ningún sitio.",
+   "inicio": 46.416666666666664,
+   "fin": 56.75,
+   "voces": [
+    {
+     "duracion": 10.315,
+     "oido": "No te pregunto quién, una de las que no se nombran en la mesa. Eso a los 20 años se entiende y en el casino se entiende mejor que en ningún sitio.",
+     "personaje": "Padre",
+     "recorte": 0.526,
+     "similitud": 0.972,
+     "texto": "No te pregunto quién. Una de las que no se nombran en la mesa. Eso a los veinte años se entiende, y en el Casino se entiende mejor que en ningún sitio.",
+     "audio": "voces/a80e4e1a0212cbc49a1e.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 51
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No hay ninguna mujer.",
+   "inicio": 57.125,
+   "fin": 57.916666666666664,
+   "voces": [
+    {
+     "duracion": 0.787,
+     "oido": "No hay ninguna mujer.",
+     "personaje": "Carlos",
+     "recorte": 0.499,
+     "similitud": 1.0,
+     "texto": "No hay ninguna mujer.",
+     "audio": "voces/1da0e6b60d8c6485b030.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 53
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Ninguna.",
+   "inicio": 58.291666666666664,
+   "fin": 58.666666666666664,
+   "voces": [
+    {
+     "duracion": 0.389,
+     "oido": "Ninguna.",
+     "personaje": "Padre",
+     "recorte": 0.502,
+     "similitud": 1.0,
+     "texto": "Ninguna.",
+     "audio": "voces/e144b5407e58a5da0376.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 55
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ninguna.",
+   "inicio": 59.083333333333336,
+   "fin": 60.583333333333336,
+   "voces": [
+    {
+     "duracion": 1.516,
+     "oido": "Ninguna.",
+     "personaje": "Carlos",
+     "recorte": 0.194,
+     "similitud": 1.0,
+     "texto": "Ninguna.",
+     "audio": "voces/566211978d8ee35383a7.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 57
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Ahora se habla mucho en los cafés. Un muchacho dice una cosa con dos copas y la oye quien no debe.",
+   "inicio": 62.5,
+   "fin": 70.25,
+   "voces": [
+    {
+     "duracion": 7.752,
+     "oido": "Ahora se habla mucho en los cafés. Un muchacho dice una cosa con dos copas y la oye quien no debe.",
+     "personaje": "Padre",
+     "recorte": 0.528,
+     "similitud": 1.0,
+     "texto": "Ahora se habla mucho en los cafés. Un muchacho dice una cosa con dos copas y la oye quien no debe.",
+     "audio": "voces/028b5b75f1ec50204d78.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 60
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Yo no hablo en los cafés.",
+   "inicio": 70.66666666666667,
+   "fin": 72.125,
+   "voces": [
+    {
+     "duracion": 1.443,
+     "oido": "Yo no hablo en los cafés.",
+     "personaje": "Carlos",
+     "recorte": 0.467,
+     "similitud": 1.0,
+     "texto": "Yo no hablo en los cafés.",
+     "audio": "voces/5c2c5bae5e4cd207a091.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 62
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "¿Has tenido palabras con algún hijo de socio?",
+   "inicio": 72.5,
+   "fin": 75.375,
+   "voces": [
+    {
+     "duracion": 2.889,
+     "oido": "¿Has tenido palabras con algún hijo de socio?",
+     "personaje": "Padre",
+     "recorte": 0.163,
+     "similitud": 1.0,
+     "texto": "¿Has tenido palabras con algún hijo de socio?",
+     "audio": "voces/25b438be062a6361b9f0.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 64
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No he tenido palabras con nadie.",
+   "inicio": 75.79166666666667,
+   "fin": 76.91666666666667,
+   "voces": [
+    {
+     "duracion": 1.119,
+     "oido": "No he tenido palabras con nadie.",
+     "personaje": "Carlos",
+     "recorte": 0.311,
+     "similitud": 1.0,
+     "texto": "No he tenido palabras con nadie.",
+     "audio": "voces/8f2d489b87c20e1b562a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 66
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Baja.",
+   "inicio": 81.33333333333333,
+   "fin": 81.70833333333333,
+   "voces": [
+    {
+     "duracion": 0.371,
+     "oido": "Baja",
+     "personaje": "Padre",
+     "recorte": 1.402,
+     "similitud": 1.0,
+     "texto": "Baja.",
+     "audio": "voces/60c0f2525e45fb3ff529.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 73
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "¿No me pregunta usted por qué?",
+   "inicio": 84.625,
+   "fin": 85.625,
+   "voces": [
+    {
+     "duracion": 0.983,
+     "oido": "¿No me pregunta usted por qué?",
+     "personaje": "Carlos",
+     "recorte": 0.311,
+     "similitud": 1.0,
+     "texto": "¿No me pregunta usted por qué?",
+     "audio": "voces/b009cdd29ac1a718a22b.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 77
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "No.",
+   "inicio": 86.0,
+   "fin": 86.16666666666667,
+   "voces": [
+    {
+     "duracion": 0.168,
+     "oido": "No.",
+     "personaje": "Padre",
+     "recorte": 1.409,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7797c0345fda418376c4.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 78
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Fernando y tu hermano te propusieron.",
+   "inicio": 88.83333333333333,
+   "fin": 90.58333333333333,
+   "voces": [
+    {
+     "duracion": 1.739,
+     "oido": "Fernando y tu hermano te propusieron.",
+     "personaje": "Padre",
+     "recorte": 0.514,
+     "similitud": 1.0,
+     "texto": "Fernando y tu hermano te propusieron.",
+     "audio": "voces/3b423ed0ae7bdf573576.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 83
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí.",
+   "inicio": 90.95833333333333,
+   "fin": 91.16666666666667,
+   "voces": [
+    {
+     "duracion": 0.224,
+     "oido": "Sí.",
+     "personaje": "Carlos",
+     "recorte": 0.144,
+     "similitud": 1.0,
+     "texto": "Sí.",
+     "audio": "voces/999f9f4e34799fdbf6aa.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 85
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "José Manuel ha firmado. José Manuel ha hecho lo que tenía que hacer.",
+   "inicio": 91.58333333333333,
+   "fin": 97.625,
+   "voces": [
+    {
+     "duracion": 6.049,
+     "oido": "José Manuel ha firmado. José Manuel ha hecho lo que tenía que hacer.",
+     "personaje": "Padre",
+     "recorte": 0.148,
+     "similitud": 1.0,
+     "texto": "José Manuel ha firmado. José Manuel ha hecho lo que tenía que hacer.",
+     "audio": "voces/1ac2d7d7ccbe0400eb9d.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 87
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "José Manuel sabe por qué.",
+   "inicio": 98.04166666666667,
+   "fin": 99.08333333333333,
+   "voces": [
+    {
+     "duracion": 1.045,
+     "oido": "José Manuel sabe por qué.",
+     "personaje": "Carlos",
+     "recorte": 0.138,
+     "similitud": 1.0,
+     "texto": "José Manuel sabe por qué.",
+     "audio": "voces/a57c3fda83698f6ece20.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 89
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Tu hermano sabe lo que tiene que saber un hombre que se casa en octubre.",
+   "inicio": 99.5,
+   "fin": 102.625,
+   "voces": [
+    {
+     "duracion": 3.144,
+     "oido": "Tu hermano sabe lo que tiene que saber un hombre que se casa en octubre.",
+     "personaje": "Padre",
+     "recorte": 0.492,
+     "similitud": 1.0,
+     "texto": "Tu hermano sabe lo que tiene que saber un hombre que se casa en octubre.",
+     "audio": "voces/352534c4b9e53b8dd50b.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 91
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Y usted también lo sabe.",
+   "inicio": 103.04166666666667,
+   "fin": 103.875,
+   "voces": [
+    {
+     "duracion": 0.825,
+     "oido": "Y usted también lo sabe.",
+     "personaje": "Carlos",
+     "recorte": 0.278,
+     "similitud": 1.0,
+     "texto": "Y usted también lo sabe.",
+     "audio": "voces/d48ba7a394835baebe3a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 93
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Yo sé que tu madre dijo en Navidad que tenías mal color, y no le hice caso.",
+   "inicio": 104.25,
+   "fin": 109.20833333333333,
+   "voces": [
+    {
+     "duracion": 4.965,
+     "oido": "Yo sé que tu madre dijo en navidad que tenías mal color y no le hice caso",
+     "personaje": "Padre",
+     "recorte": 0.49,
+     "similitud": 1.0,
+     "texto": "Yo sé que tu madre dijo en Navidad que tenías mal color, y no le hice caso.",
+     "audio": "voces/6591ae28e10e7b1f3dd3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 95
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No es eso, papá. Me han echado bola negra porque yo...",
+   "inicio": 109.625,
+   "fin": 114.33333333333333,
+   "voces": [
+    {
+     "duracion": 4.711,
+     "oido": "No es eso, papá. Me han echado bola negra porque yo...",
+     "personaje": "Carlos",
+     "recorte": 0.499,
+     "similitud": 1.0,
+     "texto": "No es eso, papá. Me han echado bola negra porque yo...",
+     "audio": "voces/1bf74b96673a3aafa18b.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 97
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Tú estás enfermo.",
+   "inicio": 114.75,
+   "fin": 115.66666666666667,
+   "voces": [
+    {
+     "duracion": 0.923,
+     "oido": "Tú estás enfermo.",
+     "personaje": "Padre",
+     "recorte": 0.442,
+     "similitud": 1.0,
+     "texto": "Tú estás enfermo.",
+     "audio": "voces/f2363f0d15aa12f3f10c.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 99
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Duermes poco. No comes. Te pasas las tardes en el diván mirando al techo; lo dice tu hermana. No tocas el piano. Eso tiene nombre y tiene médico.",
+   "inicio": 118.08333333333333,
+   "fin": 128.66666666666666,
+   "voces": [
+    {
+     "duracion": 10.593,
+     "oido": "Duermes poco, no comes. Te pasas las tardes en el divón mirando al techo, lo dice tu hermana. No tocas el piano. Eso tiene nombre y tiene médico.",
+     "personaje": "Padre",
+     "recorte": 0.322,
+     "similitud": 0.993,
+     "texto": "Duermes poco. No comes. Te pasas las tardes en el diván mirando al techo; lo dice tu hermana. No tocas el piano. Eso tiene nombre y tiene médico.",
+     "audio": "voces/e278bddedbbffd400482.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 102
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No estoy enfermo.",
+   "inicio": 129.08333333333334,
+   "fin": 130.0,
+   "voces": [
+    {
+     "duracion": 0.899,
+     "oido": "No estoy enfermo.",
+     "personaje": "Carlos",
+     "recorte": 1.307,
+     "similitud": 1.0,
+     "texto": "No estoy enfermo.",
+     "audio": "voces/a0fc917f55e4480c95d8.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 104
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Don Andrés tiene una casa en la sierra, más arriba del ventorrillo. Allí suben los hijos de familia que tienen algo en el pecho. Aire, leche, nieve hasta mayo. No hay casino. No hay cafés. El lunes te sube José Manuel en el coche.",
+   "inicio": 130.375,
+   "fin": 145.625,
+   "voces": [
+    {
+     "duracion": 15.232,
+     "oido": "Don Andrés tiene una casa en la sierra, más arriba del ventorrillo. Allí suben los hijos de familia que tienen algo en el pecho. Aire, leche, nieve hasta mayo. No hay casino, no hay cafés. El lunes te sube José Manuel en el coche.",
+     "personaje": "Padre",
+     "recorte": 0.18,
+     "similitud": 1.0,
+     "texto": "Don Andrés tiene una casa en la sierra, más arriba del ventorrillo. Allí suben los hijos de familia que tienen algo en el pecho. Aire, leche, nieve hasta mayo. No hay casino. No hay cafés. El lunes te sube José Manuel en el coche.",
+     "audio": "voces/baed0b617b5b6eb00974.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 106
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "¿Y la carta?",
+   "inicio": 146.0,
+   "fin": 146.41666666666666,
+   "voces": [
+    {
+     "duracion": 0.417,
+     "oido": "¿Y la carta?",
+     "personaje": "Carlos",
+     "recorte": 0.528,
+     "similitud": 1.0,
+     "texto": "¿Y la carta?",
+     "audio": "voces/22039aae347e5a20591f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 108
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "La carta es asunto mío. Mañana voy a ver a don Pancracio. Esto se vota otra vez.",
+   "inicio": 146.83333333333334,
+   "fin": 153.16666666666666,
+   "voces": [
+    {
+     "duracion": 6.314,
+     "oido": "La carta es asunto mío. Mañana voy a ver a don Pancracio. Esto se vota otra vez.",
+     "personaje": "Padre",
+     "recorte": 0.515,
+     "similitud": 1.0,
+     "texto": "La carta es asunto mío. Mañana voy a ver a don Pancracio. Esto se vota otra vez.",
+     "audio": "voces/bd8be2f20f15383b2eb5.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 110
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "¿Otra vez? ¿Para qué?",
+   "inicio": 153.54166666666666,
+   "fin": 156.33333333333334,
+   "voces": [
+    {
+     "duracion": 2.795,
+     "oido": "¿Otra vez? ¿Para qué?",
+     "personaje": "Carlos",
+     "recorte": 0.522,
+     "similitud": 1.0,
+     "texto": "¿Otra vez? ¿Para qué?",
+     "audio": "voces/f2e6640802083e5f8288.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 112
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Para que vean que en esta casa no hay nada que esconder.",
+   "inicio": 156.75,
+   "fin": 159.5,
+   "voces": [
+    {
+     "duracion": 2.75,
+     "oido": "para que vean que en esta casa no hay nada que esconder.",
+     "personaje": "Padre",
+     "recorte": 0.31,
+     "similitud": 1.0,
+     "texto": "Para que vean que en esta casa no hay nada que esconder.",
+     "audio": "voces/95980fe6b2a292b504b6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 114
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Siéntate.",
+   "inicio": 163.20833333333334,
+   "fin": 164.125,
+   "voces": [
+    {
+     "duracion": 0.931,
+     "oido": "Siéntate.",
+     "personaje": "Padre",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Siéntate.",
+     "audio": "voces/3c392c096b6e070b6c89.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 120
+  },
+  {
+   "personaje": "Criado",
+   "nombre": "CRIADO",
+   "texto": "Mande el señor.",
+   "inicio": 170.45833333333334,
+   "fin": 171.70833333333334,
+   "voces": [
+    {
+     "duracion": 1.27,
+     "oido": "manda el señor",
+     "personaje": "Criado",
+     "recorte": 0.0,
+     "similitud": 0.929,
+     "texto": "Mande el señor.",
+     "audio": "voces/d15964892e96cd521053.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 130
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Que suba mañana el albañil al tejado. Hay una gotera.",
+   "inicio": 172.125,
+   "fin": 176.625,
+   "voces": [
+    {
+     "duracion": 4.497,
+     "oido": "que suba mañana el albañil al tejado hay una gotera",
+     "personaje": "Padre",
+     "recorte": 0.242,
+     "similitud": 1.0,
+     "texto": "Que suba mañana el albañil al tejado. Hay una gotera.",
+     "audio": "voces/730dd9b0815603984157.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 132
+  },
+  {
+   "personaje": "Criado",
+   "nombre": "CRIADO",
+   "texto": "Sí, señor.",
+   "inicio": 177.04166666666666,
+   "fin": 178.70833333333334,
+   "voces": [
+    {
+     "duracion": 1.655,
+     "oido": "Sí, señor.",
+     "personaje": "Criado",
+     "recorte": 0.375,
+     "similitud": 1.0,
+     "texto": "Sí, señor.",
+     "audio": "voces/11a6c8f94d301b892eb6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 134
+  },
+  {
+   "personaje": "Padre",
+   "nombre": "PADRE",
+   "texto": "Y dígale a la señora que el señorito no baja a cenar. Que está malo.",
+   "inicio": 179.08333333333334,
+   "fin": 185.04166666666666,
+   "voces": [
+    {
+     "duracion": 5.969,
+     "oido": "Y dígale a la señora que el señorito no baja a cenar que está malo",
+     "personaje": "Padre",
+     "recorte": 0.501,
+     "similitud": 1.0,
+     "texto": "Y dígale a la señora que el señorito no baja a cenar. Que está malo.",
+     "audio": "voces/e35e0555d8f49a2a52d2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 136
+  },
+  {
+   "personaje": "Criado",
+   "nombre": "CRIADO",
+   "texto": "Sí, señor.",
+   "inicio": 187.25,
+   "fin": 188.91666666666666,
+   "voces": [
+    {
+     "duracion": 1.655,
+     "oido": "Sí, señor.",
+     "personaje": "Criado",
+     "recorte": 0.375,
+     "similitud": 1.0,
+     "texto": "Sí, señor.",
+     "audio": "voces/11a6c8f94d301b892eb6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 141
+  }
+ ],
+ "acciones": [
+  {
+   "persona": "Padre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "leer-periodico"
+   },
+   "nombres": {
+    "gesto": "leer-periodico"
+   },
+   "inicio": 0.0,
+   "fin": 8.0,
+   "linea": 9,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 3.2083333333333335,
+   "fin": 3.9583333333333335,
+   "linea": 13,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.55,
+      -1.7
+     ],
+     [
+      -1.550000000006746,
+      -1.6999963267948965
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta"
+   },
+   "inicio": 4.375,
+   "fin": 5.291666666666667,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.550000000006746,
+      -1.6999963267948965
+     ],
+     [
+      -0.45,
+      -1.4
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-mesa"
+   },
+   "inicio": 5.291666666666667,
+   "fin": 6.333333333333333,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 6.333333333333333,
+   "fin": 6.833333333333333,
+   "linea": 18,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 6.333333333333333,
+   "fin": 7.25,
+   "linea": 18,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "doblar-periodico"
+   },
+   "nombres": {
+    "gesto": "doblar-periodico"
+   },
+   "inicio": 9.166666666666666,
+   "fin": 12.166666666666666,
+   "linea": 24,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "periódico",
+    "pos": [
+     0.0,
+     0.35,
+     0.81
+    ]
+   },
+   "nombres": {
+    "objeto": "periódico",
+    "marca": "mesa"
+   },
+   "inicio": 12.166666666666666,
+   "fin": 13.375,
+   "linea": 24,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 13.375,
+   "fin": 13.875,
+   "linea": 25,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 13.375,
+   "fin": 15.083333333333334,
+   "linea": 25,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 15.5,
+   "fin": 16.0,
+   "linea": 27,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 15.5,
+   "fin": 16.0,
+   "linea": 27,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 16.375,
+   "fin": 16.875,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 16.375,
+   "fin": 28.166666666666668,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 28.583333333333332,
+   "fin": 29.125,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 28.583333333333332,
+   "fin": 29.083333333333332,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.3,
+      0.0,
+      0.82
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "carta"
+   },
+   "inicio": 29.5,
+   "fin": 38.5,
+   "linea": 35,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 30.083333333333332,
+   "fin": 30.583333333333332,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 30.083333333333332,
+   "fin": 31.166666666666668,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 31.541666666666668,
+   "fin": 31.875,
+   "linea": 39,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 32.291666666666664,
+   "fin": 32.791666666666664,
+   "linea": 41,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 32.291666666666664,
+   "fin": 37.125,
+   "linea": 41,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 37.5,
+   "fin": 37.583333333333336,
+   "linea": 43,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 38.0,
+   "fin": 38.5,
+   "linea": 45,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 38.0,
+   "fin": 43.25,
+   "linea": 45,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 43.625,
+   "fin": 44.416666666666664,
+   "linea": 47,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 43.625,
+   "fin": 44.125,
+   "linea": 47,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 44.833333333333336,
+   "fin": 45.333333333333336,
+   "linea": 49,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 44.833333333333336,
+   "fin": 45.5,
+   "linea": 49,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 45.916666666666664,
+   "fin": 46.0,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 45.916666666666664,
+   "fin": 46.416666666666664,
+   "linea": 50,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 46.416666666666664,
+   "fin": 46.916666666666664,
+   "linea": 51,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 46.416666666666664,
+   "fin": 56.75,
+   "linea": 51,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 57.125,
+   "fin": 57.916666666666664,
+   "linea": 53,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 57.125,
+   "fin": 57.625,
+   "linea": 53,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 58.291666666666664,
+   "fin": 58.791666666666664,
+   "linea": 55,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 58.291666666666664,
+   "fin": 58.666666666666664,
+   "linea": 55,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 59.083333333333336,
+   "fin": 60.583333333333336,
+   "linea": 57,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 59.083333333333336,
+   "fin": 59.583333333333336,
+   "linea": 57,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 62.5,
+   "fin": 63.0,
+   "linea": 60,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 62.5,
+   "fin": 70.25,
+   "linea": 60,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 70.66666666666667,
+   "fin": 72.125,
+   "linea": 62,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 70.66666666666667,
+   "fin": 71.16666666666667,
+   "linea": 62,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 72.5,
+   "fin": 73.0,
+   "linea": 64,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 72.5,
+   "fin": 75.375,
+   "linea": 64,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 75.79166666666667,
+   "fin": 76.91666666666667,
+   "linea": 66,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 75.79166666666667,
+   "fin": 76.29166666666667,
+   "linea": 66,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.48
+   },
+   "nombres": {},
+   "inicio": 77.29166666666667,
+   "fin": 78.29166666666667,
+   "linea": 69,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.3,
+      0.6
+     ],
+     [
+      -0.3132,
+      0.745
+     ],
+     [
+      -0.8868,
+      0.745
+     ],
+     [
+      -2.1,
+      0.35
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "barometro"
+   },
+   "inicio": 78.29166666666667,
+   "fin": 80.54166666666667,
+   "linea": 69,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.48,
+      0.35,
+      1.45
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "barómetro"
+   },
+   "inicio": 80.54166666666667,
+   "fin": 81.33333333333333,
+   "linea": 71,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 81.33333333333333,
+   "fin": 81.83333333333333,
+   "linea": 73,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 81.33333333333333,
+   "fin": 81.70833333333333,
+   "linea": 73,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 82.125,
+   "fin": 84.625,
+   "linea": 76,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 84.625,
+   "fin": 85.625,
+   "linea": 77,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 84.625,
+   "fin": 85.125,
+   "linea": 77,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 86.0,
+   "fin": 86.5,
+   "linea": 78,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 86.0,
+   "fin": 86.16666666666667,
+   "linea": 78,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -2.1,
+      0.35
+     ],
+     [
+      -0.8868,
+      0.745
+     ],
+     [
+      -0.3132,
+      0.745
+     ],
+     [
+      0.3,
+      0.6
+     ]
+    ],
+    "angulo_inicial": -1.5708,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "butaca-padre"
+   },
+   "inicio": 86.58333333333333,
+   "fin": 88.83333333333333,
+   "linea": 81,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 88.83333333333333,
+   "fin": 89.33333333333333,
+   "linea": 83,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 88.83333333333333,
+   "fin": 90.58333333333333,
+   "linea": 83,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 90.95833333333333,
+   "fin": 91.16666666666667,
+   "linea": 85,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 90.95833333333333,
+   "fin": 91.45833333333333,
+   "linea": 85,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 91.58333333333333,
+   "fin": 92.08333333333333,
+   "linea": 87,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 91.58333333333333,
+   "fin": 97.625,
+   "linea": 87,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 98.04166666666667,
+   "fin": 99.08333333333333,
+   "linea": 89,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 98.04166666666667,
+   "fin": 98.54166666666667,
+   "linea": 89,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 99.5,
+   "fin": 100.0,
+   "linea": 91,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 99.5,
+   "fin": 102.625,
+   "linea": 91,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -0.45,
+      -1.4
+     ],
+     [
+      -0.45,
+      -0.95
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "un-paso"
+   },
+   "inicio": 103.04166666666667,
+   "fin": 103.54166666666667,
+   "linea": 93,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 103.04166666666667,
+   "fin": 103.875,
+   "linea": 93,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 103.04166666666667,
+   "fin": 103.54166666666667,
+   "linea": 93,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 104.25,
+   "fin": 104.75,
+   "linea": 95,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 104.25,
+   "fin": 109.20833333333333,
+   "linea": 95,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 109.625,
+   "fin": 114.33333333333333,
+   "linea": 97,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 109.625,
+   "fin": 110.125,
+   "linea": 97,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 114.75,
+   "fin": 115.25,
+   "linea": 99,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 114.75,
+   "fin": 115.66666666666667,
+   "linea": 99,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 118.08333333333333,
+   "fin": 118.58333333333333,
+   "linea": 102,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 118.08333333333333,
+   "fin": 128.66666666666666,
+   "linea": 102,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 129.08333333333334,
+   "fin": 130.0,
+   "linea": 104,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 129.08333333333334,
+   "fin": 129.58333333333334,
+   "linea": 104,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 130.375,
+   "fin": 130.875,
+   "linea": 106,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 130.375,
+   "fin": 145.625,
+   "linea": 106,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 146.0,
+   "fin": 146.41666666666666,
+   "linea": 108,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 146.0,
+   "fin": 146.5,
+   "linea": 108,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 146.83333333333334,
+   "fin": 147.33333333333334,
+   "linea": 110,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 146.83333333333334,
+   "fin": 153.16666666666666,
+   "linea": 110,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 153.54166666666666,
+   "fin": 156.33333333333334,
+   "linea": 112,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 153.54166666666666,
+   "fin": 154.04166666666666,
+   "linea": 112,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 156.75,
+   "fin": 157.25,
+   "linea": 114,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 156.75,
+   "fin": 159.5,
+   "linea": 114,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirarse-manos"
+   },
+   "nombres": {
+    "gesto": "mirarse-manos"
+   },
+   "inicio": 160.70833333333334,
+   "fin": 163.20833333333334,
+   "linea": 118,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 163.20833333333334,
+   "fin": 163.70833333333334,
+   "linea": 120,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 163.20833333333334,
+   "fin": 164.125,
+   "linea": 120,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -0.45,
+      -0.95
+     ],
+     [
+      -0.0004,
+      -0.65
+     ],
+     [
+      0.1804,
+      -0.65
+     ],
+     [
+      0.3,
+      -0.8
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "silla-carlos"
+   },
+   "inicio": 164.54166666666666,
+   "fin": 165.375,
+   "linea": 124,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 165.375,
+   "fin": 166.95833333333334,
+   "linea": 124,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -0.2,
+      0.32,
+      0.86
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "timbre"
+   },
+   "inicio": 166.95833333333334,
+   "fin": 167.75,
+   "linea": 125,
+   "auto": false
+  },
+  {
+   "persona": "Criado",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.55,
+      -1.7
+     ],
+     [
+      -1.550000000006746,
+      -1.6999963267948965
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta"
+   },
+   "inicio": 169.54166666666666,
+   "fin": 170.45833333333334,
+   "linea": 128,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 170.45833333333334,
+   "fin": 170.95833333333334,
+   "linea": 130,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 170.45833333333334,
+   "fin": 171.70833333333334,
+   "linea": 130,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 170.45833333333334,
+   "fin": 170.95833333333334,
+   "linea": 130,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 172.125,
+   "fin": 172.625,
+   "linea": 132,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 172.125,
+   "fin": 172.625,
+   "linea": 132,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 172.125,
+   "fin": 176.625,
+   "linea": 132,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 177.04166666666666,
+   "fin": 177.54166666666666,
+   "linea": 134,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 177.04166666666666,
+   "fin": 178.70833333333334,
+   "linea": 134,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 177.04166666666666,
+   "fin": 177.54166666666666,
+   "linea": 134,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 179.08333333333334,
+   "fin": 179.58333333333334,
+   "linea": 136,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Padre"
+    }
+   },
+   "nombres": {
+    "objetivo": "Padre"
+   },
+   "inicio": 179.08333333333334,
+   "fin": 179.58333333333334,
+   "linea": 136,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 179.08333333333334,
+   "fin": 185.04166666666666,
+   "linea": 136,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 185.45833333333334,
+   "fin": 187.25,
+   "linea": 140,
+   "auto": false
+  },
+  {
+   "persona": "Criado",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 185.45833333333334,
+   "fin": 187.25,
+   "linea": 139,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 187.25,
+   "fin": 187.75,
+   "linea": 141,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 187.25,
+   "fin": 188.91666666666666,
+   "linea": 141,
+   "auto": true
+  },
+  {
+   "persona": "Padre",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 187.25,
+   "fin": 187.75,
+   "linea": 141,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -1.550000000006746,
+      -1.6999963267948965
+     ],
+     [
+      -2.55,
+      -1.7
+     ],
+     [
+      -3.5499999999932537,
+      -1.7000036732051034
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 4.712392653589793
+   },
+   "nombres": {
+    "puerta": "puerta"
+   },
+   "inicio": 189.29166666666666,
+   "fin": 191.125,
+   "linea": 145,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.48
+   },
+   "nombres": {},
+   "inicio": 191.125,
+   "fin": 192.125,
+   "linea": 147,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "coger",
+   "args": {
+    "objeto": "periódico",
+    "pos": [
+     0.0,
+     0.35,
+     0.81
+    ]
+   },
+   "nombres": {
+    "objeto": "periódico"
+   },
+   "inicio": 192.125,
+   "fin": 193.33333333333334,
+   "linea": 147,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "leer-periodico"
+   },
+   "nombres": {
+    "gesto": "leer-periodico"
+   },
+   "inicio": 193.33333333333334,
+   "fin": 194.83333333333334,
+   "linea": 147,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.3,
+      0.0,
+      0.82
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "carta"
+   },
+   "inicio": 194.83333333333334,
+   "fin": 196.83333333333334,
+   "linea": 149,
+   "auto": false
+  },
+  {
+   "persona": "Padre",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.3,
+      0.0,
+      0.82
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "carta"
+   },
+   "inicio": 195.54166666666666,
+   "fin": 198.04166666666666,
+   "linea": 150,
+   "auto": false
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "llamar-puerta",
+   "inicio": 2.0,
+   "vol": 0.0,
+   "linea": 11
+  },
+  {
+   "nombre": "puerta-cierra",
+   "inicio": 6.333333333333333,
+   "vol": 0.0,
+   "linea": 16
+  },
+  {
+   "nombre": "pagina",
+   "inicio": 9.166666666666666,
+   "vol": 0.0,
+   "linea": 23
+  },
+  {
+   "nombre": "golpecitos",
+   "inicio": 81.625,
+   "vol": 0.0,
+   "linea": 72
+  },
+  {
+   "nombre": "timbre",
+   "inicio": 167.75,
+   "vol": 0.0,
+   "linea": 126
+  },
+  {
+   "nombre": "pasos-pasillo",
+   "inicio": 191.125,
+   "vol": 0.0,
+   "linea": 146
+  }
+ ],
+ "avisos": []
+}

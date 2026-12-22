@@ -1,0 +1,22 @@
+{
+ "dia": 55,
+ "fecha": "1936-09-06",
+ "fecha_larga": "domingo 6 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "vilchez",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

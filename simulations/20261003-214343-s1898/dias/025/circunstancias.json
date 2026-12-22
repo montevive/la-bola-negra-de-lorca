@@ -1,0 +1,20 @@
+{
+ "dia": 25,
+ "fecha": "1936-08-07",
+ "fecha_larga": "viernes 7 de agosto de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un viento caliente que viene de la sierra",
+ "presentes": [
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

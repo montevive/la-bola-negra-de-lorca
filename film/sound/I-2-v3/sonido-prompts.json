@@ -1,0 +1,260 @@
+{
+ "negative_default": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+ "cuts": {
+  "P01": {
+   "prompt": "newspaper rustling, a knock on a wooden door, the door opens, footsteps on a wooden floor, the door closes",
+   "duration": 7.0,
+   "frames": 168
+  },
+  "P02": {
+   "prompt": "newspaper rustling, quiet study",
+   "duration": 1.583333,
+   "frames": 38
+  },
+  "P03": {
+   "prompt": "faint newspaper rustle, quiet study",
+   "duration": 2.0,
+   "frames": 48
+  },
+  "P04": {
+   "prompt": "a newspaper page turned, the newspaper slowly folded in four, paper rustling, the newspaper set down on a wooden desk",
+   "duration": 2.791667,
+   "frames": 67
+  },
+  "P05": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.0,
+   "frames": 48
+  },
+  "P06": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 12.916667,
+   "frames": 310
+  },
+  "P07": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.333333,
+   "frames": 56
+  },
+  "P08": {
+   "prompt": "a hand placed flat on a letter on a desk blotter, faint paper rustle",
+   "duration": 3.708333,
+   "frames": 89
+  },
+  "P09": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 1.625,
+   "frames": 39
+  },
+  "P10": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.791667,
+   "frames": 43
+  },
+  "P11": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 4.916667,
+   "frames": 118
+  },
+  "P12": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.708333,
+   "frames": 41
+  },
+  "P13": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 4.916667,
+   "frames": 118
+  },
+  "P14": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.791667,
+   "frames": 43
+  },
+  "P15": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 12.708333,
+   "frames": 305
+  },
+  "P16": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.5,
+   "frames": 60
+  },
+  "P17": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 0.875,
+   "frames": 21
+  },
+  "P18": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.333333,
+   "frames": 56
+  },
+  "P19": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 7.0,
+   "frames": 168
+  },
+  "P20": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.25,
+   "frames": 54
+  },
+  "P21": {
+   "prompt": "faint leather chair creak, quiet study",
+   "duration": 2.833333,
+   "frames": 68
+  },
+  "P22": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.958333,
+   "frames": 47
+  },
+  "P23": {
+   "prompt": "a man gets up from a leather armchair, leather creaking, footsteps on a wooden floor",
+   "duration": 5.0,
+   "frames": 120
+  },
+  "P24": {
+   "prompt": "two light finger taps on the glass of a wooden barometer, quiet study",
+   "duration": 6.208333,
+   "frames": 149
+  },
+  "P25": {
+   "prompt": "footsteps on a wooden floor, quiet study",
+   "duration": 4.0,
+   "frames": 96
+  },
+  "P26": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.0,
+   "frames": 48
+  },
+  "P27": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.375,
+   "frames": 33
+  },
+  "P28": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 4.291667,
+   "frames": 103
+  },
+  "P29": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.25,
+   "frames": 54
+  },
+  "P30": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 3.75,
+   "frames": 90
+  },
+  "P31": {
+   "prompt": "a single footstep on a wooden floor, quiet study",
+   "duration": 2.125,
+   "frames": 51
+  },
+  "P32": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 4.916667,
+   "frames": 118
+  },
+  "P33": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 3.916667,
+   "frames": 94
+  },
+  "P34": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 3.708333,
+   "frames": 89
+  },
+  "P35": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 12.041667,
+   "frames": 289
+  },
+  "P36": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.708333,
+   "frames": 65
+  },
+  "P37": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 17.5,
+   "frames": 420
+  },
+  "P38": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.583333,
+   "frames": 38
+  },
+  "P39": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 5.75,
+   "frames": 138
+  },
+  "P40": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.791667,
+   "frames": 67
+  },
+  "P41": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 4.0,
+   "frames": 96
+  },
+  "P42": {
+   "prompt": "a young man standing still looks down at his hands, faint fabric rustle, very quiet study",
+   "duration": 3.5,
+   "frames": 84
+  },
+  "P43": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 1.708333,
+   "frames": 41
+  },
+  "P44": {
+   "prompt": "a wooden chair creaks as a young man sits down slowly, a small brass hand bell shaken twice, bright high tinkling ring of a hand bell",
+   "duration": 7.0,
+   "frames": 168
+  },
+  "P45": {
+   "prompt": "quiet study, faint door creak",
+   "duration": 1.708333,
+   "frames": 41
+  },
+  "P46": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 4.916667,
+   "frames": 118
+  },
+  "P47": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 2.0,
+   "frames": 48
+  },
+  "P48": {
+   "prompt": "quiet study, faint fabric rustle",
+   "duration": 5.166667,
+   "frames": 124
+  },
+  "P49": {
+   "prompt": "a door closes, quick footsteps hurrying away down a corridor",
+   "duration": 3.916667,
+   "frames": 94
+  },
+  "P50": {
+   "prompt": "footsteps fading down a corridor, a man sits down in a leather armchair, a newspaper picked up from a desk, unfolded and rustling",
+   "duration": 6.0,
+   "frames": 144
+  },
+  "P51": {
+   "prompt": "a hand slides across a desk blotter onto a letter, another hand placed on top, faint paper rustle",
+   "duration": 5.0,
+   "frames": 120
+  }
+ }
+}

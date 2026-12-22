@@ -1,0 +1,28 @@
+{
+ "dia": 45,
+ "fecha": "1936-08-27",
+ "fecha_larga": "jueves 27 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "trabajo",
+ "narracion": "Día tranquilo en la Huerta. Tienes la tarde y parte de la noche para tu mesa.",
+ "tiempo": "calor de agosto, la Vega amarilla y quieta",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [
+  "Tu madre te cuenta la historia de una novia de su juventud que se quedó para vestir santos."
+ ],
+ "cupo": 1500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,28 @@
+{
+ "dia": 56,
+ "fecha": "1936-09-07",
+ "fecha_larga": "lunes 7 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "primeras lluvias de septiembre",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

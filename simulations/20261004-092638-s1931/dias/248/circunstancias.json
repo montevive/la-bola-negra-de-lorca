@@ -1,0 +1,26 @@
+{
+ "dia": 248,
+ "fecha": "1937-03-18",
+ "fecha_larga": "jueves 18 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "aguaceros sueltos y sol entre nube y nube",
+ "presentes": [
+  "madre",
+  "concha",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

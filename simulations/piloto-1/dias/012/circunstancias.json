@@ -1,0 +1,30 @@
+{
+ "dia": 12,
+ "fecha": "1936-07-25",
+ "fecha_larga": "sábado 25 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [
+  "Día de Santiago. Llega carta de Isabel desde Madrid: por fin le han dado la plaza de catedrática que esperaba."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía (Isabel esperaba la plaza en julio de 1936, Gibson, cap. 35)"
+ ]
+}

@@ -1,0 +1,152 @@
+= I.2 Despacho                        decorado: despacho    luz: tarde
+@ Padre sentado butaca-padre · Carlos fuera puerta · Criado fuera puerta · periódico con Padre
+
+# Despacho. Mesa grande con carpeta de cuero, tintero de dos bocas y un timbre de mano. Estantería con libros de leyes
+# que no se leen y legajos atados con cinta. En la pared, un barómetro de caoba y el plano de unas fincas. Persianas
+# echadas: la luz de la tarde entra a rayas. Sobre el secante, una carta boca abajo.
+# El Padre, sentado, lee el periódico. Llaman a la puerta.
+[P1 general]
+& Padre: gesto leer-periodico 8
+~ 2
+♪ llamar-puerta
+~ 1.2
+PADRE. Adelante.
+# Entra Carlos. El criado cierra desde fuera, pero no se oyen sus pasos alejarse.
+> Carlos: entrar puerta; andar ante-mesa
+♪ puerta-cierra
+[P2 padre]
+PADRE. *(Sin levantar los ojos del periódico.)* Siéntate.
+# Carlos no se sienta. El Padre pasa una hoja, la lee hasta el final y dobla el periódico despacio, en cuatro.
+[P3 carlos]
+~ 1.5
+[P4 padre]
+♪ pagina
+> Padre: gesto doblar-periodico 3; dejar periódico mesa
+PADRE. Ha vuelto la gotera del cuarto de la plancha.
+[P5 carlos]
+CARLOS. No lo sabía.
+[P6 padre]
+PADRE. Tú no subes nunca. *(Pausa.)* Hay que mandar a alguien al tejado antes de que llueva. Las goteras no se arreglan desde abajo, con cubos. Se arreglan arriba.
+[P7 carlos]
+CARLOS. Sí, papá.
+# El Padre pone la mano abierta sobre la carta, sin volverla.
+[P8 detalle-carta]
+~ 0.6
+& Padre: tocar carta 9
+[P9 padre]
+PADRE. Ha escrito el Casino.
+[P10 carlos]
+CARLOS. Ya lo sé.
+[P11 padre]
+PADRE. La he leído una vez. No hace falta leerla dos. ¿Debes dinero?
+[P12 carlos-cerrado]
+CARLOS. No.
+[P13 padre]
+PADRE. Si se debe dinero, se dice. Se paga y se acabó.
+[P14 carlos]
+CARLOS. No debo nada a nadie.
+[P15 padre-cerrado]
+PADRE. ¿Alguna mujer?
+CARLOS. No.
+PADRE. No te pregunto quién. Una de las que no se nombran en la mesa. Eso a los veinte años se entiende, y en el Casino se entiende mejor que en ningún sitio.
+[P16 carlos-cerrado]
+CARLOS. No hay ninguna mujer.
+[P17 padre-cerrado]
+PADRE. *(Despacio.)* Ninguna.
+[P18 carlos-cerrado]
+CARLOS. Ninguna.
+~ 1.5
+[P19 padre]
+PADRE. Ahora se habla mucho en los cafés. Un muchacho dice una cosa con dos copas y la oye quien no debe.
+[P20 carlos]
+CARLOS. Yo no hablo en los cafés.
+[P21 padre]
+PADRE. ¿Has tenido palabras con algún hijo de socio?
+[P22 carlos]
+CARLOS. {toma 2} No he tenido palabras con nadie.
+# El Padre se levanta, va al barómetro y le da dos golpecitos con el dedo, como todas las tardes.
+[P23 general]
+> Padre: levantarse; andar barometro
+[P24 hacia-barometro]
+> Padre: tocar barómetro 0.8
+♪ golpecitos +0.3
+PADRE. {toma 2} Baja.
+# Pausa larga. Carlos lo mira.
+~ 2.5
+& Carlos: mirar Padre 2.5
+CARLOS. ¿No me pregunta usted por qué?
+PADRE. No.
+# Vuelve a la mesa. No se sienta.
+[P25 general]
+> Padre: andar butaca-padre
+[P26 padre-de-pie]
+PADRE. Fernando y tu hermano te propusieron.
+[P27 carlos-de-pie]
+CARLOS. Sí.
+[P28 padre-de-pie]
+PADRE. José Manuel ha firmado. José Manuel ha hecho lo que tenía que hacer.
+[P29 carlos-de-pie]
+CARLOS. José Manuel sabe por qué.
+[P30 padre-de-pie]
+PADRE. Tu hermano sabe lo que tiene que saber un hombre que se casa en octubre.
+[P31 carlos-de-pie]
+CARLOS. *(Da un paso hacia la mesa.)* Y usted también lo sabe.   > Carlos: andar un-paso
+[P32 padre-de-pie]
+PADRE. Yo sé que tu madre dijo en Navidad que tenías mal color, y no le hice caso.
+[P33 carlos-de-pie-cerrado]
+CARLOS. No es eso, papá. Me han echado bola negra porque yo...
+[P34 padre-de-pie-cerrado]
+PADRE. *(Cortándole, sin alzar la voz.)* Tú estás enfermo.
+~ 2
+[P35 padre-de-pie]
+PADRE. {toma 2} Duermes poco. No comes. Te pasas las tardes en el diván mirando al techo; lo dice tu hermana. No tocas el piano. Eso tiene nombre y tiene médico.
+[P36 carlos-de-pie-cerrado]
+CARLOS. No estoy enfermo.
+[P37 padre-de-pie]
+PADRE. *(Como si no lo hubiera oído.)* Don Andrés tiene una casa en la sierra, más arriba del ventorrillo. Allí suben los hijos de familia que tienen algo en el pecho. Aire, leche, nieve hasta mayo. No hay casino. No hay cafés. El lunes te sube José Manuel en el coche.
+[P38 carlos-de-pie]
+CARLOS. ¿Y la carta?
+[P39 padre-de-pie]
+PADRE. La carta es asunto mío. Mañana voy a ver a don Pancracio. Esto se vota otra vez.
+[P40 carlos-de-pie-cerrado]
+CARLOS. ¿Otra vez? *(Casi riendo.)* ¿Para qué?
+[P41 padre-de-pie-cerrado]
+PADRE. Para que vean que en esta casa no hay nada que esconder.
+# Pausa. Carlos se mira las manos.
+[P42 carlos-de-pie]
+~ 0.8
+> Carlos: gesto mirarse-manos 2.5
+[P43 padre-de-pie]
+PADRE. Siéntate.
+# Carlos se sienta, despacio, en la silla de enfrente. El Padre toca el timbre de mano.
+# La puerta se abre en seguida: el criado estaba detrás.
+[P44 general]
+> Carlos: andar silla-carlos; sentarse 1.6
+> Padre: tocar timbre 0.8
+♪ timbre
+~ 1.8
+> Criado: entrar puerta
+[P45 hacia-puerta]
+CRIADO. {toma 2} Mande el señor.
+[P46 padre-de-pie]
+PADRE. Que suba mañana el albañil al tejado. Hay una gotera.
+[P47 hacia-puerta]
+CRIADO. Sí, señor.
+[P48 padre-de-pie]
+PADRE. Y dígale a la señora que el señorito no baja a cenar. Que está malo.
+# El criado mira a Carlos. Carlos le sostiene la mirada.
+[P49 hacia-puerta]
+> Criado: mirar Carlos 1.8
+& Carlos: mirar Criado 1.8
+CRIADO. Sí, señor.
+# Sale. Se oyen sus pasos por el pasillo, deprisa, hacia el fondo de la casa. El Padre se sienta y abre otra vez el
+# periódico. Carlos alarga la mano hacia la carta. El Padre, sin levantar los ojos, pone la suya encima.
+[P50 general]
+> Criado: salir puerta
+♪ pasos-pasillo
+> Padre: sentarse; coger periódico; gesto leer-periodico 1.5
+[P51 detalle-carta]
+> Carlos: tocar carta 2
+& +0.7 Padre: tocar carta 2.5
+~ 2
+# Telón.

@@ -1,0 +1,26 @@
+{
+ "dia": 198,
+ "fecha": "1937-01-27",
+ "fecha_larga": "miércoles 27 de enero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "manuel",
+  "ceron",
+  "vilchez",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón",
+  "Fernando Vílchez",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

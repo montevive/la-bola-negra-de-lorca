@@ -1,0 +1,200 @@
+{
+ "negative_default": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+ "cuts": {
+  "C01-P1": {
+   "prompt": "fabric rustling, a woman folding shirts on a table, soft footsteps on a tiled floor, quiet attic room at night",
+   "duration": 3.25,
+   "frames": 78
+  },
+  "C02-P2": {
+   "prompt": "a woman folding a cotton shirt, quiet attic room at night",
+   "duration": 1.833333,
+   "frames": 44
+  },
+  "C03-P3": {
+   "prompt": "needle and thread pulled through cloth, quiet attic room at night",
+   "duration": 1.916667,
+   "frames": 46
+  },
+  "C04-P4": {
+   "prompt": "a woman folding cotton shirts, fabric rustling, quiet attic room at night",
+   "duration": 5.916667,
+   "frames": 142
+  },
+  "C05-P5": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.416667,
+   "frames": 58
+  },
+  "C06-P6": {
+   "prompt": "a wooden chest lid, unwrapping a crinkly brown paper parcel, small hard balls rolling in paper, quiet attic room at night",
+   "duration": 9.0,
+   "frames": 216
+  },
+  "C07-P7": {
+   "prompt": "soft footsteps on a tiled floor, fabric rustling, quiet attic room at night",
+   "duration": 4.958333,
+   "frames": 119
+  },
+  "C08-P8": {
+   "prompt": "small hard balls dropped on a cloth, quiet attic room at night",
+   "duration": 3.5,
+   "frames": 84
+  },
+  "C09-P9": {
+   "prompt": "needle and thread pulled through cloth, quiet attic room at night",
+   "duration": 2.458333,
+   "frames": 59
+  },
+  "C10-P10": {
+   "prompt": "small hard balls placed on a table, fabric rustling, quiet attic room at night",
+   "duration": 4.791667,
+   "frames": 115
+  },
+  "C11-P11": {
+   "prompt": "needle and thread pulled through cloth, quiet attic room at night",
+   "duration": 1.666667,
+   "frames": 40
+  },
+  "C12-P12": {
+   "prompt": "fabric rustling, quiet attic room at night",
+   "duration": 10.708333,
+   "frames": 257
+  },
+  "C13-P13": {
+   "prompt": "needle and thread pulled through cloth, quiet attic room at night",
+   "duration": 2.166667,
+   "frames": 52
+  },
+  "C14-P14": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 3.916667,
+   "frames": 94
+  },
+  "C15-P141": {
+   "prompt": "close up of a needle piercing cotton tape, thread pulled through, very quiet",
+   "duration": 3.791667,
+   "frames": 91
+  },
+  "C16-P15": {
+   "prompt": "needle and thread pulled through cloth, quiet attic room at night",
+   "duration": 6.958333,
+   "frames": 167
+  },
+  "C17-P16": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.5,
+   "frames": 60
+  },
+  "C18-P17": {
+   "prompt": "a wooden stool scraping, footsteps on a tiled floor, scissors handed over, quiet attic room at night",
+   "duration": 7.958333,
+   "frames": 191
+  },
+  "C19-P18": {
+   "prompt": "a cotton shirt lifted and shaken, fabric rustling, quiet attic room at night",
+   "duration": 4.958333,
+   "frames": 119
+  },
+  "C20-P19": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.25,
+   "frames": 54
+  },
+  "C21-P20": {
+   "prompt": "a shirt folded and laid on a table, quiet attic room at night",
+   "duration": 8.916667,
+   "frames": 214
+  },
+  "C22-P21": {
+   "prompt": "rummaging in a wooden chest, linen sheets moved, quiet attic room at night",
+   "duration": 4.958333,
+   "frames": 119
+  },
+  "C23-P22": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 3.416667,
+   "frames": 82
+  },
+  "C24-P23": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.208333,
+   "frames": 53
+  },
+  "C25-P24": {
+   "prompt": "soft footsteps on a tiled floor, quiet attic room at night",
+   "duration": 4.958333,
+   "frames": 119
+  },
+  "C26-P25": {
+   "prompt": "silence of a quiet room at night, very faint creak of roof beams",
+   "duration": 4.0,
+   "frames": 96
+  },
+  "C27-P26": {
+   "prompt": "wool socks handled, quiet attic room at night",
+   "duration": 4.5,
+   "frames": 108
+  },
+  "C28-P27": {
+   "prompt": "footsteps on a tiled floor, a wooden chest opened, dry branches picked up from the floor, quiet attic room at night",
+   "duration": 5.083333,
+   "frames": 122
+  },
+  "C29-P271": {
+   "prompt": "dry branches and crisp paper under folded shirts in a leather suitcase, quiet attic room at night",
+   "duration": 3.958333,
+   "frames": 95
+  },
+  "C30-P28": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.916667,
+   "frames": 70
+  },
+  "C31-P29": {
+   "prompt": "a wool scarf laid on shirts, a leather suitcase lid closed and pressed down, creaking leather, quiet attic room at night",
+   "duration": 4.958333,
+   "frames": 119
+  },
+  "C32-P30": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 2.5,
+   "frames": 60
+  },
+  "C33-P31": {
+   "prompt": "leather straps pulled tight, metal buckles clinking, creaking leather suitcase, quiet attic room at night",
+   "duration": 3.958333,
+   "frames": 95
+  },
+  "C34-P32": {
+   "prompt": "silence of a quiet room at night, distant house",
+   "duration": 1.791667,
+   "frames": 43
+  },
+  "C35-P33": {
+   "prompt": "leather straps handled, quiet attic room at night",
+   "duration": 4.666667,
+   "frames": 112
+  },
+  "C36-P34": {
+   "prompt": "silence of a quiet room at night",
+   "duration": 1.916667,
+   "frames": 46
+  },
+  "C37-P35": {
+   "prompt": "faint fabric rustle, quiet attic room at night",
+   "duration": 3.958333,
+   "frames": 95
+  },
+  "C38-P36": {
+   "prompt": "footsteps leaving into a corridor, a wooden door closing softly",
+   "duration": 2.791667,
+   "frames": 67
+  },
+  "C39-P37": {
+   "prompt": "a woman stands up, footsteps on a tiled floor, a door opens and closes, a wooden door, slow footsteps, a light switch click, then silence",
+   "duration": 16.0,
+   "frames": 384
+  }
+ }
+}

@@ -1,0 +1,671 @@
+{
+ "cuadro": "III-2",
+ "titulo": "III.2 Fuera de la casa",
+ "decorado": "exterior-noche",
+ "luz": "noche",
+ "fps": 24,
+ "duracion": 82.04166666666667,
+ "personajes": {
+  "Carlos": {
+   "color": "#d9b75e",
+   "estatura": 1.76,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     5.05,
+     -1.0
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta-galeria",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Enrique": {
+   "color": "#7fa3c2",
+   "estatura": 1.7,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.0,
+     0.95
+    ],
+    "angulo": 0.0,
+    "sentado": false,
+    "marca": "ventanita",
+    "asiento": null,
+    "suelo": 3.2
+   }
+  },
+  "Nieve": {
+   "color": "#f4f4f4",
+   "estatura": 1.8,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -12.0,
+     -9.0
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "nieve-entra",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  }
+ },
+ "objetos": {},
+ "planos": [
+  {
+   "n": 1,
+   "camara": "general",
+   "inicio": 0.0,
+   "linea": 8,
+   "fin": 5.5
+  },
+  {
+   "n": 2,
+   "camara": "general",
+   "inicio": 5.5,
+   "linea": 14,
+   "fin": 7.916666666666667
+  },
+  {
+   "n": 3,
+   "camara": "hacia-cuerda",
+   "inicio": 7.916666666666667,
+   "linea": 16,
+   "fin": 18.75
+  },
+  {
+   "n": 4,
+   "camara": "carlos-noche",
+   "inicio": 18.75,
+   "linea": 19,
+   "fin": 23.75
+  },
+  {
+   "n": 5,
+   "camara": "frase",
+   "inicio": 23.75,
+   "linea": 23,
+   "fin": 34.916666666666664
+  },
+  {
+   "n": 6,
+   "camara": "hacia-ventanita",
+   "inicio": 34.916666666666664,
+   "linea": 30,
+   "fin": 35.833333333333336
+  },
+  {
+   "n": 7,
+   "camara": "hacia-ventanita",
+   "inicio": 35.833333333333336,
+   "linea": 33,
+   "fin": 36.708333333333336
+  },
+  {
+   "n": 8,
+   "camara": "desde-ventanita",
+   "inicio": 36.708333333333336,
+   "linea": 36,
+   "fin": 38.708333333333336
+  },
+  {
+   "n": 9,
+   "camara": "hacia-ventanita",
+   "inicio": 38.708333333333336,
+   "linea": 38,
+   "fin": 48.083333333333336
+  },
+  {
+   "n": 10,
+   "camara": "carlos-noche",
+   "inicio": 48.083333333333336,
+   "linea": 47,
+   "fin": 53.083333333333336
+  },
+  {
+   "n": 11,
+   "camara": "hacia-ladera",
+   "inicio": 53.083333333333336,
+   "linea": 51,
+   "fin": 64.79166666666667
+  },
+  {
+   "n": 12,
+   "camara": "hacia-ladera",
+   "inicio": 64.79166666666667,
+   "linea": 55,
+   "fin": 82.04166666666667
+  }
+ ],
+ "replicas": [
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Porque soy homosexual.",
+   "inicio": 30.208333333333332,
+   "fin": 31.041666666666668,
+   "voces": [
+    {
+     "duracion": 0.817,
+     "oido": "¿Por qué soy homosexual?",
+     "personaje": "Carlos",
+     "recorte": 1.673,
+     "similitud": 0.93,
+     "texto": "Porque soy homosexual.",
+     "audio": "voces/f24f47a70eda343b6527.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 25
+  },
+  {
+   "personaje": "Enrique",
+   "nombre": "ENRIQUE",
+   "texto": "¿Qué dices?",
+   "inicio": 35.833333333333336,
+   "fin": 36.291666666666664,
+   "voces": [
+    {
+     "duracion": 0.467,
+     "oido": "¿Qué dices?",
+     "personaje": "Enrique",
+     "recorte": 1.989,
+     "similitud": 1.0,
+     "texto": "¿Qué dices?",
+     "audio": "voces/f7c42c0cac0ea2fbebf2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 34
+  },
+  {
+   "personaje": "Lorenzo",
+   "nombre": "VOZ DE LORENZO",
+   "texto": "Cierra, que entra frío.",
+   "inicio": 38.708333333333336,
+   "fin": 41.375,
+   "voces": [
+    {
+     "duracion": 2.647,
+     "oido": "Cierra, que entra frío.",
+     "personaje": "Lorenzo",
+     "recorte": 0.501,
+     "similitud": 1.0,
+     "texto": "Cierra, que entra frío.",
+     "audio": "voces/b128d5a0e1782b3461ce.mp3"
+    }
+   ],
+   "off": true,
+   "linea": 39
+  }
+ ],
+ "acciones": [
+  {
+   "persona": "Carlos",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      5.05,
+      -1.0
+     ],
+     [
+      6.049999999993253,
+      -0.9999963267948967
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta-galeria"
+   },
+   "inicio": 5.5,
+   "fin": 6.416666666666667,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "abrocharse"
+   },
+   "nombres": {
+    "gesto": "abrocharse"
+   },
+   "inicio": 6.416666666666667,
+   "fin": 7.916666666666667,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      6.049999999993253,
+      -0.9999963267948967
+     ],
+     [
+      5.27,
+      -2.6718
+     ],
+     [
+      5.1118,
+      -2.81
+     ],
+     [
+      -3.0,
+      -4.4
+     ],
+     [
+      -4.5,
+      -5.0
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "por": "junto-cuerda",
+    "marca": "ante-cuerda"
+   },
+   "inicio": 7.916666666666667,
+   "fin": 18.75,
+   "linea": 17,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "abrazar"
+   },
+   "nombres": {
+    "gesto": "abrazar"
+   },
+   "inicio": 18.75,
+   "fin": 20.75,
+   "linea": 20,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirarse-manos"
+   },
+   "nombres": {
+    "gesto": "mirarse-manos"
+   },
+   "inicio": 20.75,
+   "fin": 23.75,
+   "linea": 20,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -4.5,
+      -5.0
+     ],
+     [
+      -3.0,
+      -4.4
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "junto-cuerda"
+   },
+   "inicio": 23.75,
+   "fin": 25.208333333333332,
+   "linea": 24,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.0,
+      0.0,
+      1.5
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "fachada"
+   },
+   "inicio": 25.208333333333332,
+   "fin": 27.708333333333332,
+   "linea": 24,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.0,
+      -20.0,
+      2.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "lejos"
+   },
+   "inicio": 27.708333333333332,
+   "fin": 30.208333333333332,
+   "linea": 24,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 30.208333333333332,
+   "fin": 31.041666666666668,
+   "linea": 25,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.0,
+      0.95
+     ],
+     [
+      -2.0,
+      -0.050000000000000044
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": 0.0,
+    "suelo": 3.2
+   },
+   "nombres": {
+    "puerta": "ventanita"
+   },
+   "inicio": 34.916666666666664,
+   "fin": 35.833333333333336,
+   "linea": 32,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Enrique"
+    }
+   },
+   "nombres": {
+    "objetivo": "Enrique"
+   },
+   "inicio": 35.833333333333336,
+   "fin": 36.333333333333336,
+   "linea": 34,
+   "auto": true
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 35.833333333333336,
+   "fin": 36.291666666666664,
+   "linea": 34,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Enrique"
+    }
+   },
+   "nombres": {
+    "objetivo": "Enrique"
+   },
+   "inicio": 36.708333333333336,
+   "fin": 38.708333333333336,
+   "linea": 37,
+   "auto": false
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 41.75,
+   "fin": 44.25,
+   "linea": 42,
+   "auto": false
+  },
+  {
+   "persona": "Enrique",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -2.0,
+      -0.050000000000000044
+     ],
+     [
+      -2.0,
+      0.95
+     ],
+     [
+      -2.0,
+      1.95
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": 3.141592653589793
+   },
+   "nombres": {
+    "puerta": "ventanita"
+   },
+   "inicio": 44.25,
+   "fin": 46.083333333333336,
+   "linea": 42,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "cara-arriba"
+   },
+   "nombres": {
+    "gesto": "cara-arriba"
+   },
+   "inicio": 48.083333333333336,
+   "fin": 53.083333333333336,
+   "linea": 49,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -3.0,
+      -4.4
+     ],
+     [
+      -2.19,
+      -5.3482
+     ],
+     [
+      -2.0,
+      -16.0
+     ],
+     [
+      -2.000007346410207,
+      -16.999999999973014
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": -7.346410206832132e-06
+   },
+   "nombres": {
+    "puerta": "lo-oscuro"
+   },
+   "inicio": 53.083333333333336,
+   "fin": 64.79166666666667,
+   "linea": 52,
+   "auto": false
+  },
+  {
+   "persona": "Nieve",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -12.0,
+      -9.0
+     ],
+     [
+      -11.000000000006747,
+      -8.999996326794896
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "nieve-entra"
+   },
+   "inicio": 64.79166666666667,
+   "fin": 65.70833333333333,
+   "linea": 56,
+   "auto": false
+  },
+  {
+   "persona": "Nieve",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -11.000000000006747,
+      -8.999996326794896
+     ],
+     [
+      -2.0,
+      -11.0
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "camino"
+   },
+   "inicio": 65.70833333333333,
+   "fin": 74.08333333333333,
+   "linea": 56,
+   "auto": false
+  },
+  {
+   "persona": "Nieve",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -2.0,
+      -11.0
+     ],
+     [
+      -2.0,
+      -16.0
+     ],
+     [
+      -2.000007346410207,
+      -16.999999999973014
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -7.346410206832132e-06
+   },
+   "nombres": {
+    "puerta": "lo-oscuro"
+   },
+   "inicio": 74.08333333333333,
+   "fin": 79.54166666666667,
+   "linea": 56,
+   "auto": false
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "campanadas-3",
+   "inicio": 1.5,
+   "vol": -10.0,
+   "linea": 10
+  },
+  {
+   "nombre": "ventana",
+   "inicio": 34.916666666666664,
+   "vol": 0.0,
+   "linea": 31
+  },
+  {
+   "nombre": "ventana",
+   "inicio": 46.083333333333336,
+   "vol": 0.0,
+   "linea": 43
+  },
+  {
+   "nombre": "viento",
+   "inicio": 48.083333333333336,
+   "vol": 0.0,
+   "linea": 48
+  }
+ ],
+ "avisos": []
+}

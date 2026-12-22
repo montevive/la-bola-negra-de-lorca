@@ -1,0 +1,16 @@
+{
+ "dia": 6,
+ "fecha": "1936-07-19",
+ "fecha_larga": "domingo 19 de julio de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [],
+ "presentes_nombres": [],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

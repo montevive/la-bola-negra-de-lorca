@@ -1,0 +1,502 @@
+{
+ "negative_default": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+ "cuts": {
+  "W01-P1": {
+   "prompt": "wooden chairs lifted down from marble tables and set on a wooden floor, chair legs knocking on the floor, footsteps",
+   "frames": 85,
+   "duration": 3.541667,
+   "plano": "P1",
+   "codigo": "A-G1-P01-v5-1080  0,5-4,0 s"
+  },
+  "W02-P2": {
+   "prompt": "quiet large room, a wooden chair set down on a wooden floor in the distance",
+   "frames": 65,
+   "duration": 2.708333,
+   "plano": "P2",
+   "codigo": "A-P02 (corte v1)"
+  },
+  "W03-P3": {
+   "prompt": "quiet large room, faint footsteps on a wooden floor",
+   "frames": 43,
+   "duration": 1.791667,
+   "plano": "P3",
+   "codigo": "A-P03-canon  0,8-2,6 s"
+  },
+  "W04-P4": {
+   "prompt": "a door opens, footsteps on a wooden parquet floor, a walking cane tapping on the floor, a boy's footsteps passing by",
+   "frames": 92,
+   "duration": 3.833333,
+   "plano": "P4",
+   "codigo": "A-P04-v4-1080  1,2-5,0 s (saluda en cuadro)"
+  },
+  "W05-P5": {
+   "prompt": "leather armchair creak, quiet large room",
+   "frames": 67,
+   "duration": 2.791667,
+   "plano": "P5",
+   "codigo": "B1-burg-mesa  3,9-6,7 s"
+  },
+  "W06-P6": {
+   "prompt": "a walking cane tapping on a wooden floor, slow footsteps, quiet room",
+   "frames": 138,
+   "duration": 5.75,
+   "plano": "P6",
+   "codigo": "A-P06 (corte v1)"
+  },
+  "W07-P7": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 39,
+   "duration": 1.625,
+   "plano": "P7",
+   "codigo": "B2-P07-mesa  2,1-3,7 s"
+  },
+  "W08-P8": {
+   "prompt": "slow footsteps on a wooden floor, a walking cane tapping, an old man sitting down in a leather armchair, leather creaking",
+   "frames": 136,
+   "duration": 5.666667,
+   "plano": "P8",
+   "codigo": "A-P08 (corte v1)"
+  },
+  "W09-P9": {
+   "prompt": "a door opens, footsteps on a wooden parquet floor, a leather briefcase rustling",
+   "frames": 97,
+   "duration": 4.041667,
+   "plano": "P9",
+   "codigo": "A-P09 (corte v1)"
+  },
+  "W10-P10": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 56,
+   "duration": 2.333333,
+   "plano": "P10",
+   "codigo": "A-P10 (corte v1)"
+  },
+  "W11-P11": {
+   "prompt": "footsteps on a wooden floor, a leather briefcase rustling, quiet large room",
+   "frames": 135,
+   "duration": 5.625,
+   "plano": "P11",
+   "codigo": "U-P11-v7-1080  0,4-6,0 s (Sexifonte le escucha)"
+  },
+  "W12-P12": {
+   "prompt": "a leather briefcase set down on a felt-covered table, a small metal key placed on felt",
+   "frames": 42,
+   "duration": 1.75,
+   "plano": "P12",
+   "codigo": "A-C1-P12-v2  0-1,75 s (sin la llave)"
+  },
+  "W13-P13": {
+   "prompt": "a door opens, two men's footsteps on a wooden parquet floor",
+   "frames": 121,
+   "duration": 5.041667,
+   "plano": "P13",
+   "codigo": "A-P13 (corte v1)"
+  },
+  "W14-P14": {
+   "prompt": "footsteps on a wooden floor, quiet large room",
+   "frames": 92,
+   "duration": 3.833333,
+   "plano": "P14",
+   "codigo": "A-G2-P14-P17-v14-1080  0-3,85 s"
+  },
+  "W15-P15": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 51,
+   "duration": 2.125,
+   "plano": "P15",
+   "codigo": "B1-burg-mesa  11,5-13,6 s"
+  },
+  "W16-P16-P17": {
+   "prompt": "men sitting down in leather armchairs, leather creaking, footsteps on a wooden floor, folded newspapers laid down on a small marble side table",
+   "frames": 181,
+   "duration": 7.541667,
+   "plano": "P16-P17",
+   "codigo": "A-G2-P14-P17-v14-1080  5,5-13,0 s"
+  },
+  "W17-P18": {
+   "prompt": "leather armchair creak, faint newspaper rustle",
+   "frames": 111,
+   "duration": 4.625,
+   "plano": "P18",
+   "codigo": "A-P18 (corte v1)"
+  },
+  "W18-P19": {
+   "prompt": "a door opens, footsteps on a wooden parquet floor, men sitting down in leather armchairs, leather creaking",
+   "frames": 164,
+   "duration": 6.833333,
+   "plano": "P19",
+   "codigo": "B-P19 (corte v1)"
+  },
+  "W19-P20": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 128,
+   "duration": 5.333333,
+   "plano": "P20",
+   "codigo": "B-P20 (corte v1) + voz nueva del Socio cuarto"
+  },
+  "W20-P21": {
+   "prompt": "leather armchair creak, faint newspaper rustle, quiet room",
+   "frames": 80,
+   "duration": 3.333333,
+   "plano": "P21",
+   "codigo": "B-P21 (corte v1)"
+  },
+  "W21-P22": {
+   "prompt": "quiet large room, faint leather armchair creaks",
+   "frames": 179,
+   "duration": 7.458333,
+   "plano": "P22",
+   "codigo": "B-G3-P22-P27-v5-1080  0-7,45 s"
+  },
+  "W22-P23": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 46,
+   "duration": 1.916667,
+   "plano": "P23",
+   "codigo": "B-P23 (corte v1)"
+  },
+  "W23-P24": {
+   "prompt": "quiet large room, faint leather armchair creak",
+   "frames": 104,
+   "duration": 4.333333,
+   "plano": "P24",
+   "codigo": "B3-P24-P26-mesa  0,4-4,75 s"
+  },
+  "W24-P25": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 30,
+   "duration": 1.25,
+   "plano": "P25",
+   "codigo": "B-P25 (corte v1)"
+  },
+  "W25-P26": {
+   "prompt": "quiet room, faint leather creak",
+   "frames": 37,
+   "duration": 1.541667,
+   "plano": "P26",
+   "codigo": "B3-P24-P26-mesa  6,3-7,85 s"
+  },
+  "W26-P27": {
+   "prompt": "quiet large room, faint leather armchair creak",
+   "frames": 62,
+   "duration": 2.583333,
+   "plano": "P27",
+   "codigo": "B-G3-P22-P27-v5-1080  7,45-10,0 s"
+  },
+  "W27-P28": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 30,
+   "duration": 1.25,
+   "plano": "P28",
+   "codigo": "B-P28-P30-cuarto-vozA-1080  0-1,25 s"
+  },
+  "W28-P29": {
+   "prompt": "quiet large room, faint leather armchair creak",
+   "frames": 74,
+   "duration": 3.083333,
+   "plano": "P29",
+   "codigo": "B-G4-P29-P31-v6-mezcla3-1080  1,6-4,65 s («cortijo» regenerado)"
+  },
+  "W29-P30": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 25,
+   "duration": 1.041667,
+   "plano": "P30",
+   "codigo": "B-P28-P30-cuarto-vozA-1080  2,9-4,0 s"
+  },
+  "W30-P31": {
+   "prompt": "quiet large room, faint leather armchair creak",
+   "frames": 66,
+   "duration": 2.75,
+   "plano": "P31",
+   "codigo": "B-G4-P29-P31-v6-mezcla-1080  6,3-9,0 s"
+  },
+  "W31-P32": {
+   "prompt": "a door opens, firm footsteps on a wooden parquet floor, leather armchairs creaking as men half rise",
+   "frames": 89,
+   "duration": 3.708333,
+   "plano": "P32",
+   "codigo": "C-P32 (corte v1)"
+  },
+  "W32-P33": {
+   "prompt": "footsteps on a wooden parquet floor, a man sits down in a leather armchair, a newspaper taken from a wooden rod, a newspaper unfolded and rustling",
+   "frames": 188,
+   "duration": 7.833333,
+   "plano": "P33",
+   "codigo": "C-G5-P33-v5-1080  4,2-12,0 s"
+  },
+  "W33-P34": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 44,
+   "duration": 1.833333,
+   "plano": "P34",
+   "codigo": "C-P34 (corte v1)"
+  },
+  "W34-P35": {
+   "prompt": "a newspaper page turned, paper rustling, a 1930s car engine approaching outside in the distance",
+   "frames": 34,
+   "duration": 1.416667,
+   "plano": "P35",
+   "codigo": "C-P35 (corte v1)"
+  },
+  "W35-P37": {
+   "prompt": "a 1930s car engine driving slowly on a cobblestone street, tyres rolling on cobbles, the car stops, engine idling",
+   "frames": 90,
+   "duration": 3.75,
+   "plano": "P37",
+   "codigo": "D-P37 (corte v1)  0-3,75 s"
+  },
+  "W36-P38": {
+   "prompt": "a car engine idling outside, muffled through window glass, quiet large room",
+   "frames": 80,
+   "duration": 3.333333,
+   "plano": "P38",
+   "codigo": "C-G6-P38-v4-1080  0,3-3,6 s"
+  },
+  "W37-P39": {
+   "prompt": "a car engine idling outside, muffled through window glass, a car door closing outside, footsteps on the pavement outside",
+   "frames": 97,
+   "duration": 4.041667,
+   "plano": "P39",
+   "codigo": "D-P39-jm  0,5-4,5 s"
+  },
+  "W38-P40": {
+   "prompt": "a door opens, quick footsteps on a wooden parquet floor, leather gloves pulled off",
+   "frames": 109,
+   "duration": 4.541667,
+   "plano": "P40",
+   "codigo": "D-P40-v4-1080  0,5-5,0 s (acaba como el P41)"
+  },
+  "W39-P41": {
+   "prompt": "a door opens, quick footsteps on a wooden parquet floor, leather gloves pulled off",
+   "frames": 121,
+   "duration": 5.041667,
+   "plano": "P41",
+   "codigo": "D-P41-v5-mezcla-1080  0-5,0 s («mediodía» regenerado)"
+  },
+  "W40-P42": {
+   "prompt": "a man gets up from a leather armchair, leather creaking, footsteps on a wooden floor",
+   "frames": 73,
+   "duration": 3.041667,
+   "plano": "P42",
+   "codigo": "E-K-P42-v5b-1080  2,0-5,0 s (sin el salto de los 2,0 s)"
+  },
+  "W41-P43": {
+   "prompt": "footsteps on a wooden parquet floor, a man walks up to a felt-covered table and stops, quiet large room",
+   "frames": 120,
+   "duration": 5.0,
+   "plano": "P43",
+   "codigo": "U-P43-v6-1080  0-5,0 s"
+  },
+  "W42-P44a": {
+   "prompt": "quick footsteps on a wooden parquet floor, a young man walks to a table, quiet large room",
+   "frames": 120,
+   "duration": 5.0,
+   "plano": "P44a",
+   "codigo": "U-P44a-v7-1080  0-5,0 s (corte seco; «Gracias» silenciado)"
+  },
+  "W43-P44i1": {
+   "prompt": "two small wooden balls placed softly into a palm, hands closing, faint fabric rustle, very quiet",
+   "frames": 98,
+   "duration": 4.083333,
+   "plano": "P44i1",
+   "codigo": "E-I-P44i1-col  0,5-4,6 s"
+  },
+  "W44-P44i2": {
+   "prompt": "hands slipping under a cloth, faint fabric rustle, very quiet",
+   "frames": 120,
+   "duration": 5.0,
+   "plano": "P44i2",
+   "codigo": "E-I-P44i2-a-reencuadre  0-5,0 s"
+  },
+  "W45-P45": {
+   "prompt": "a car engine idling softly on a quiet street",
+   "frames": 49,
+   "duration": 2.041667,
+   "plano": "P45",
+   "codigo": "E6-P45 (C2-P45-kling-854 3,0-5,0 s)"
+  },
+  "W46-P46a": {
+   "prompt": "slow footsteps on a wooden floor, a small wooden ball placed into a palm, faint fabric rustle, quiet room",
+   "frames": 180,
+   "duration": 7.5,
+   "plano": "P46a",
+   "codigo": "U-P46a-v6-1080  0-7,5 s"
+  },
+  "W47-P46i": {
+   "prompt": "hands slipping under a cloth, faint fabric rustle, very quiet",
+   "frames": 120,
+   "duration": 5.0,
+   "plano": "P46i",
+   "codigo": "E-I-P46i-col-c-mezcla  0-5,0 s"
+  },
+  "W48-P46c": {
+   "prompt": "footsteps on a wooden floor, small wooden balls placed into a palm, faint fabric rustle, quiet room",
+   "frames": 137,
+   "duration": 5.708333,
+   "plano": "P46c",
+   "codigo": "U-P46c-v6-1080  0-5,7 s («Gracias» silenciado)"
+  },
+  "W49-P47": {
+   "prompt": "two women's heels on a stone pavement, footsteps on a sidewalk, a quiet street, a car engine idling softly",
+   "frames": 360,
+   "duration": 15.0,
+   "plano": "P47",
+   "codigo": "E-A-P47-col  0-15,0 s"
+  },
+  "W50-P49": {
+   "prompt": "leather armchair creak",
+   "frames": 18,
+   "duration": 0.75,
+   "plano": "P49",
+   "codigo": "F-P49 (P2-P49 3,00-3,75 s)"
+  },
+  "W51-P50a": {
+   "prompt": "slow footsteps on a wooden parquet floor, quiet large room",
+   "frames": 42,
+   "duration": 1.75,
+   "plano": "P50a",
+   "codigo": "U-P50-P51-v8-1080  2,4-4,17 s"
+  },
+  "W52-P50pp": {
+   "prompt": "quiet room, faint fabric rustle",
+   "frames": 108,
+   "duration": 4.5,
+   "plano": "P50pp",
+   "codigo": "F-P50pp (PP2-P50-padre-kling-854 0,3-4,8 s)"
+  },
+  "W53-P50i": {
+   "prompt": "faint fabric rustle, very quiet",
+   "frames": 60,
+   "duration": 2.5,
+   "plano": "P50i",
+   "codigo": "F-I-P50i-rest  0,3-2,8 s"
+  },
+  "W54-P51": {
+   "prompt": "footsteps on a wooden parquet floor, a man sits down in a leather armchair, newspaper rustling",
+   "frames": 133,
+   "duration": 5.541667,
+   "plano": "P51",
+   "codigo": "U-P50-P51-v8-1080  7,5-13,0 s"
+  },
+  "W55-P52": {
+   "prompt": "small wooden balls rolling and clicking softly on a felt-covered table, balls slid apart with fingers, quiet room",
+   "frames": 108,
+   "duration": 4.5,
+   "plano": "P52",
+   "codigo": "F-C-P52-r  0-4,5 s (a los 4,8 s una negra se vuelve blanca)"
+  },
+  "W56-P52b": {
+   "prompt": "very quiet room, faint fabric rustle",
+   "frames": 84,
+   "duration": 3.5,
+   "plano": "P52b",
+   "codigo": "F-I-P52b  0-3,5 s"
+  },
+  "W57-P53": {
+   "prompt": "heavy footsteps on a wooden floor, a man's hip bumps against a wooden table as he walks past, the table jolts, a small wooden ball falls off the table onto a tiled floor, bounces twice and rolls to a stop",
+   "frames": 121,
+   "duration": 5.041667,
+   "plano": "P53",
+   "codigo": "U-P53-v8-1080  0-5,0 s (simulación de Blender)"
+  },
+  "W58-P54": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 92,
+   "duration": 3.833333,
+   "plano": "P54",
+   "codigo": "G-P54 (corte v1, sin el bote) + voz nueva del Socio cuarto"
+  },
+  "W59-P55": {
+   "prompt": "a small metal key, a man putting a key into his waistcoat pocket, faint fabric rustle, quiet room",
+   "frames": 133,
+   "duration": 5.541667,
+   "plano": "P55",
+   "codigo": "U-P55-v6-1080  0,5-6,0 s"
+  },
+  "W60-P56": {
+   "prompt": "leather gloves pulled on, faint fabric rustle",
+   "frames": 70,
+   "duration": 2.916667,
+   "plano": "P56",
+   "codigo": "G-P56 (corte v1)"
+  },
+  "W61-P57": {
+   "prompt": "slow footsteps on a wooden floor, a walking cane tapping, newspaper rustling",
+   "frames": 89,
+   "duration": 3.708333,
+   "plano": "P57",
+   "codigo": "G-P57 (corte v1)"
+  },
+  "W62-P58": {
+   "prompt": "slow footsteps on a wooden floor, a walking cane tapping, newspaper rustling",
+   "frames": 73,
+   "duration": 3.041667,
+   "plano": "P58",
+   "codigo": "G-P58 (corte v1)"
+  },
+  "W63-P59": {
+   "prompt": "quiet large room, faint footsteps",
+   "frames": 109,
+   "duration": 4.541667,
+   "plano": "P59",
+   "codigo": "U-P59-v6-1080  1,5-6,0 s"
+  },
+  "W64-P60": {
+   "prompt": "a newspaper page turned, paper rustling",
+   "frames": 92,
+   "duration": 3.833333,
+   "plano": "P60",
+   "codigo": "G-P60-pagina-mezcla  0,2-4,0 s"
+  },
+  "W65-P61": {
+   "prompt": "leather gloves pulled on, faint fabric rustle",
+   "frames": 51,
+   "duration": 2.125,
+   "plano": "P61",
+   "codigo": "G-P61 (corte v1)"
+  },
+  "W66-P62": {
+   "prompt": "newspaper rustling softly",
+   "frames": 65,
+   "duration": 2.708333,
+   "plano": "P62",
+   "codigo": "G-P62 (corte v1)"
+  },
+  "W67-P63": {
+   "prompt": "quick footsteps on a wooden parquet floor walking away, a door",
+   "frames": 52,
+   "duration": 2.166667,
+   "plano": "P63",
+   "codigo": "G-P63 (corte v1)"
+  },
+  "W68-P64": {
+   "prompt": "a 1930s car engine starting and driving away outside, muffled through window glass",
+   "frames": 92,
+   "duration": 3.833333,
+   "plano": "P64",
+   "codigo": "G-P64 (corte v1)"
+  },
+  "W69-P65": {
+   "prompt": "footsteps on a wooden floor, a man crouches behind a table, a small wooden ball picked up from a tiled floor, a wooden ball dropped into a ceramic bowl of balls",
+   "frames": 241,
+   "duration": 10.041667,
+   "plano": "P65",
+   "codigo": "U-P65-v6-1080  0-10,0 s"
+  },
+  "W70-P66": {
+   "prompt": "leather armchair creak, quiet room",
+   "frames": 90,
+   "duration": 3.75,
+   "plano": "P66",
+   "codigo": "B4-P66-mesa  0,8-4,55 s"
+  },
+  "W71-P67": {
+   "prompt": "newspaper rustling softly, quiet room",
+   "frames": 97,
+   "duration": 4.041667,
+   "plano": "P67",
+   "codigo": "G-P67 (corte v1)"
+  }
+ }
+}

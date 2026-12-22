@@ -1,0 +1,26 @@
+{
+ "dia": 9,
+ "fecha": "1936-07-22",
+ "fecha_larga": "miércoles 22 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "calor",
+ "narracion": "El calor no deja hacer nada hasta que cae el sol: solo de noche se puede trabajar un rato.",
+ "tiempo": "calor, con algo de fresco al anochecer",
+ "presentes": [
+  "padre",
+  "madre",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Tu madre te cuenta la historia de una novia de su juventud que se quedó para vestir santos."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

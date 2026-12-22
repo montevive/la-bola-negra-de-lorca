@@ -1,0 +1,383 @@
+{
+ "negative_default": "speech, talking, voices, music, mumbling, murmuring, breathing, singing, piano, piano notes, chord, musical instrument",
+ "cuts": {
+  "P01": {
+   "prompt": "quiet sitting room, a wall clock ticking, faint fabric rustle",
+   "frames": 36,
+   "duration": 1.5,
+   "reutilizado": true
+  },
+  "P02": {
+   "prompt": null,
+   "frames": 84,
+   "duration": 3.5,
+   "reutilizado": true
+  },
+  "P03": {
+   "prompt": "a man shifts and sits up on a velvet chaise longue, upholstery creak, fabric rustle, a wall clock ticking",
+   "frames": 240,
+   "duration": 10.0,
+   "reutilizado": true
+  },
+  "P04": {
+   "prompt": "a wooden door opens, a woman's footsteps on a wooden floor, a wicker basket creaking",
+   "frames": 113,
+   "duration": 4.708333,
+   "reutilizado": true
+  },
+  "P05": {
+   "prompt": "faint upholstery creak, quiet room, a wall clock ticking",
+   "frames": 23,
+   "duration": 0.958333,
+   "reutilizado": true
+  },
+  "P06": {
+   "prompt": "wicker basket creak, straw hat rustle",
+   "frames": 42,
+   "duration": 1.75,
+   "reutilizado": false
+  },
+  "P07": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 51,
+   "duration": 2.125,
+   "reutilizado": true
+  },
+  "P08": {
+   "prompt": "wicker basket creak, straw hat rustle, quiet room",
+   "frames": 100,
+   "duration": 4.166667,
+   "reutilizado": false
+  },
+  "P09": {
+   "prompt": "quiet room, faint fabric rustle",
+   "frames": 38,
+   "duration": 1.583333,
+   "reutilizado": false
+  },
+  "P10": {
+   "prompt": "wicker basket creak, straw hat rustle, quiet room, a wall clock ticking",
+   "frames": 169,
+   "duration": 7.041667,
+   "reutilizado": false
+  },
+  "P11": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 48,
+   "duration": 2.0,
+   "reutilizado": true
+  },
+  "P12": {
+   "prompt": "faint fabric rustle, quiet room, a wall clock ticking",
+   "frames": 233,
+   "duration": 9.708333,
+   "reutilizado": false
+  },
+  "P13": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 35,
+   "duration": 1.458333,
+   "reutilizado": true
+  },
+  "P14": {
+   "prompt": "wicker basket creak, straw hat rustle, quiet room",
+   "frames": 132,
+   "duration": 5.5,
+   "reutilizado": false
+  },
+  "P15": {
+   "prompt": "quiet room, faint fabric rustle",
+   "frames": 34,
+   "duration": 1.416667,
+   "reutilizado": false
+  },
+  "P17": {
+   "prompt": "wicker basket creak, quiet room",
+   "frames": 32,
+   "duration": 1.333333,
+   "reutilizado": false
+  },
+  "P18": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 41,
+   "duration": 1.708333,
+   "reutilizado": true
+  },
+  "P19": {
+   "prompt": "wicker basket creak, straw hat rustle, quiet room",
+   "frames": 99,
+   "duration": 4.125,
+   "reutilizado": false
+  },
+  "P20": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 36,
+   "duration": 1.5,
+   "reutilizado": true
+  },
+  "P21": {
+   "prompt": "a woman's light footsteps on a wooden floor, a wicker basket creaking on her arm, a straw hat rustling",
+   "frames": 193,
+   "duration": 8.041667,
+   "reutilizado": false
+  },
+  "P22": {
+   "prompt": "quiet room, faint fabric rustle",
+   "frames": 80,
+   "duration": 3.333333,
+   "reutilizado": false
+  },
+  "P23": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 71,
+   "duration": 2.958333,
+   "reutilizado": false
+  },
+  "P24": {
+   "prompt": "a woman's soft footsteps on a wooden floor, one step back",
+   "frames": 42,
+   "duration": 1.75,
+   "reutilizado": false
+  },
+  "P25": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 50,
+   "duration": 2.083333,
+   "reutilizado": true
+  },
+  "P26": {
+   "prompt": "faint fabric rustle, quiet room",
+   "frames": 31,
+   "duration": 1.291667,
+   "reutilizado": false
+  },
+  "P27": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 76,
+   "duration": 3.166667,
+   "reutilizado": true
+  },
+  "P28": {
+   "prompt": "faint fabric rustle, quiet room",
+   "frames": 96,
+   "duration": 4.0,
+   "reutilizado": false
+  },
+  "P29": {
+   "prompt": "faint upholstery creak, quiet room, a wall clock ticking",
+   "frames": 131,
+   "duration": 5.458333,
+   "reutilizado": true
+  },
+  "P30": {
+   "prompt": "faint fabric rustle, quiet room",
+   "frames": 70,
+   "duration": 2.916667,
+   "reutilizado": false
+  },
+  "P31": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 34,
+   "duration": 1.416667,
+   "reutilizado": false
+  },
+  "P32": {
+   "prompt": "faint fabric rustle, quiet room",
+   "frames": 60,
+   "duration": 2.5,
+   "reutilizado": false
+  },
+  "P33": {
+   "prompt": "hands slowly opening, trouser fabric rustling, very quiet room",
+   "frames": 84,
+   "duration": 3.5,
+   "reutilizado": false
+  },
+  "P34": {
+   "prompt": "faint upholstery creak, quiet room, a wall clock ticking",
+   "frames": 139,
+   "duration": 5.791667,
+   "reutilizado": false
+  },
+  "P35": {
+   "prompt": "faint fabric rustle, quiet room",
+   "frames": 99,
+   "duration": 4.125,
+   "reutilizado": false
+  },
+  "P36": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 70,
+   "duration": 2.916667,
+   "reutilizado": false
+  },
+  "P37": {
+   "prompt": "a man gets up abruptly from a velvet chaise longue, upholstery creak, footsteps on a wooden floor",
+   "frames": 121,
+   "duration": 5.041667,
+   "reutilizado": true
+  },
+  "P38": {
+   "prompt": "distant footsteps on a staircase fading away, quiet room",
+   "frames": 43,
+   "duration": 1.791667,
+   "reutilizado": false
+  },
+  "P39": {
+   "prompt": "faint upholstery creak, quiet room",
+   "frames": 24,
+   "duration": 1.0,
+   "reutilizado": false
+  },
+  "P40": {
+   "prompt": "a man sits down on a velvet chaise longue, a book picked up and opened, pages rustling, a woman's soft footsteps on a wooden floor, leaves of a flower bouquet rustling",
+   "frames": 71,
+   "duration": 2.958333,
+   "reutilizado": false
+  },
+  "P41": {
+   "prompt": "quiet room, faint fabric rustle",
+   "frames": 35,
+   "duration": 1.458333,
+   "reutilizado": false
+  },
+  "P42": {
+   "prompt": "a book page rustle, quiet room",
+   "frames": 39,
+   "duration": 1.625,
+   "reutilizado": true
+  },
+  "P43": {
+   "prompt": "a woman walks in on a wooden floor, a leather piano bench creaks as she sits down, faint fabric rustle, quiet room",
+   "frames": 242,
+   "duration": 10.083333,
+   "reutilizado": true
+  },
+  "P44": {
+   "prompt": "a book page rustle, quiet room",
+   "frames": 49,
+   "duration": 2.041667,
+   "reutilizado": true
+  },
+  "P45": {
+   "prompt": "a wooden piano lid closed with a soft thud",
+   "frames": 52,
+   "duration": 2.166667,
+   "reutilizado": true
+  },
+  "P46": {
+   "prompt": null,
+   "frames": 163,
+   "duration": 6.791667,
+   "reutilizado": true
+  },
+  "P47": {
+   "prompt": "quiet room, faint piano bench creak",
+   "frames": 60,
+   "duration": 2.5,
+   "reutilizado": true
+  },
+  "P48": {
+   "prompt": "quiet room, faint upholstery creak",
+   "frames": 36,
+   "duration": 1.5,
+   "reutilizado": false
+  },
+  "P49": {
+   "prompt": "slow footsteps climbing a wooden staircase outside the door, footsteps passing in a corridor, a door opens and closes in the distance",
+   "frames": 106,
+   "duration": 4.416667,
+   "reutilizado": true
+  },
+  "P50": {
+   "prompt": "quiet room, a woman sitting still on a wooden stool, faint fabric rustle, a soft wooden creak",
+   "frames": 48,
+   "duration": 2.0,
+   "reutilizado": false
+  },
+  "P51": {
+   "prompt": "a book page rustle, quiet room",
+   "frames": 32,
+   "duration": 1.333333,
+   "reutilizado": true
+  },
+  "P52": {
+   "prompt": "quiet room, faint piano bench creak",
+   "frames": 63,
+   "duration": 2.625,
+   "reutilizado": true
+  },
+  "P53": {
+   "prompt": "a book page rustle, quiet room",
+   "frames": 65,
+   "duration": 2.708333,
+   "reutilizado": true
+  },
+  "P54": {
+   "prompt": "quiet room, a woman sitting still on a wooden stool, faint fabric rustle, a soft wooden creak",
+   "frames": 51,
+   "duration": 2.125,
+   "reutilizado": false
+  },
+  "P55": {
+   "prompt": "faint upholstery creak, quiet room, a wall clock ticking",
+   "frames": 207,
+   "duration": 8.625,
+   "reutilizado": false
+  },
+  "P56": {
+   "prompt": "a woman's footsteps on a wooden floor, a straw hat picked up and set down on a wooden table, a wall clock ticking, quiet room",
+   "frames": 239,
+   "duration": 9.958333,
+   "reutilizado": false
+  },
+  "P57": {
+   "prompt": "quiet room, a wall clock ticking",
+   "frames": 23,
+   "duration": 0.958333,
+   "reutilizado": false
+  },
+  "P58": {
+   "prompt": "a faint electric bell rings once far away in the house, then distant footsteps in a corridor, a door opens and closes far away, footsteps approaching and stopping behind a closed door",
+   "frames": 147,
+   "duration": 6.125,
+   "reutilizado": false
+  },
+  "P59": {
+   "prompt": "footsteps stop at the doorway, a wooden door creaks",
+   "frames": 114,
+   "duration": 4.75,
+   "reutilizado": true
+  },
+  "P60": {
+   "prompt": "quiet room, a wall clock ticking",
+   "frames": 49,
+   "duration": 2.041667,
+   "reutilizado": false
+  },
+  "P61": {
+   "prompt": "an old man's footsteps walking away down a corridor, a book set down on a velvet sofa, a man stands up, a man's footsteps on a wooden floor walking out through an open door",
+   "frames": 112,
+   "duration": 4.666667,
+   "reutilizado": false
+  },
+  "P62": {
+   "prompt": "a man's footsteps on a wooden floor walking out through an open door into a corridor",
+   "frames": 145,
+   "duration": 6.041667,
+   "reutilizado": false
+  },
+  "P63": {
+   "prompt": "a woman's footsteps on a wooden floor, leafy branches pulled out of a ceramic vase, leaves rustling",
+   "frames": 140,
+   "duration": 5.833333,
+   "reutilizado": false
+  }
+ },
+ "disenados": [
+  "P02",
+  "P37",
+  "P46"
+ ],
+ "ambiente": "I1/out/ambiente/gabinete-tarde.wav (el del v2)"
+}

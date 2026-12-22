@@ -1,0 +1,662 @@
+{
+ "nombre": "gabinete",
+ "marcas": {
+  "diván": {
+   "pos": [
+    -0.4,
+    1.1,
+    0.0
+   ],
+   "angulo": 0.0,
+   "asiento": 0.47,
+   "puerta": false
+  },
+  "diván-izq": {
+   "pos": [
+    -1.05,
+    1.1,
+    0.0
+   ],
+   "angulo": 0.0,
+   "asiento": 0.47,
+   "puerta": false
+  },
+  "balcón": {
+   "pos": [
+    2.55,
+    0.0,
+    0.0
+   ],
+   "angulo": 1.5708,
+   "asiento": null,
+   "puerta": false
+  },
+  "calle": {
+   "pos": [
+    5.0,
+    0.0,
+    1.0
+   ],
+   "angulo": 1.5708,
+   "asiento": null,
+   "puerta": false
+  },
+  "puerta-izq": {
+   "pos": [
+    -2.95,
+    -1.2,
+    0.0
+   ],
+   "angulo": 1.5708,
+   "asiento": null,
+   "puerta": true
+  },
+  "ante-puerta": {
+   "pos": [
+    -2.2,
+    -1.2,
+    0.0
+   ],
+   "angulo": -1.5708,
+   "asiento": null,
+   "puerta": false
+  },
+  "ante-piano": {
+   "pos": [
+    1.5,
+    1.45,
+    0.0
+   ],
+   "angulo": -3.1416,
+   "asiento": 0.47,
+   "puerta": false
+  },
+  "centro": {
+   "pos": [
+    -1.35,
+    -0.55,
+    0.0
+   ],
+   "angulo": 2.96,
+   "asiento": null,
+   "puerta": false
+  },
+  "junto-mesa": {
+   "pos": [
+    0.05,
+    -1.0,
+    0.0
+   ],
+   "angulo": 2.4,
+   "asiento": null,
+   "puerta": false
+  },
+  "junto-silla": {
+   "pos": [
+    2.0,
+    -0.6,
+    0.0
+   ],
+   "angulo": 1.9708,
+   "asiento": null,
+   "puerta": false
+  },
+  "mesa": {
+   "pos": [
+    0.65,
+    -0.35,
+    0.8
+   ],
+   "angulo": 0.0,
+   "asiento": null,
+   "puerta": false
+  },
+  "mesa-sombrero": {
+   "pos": [
+    0.38,
+    -0.6,
+    0.8
+   ],
+   "angulo": 0.0,
+   "asiento": null,
+   "puerta": false
+  },
+  "mesa-cesto": {
+   "pos": [
+    0.85,
+    -0.3,
+    0.8
+   ],
+   "angulo": 0.0,
+   "asiento": null,
+   "puerta": false
+  },
+  "sobre-silla": {
+   "pos": [
+    2.4,
+    -1.0,
+    0.5
+   ],
+   "angulo": 0.0,
+   "asiento": null,
+   "puerta": false
+  },
+  "sobre-velador": {
+   "pos": [
+    -1.95,
+    1.3,
+    0.62
+   ],
+   "angulo": 0.0,
+   "asiento": null,
+   "puerta": false
+  }
+ },
+ "camaras": {
+  "general": {
+   "lente": 26.0
+  },
+  "carlos": {
+   "lente": 40.0
+  },
+  "carlos-cerrado": {
+   "lente": 85.0
+  },
+  "hermana": {
+   "lente": 40.0
+  },
+  "hermana-cerrado": {
+   "lente": 85.0
+  },
+  "hacia-balcon": {
+   "lente": 35.0
+  },
+  "hacia-puerta": {
+   "lente": 35.0
+  },
+  "hacia-piano": {
+   "lente": 40.0
+  },
+  "hacia-reloj": {
+   "lente": 50.0
+  },
+  "manos-carlos": {
+   "lente": 50.0
+  }
+ },
+ "objetos": {
+  "reloj": {
+   "pos": [
+    -0.4,
+    2.42,
+    2.3
+   ],
+   "movil": false
+  },
+  "búcaro": {
+   "pos": [
+    0.6,
+    -0.4,
+    0.89
+   ],
+   "movil": false
+  },
+  "libro": {
+   "pos": [
+    -1.95,
+    1.3,
+    0.63
+   ],
+   "movil": true
+  },
+  "sombrero": {
+   "pos": [
+    2.4,
+    -1.0,
+    0.8
+   ],
+   "movil": true
+  },
+  "cesto": {
+   "pos": [
+    2.4,
+    -1.0,
+    0.62
+   ],
+   "movil": true
+  },
+  "azahar": {
+   "pos": [
+    2.45,
+    -1.0,
+    0.78
+   ],
+   "movil": true
+  }
+ },
+ "luces": [
+  "tarde"
+ ],
+ "obstaculos": [
+  {
+   "nombre": "pared izquierda fondo",
+   "poligono": [
+    [
+     -3.2,
+     -0.7
+    ],
+    [
+     -3.0,
+     -0.7
+    ],
+    [
+     -3.0,
+     2.5
+    ],
+    [
+     -3.2,
+     2.5
+    ]
+   ]
+  },
+  {
+   "nombre": "pared izquierda frente",
+   "poligono": [
+    [
+     -3.2,
+     -2.5
+    ],
+    [
+     -3.0,
+     -2.5
+    ],
+    [
+     -3.0,
+     -1.7
+    ],
+    [
+     -3.2,
+     -1.7
+    ]
+   ]
+  },
+  {
+   "nombre": "meridiana",
+   "poligono": [
+    [
+     -1.455,
+     1.14
+    ],
+    [
+     0.62,
+     1.14
+    ],
+    [
+     0.62,
+     1.96
+    ],
+    [
+     -1.455,
+     1.96
+    ]
+   ]
+  },
+  {
+   "nombre": "piano",
+   "poligono": [
+    [
+     0.73,
+     1.68
+    ],
+    [
+     2.27,
+     1.68
+    ],
+    [
+     2.27,
+     2.52
+    ],
+    [
+     0.73,
+     2.52
+    ]
+   ]
+  },
+  {
+   "nombre": "banqueta",
+   "poligono": [
+    [
+     1.27,
+     1.03
+    ],
+    [
+     1.73,
+     1.03
+    ],
+    [
+     1.73,
+     1.38
+    ],
+    [
+     1.27,
+     1.38
+    ]
+   ]
+  },
+  {
+   "nombre": "mesa redonda",
+   "poligono": [
+    [
+     0.15,
+     -0.85
+    ],
+    [
+     1.05,
+     -0.85
+    ],
+    [
+     1.05,
+     0.05
+    ],
+    [
+     0.15,
+     0.05
+    ]
+   ]
+  },
+  {
+   "nombre": "velador libro",
+   "poligono": [
+    [
+     -2.25,
+     1.0
+    ],
+    [
+     -1.65,
+     1.0
+    ],
+    [
+     -1.65,
+     1.6
+    ],
+    [
+     -2.25,
+     1.6
+    ]
+   ]
+  },
+  {
+   "nombre": "silla",
+   "poligono": [
+    [
+     2.18,
+     -1.22
+    ],
+    [
+     2.62,
+     -1.22
+    ],
+    [
+     2.62,
+     -0.78
+    ],
+    [
+     2.18,
+     -0.78
+    ]
+   ]
+  },
+  {
+   "nombre": "pared fondo",
+   "poligono": [
+    [
+     -3.0,
+     2.5
+    ],
+    [
+     3.0,
+     2.5
+    ],
+    [
+     3.0,
+     2.7
+    ],
+    [
+     -3.0,
+     2.7
+    ]
+   ]
+  },
+  {
+   "nombre": "pared delantera",
+   "poligono": [
+    [
+     -3.0,
+     -2.7
+    ],
+    [
+     3.0,
+     -2.7
+    ],
+    [
+     3.0,
+     -2.5
+    ],
+    [
+     -3.0,
+     -2.5
+    ]
+   ]
+  },
+  {
+   "nombre": "pared der fondo",
+   "poligono": [
+    [
+     3.0,
+     0.7
+    ],
+    [
+     3.2,
+     0.7
+    ],
+    [
+     3.2,
+     2.5
+    ],
+    [
+     3.0,
+     2.5
+    ]
+   ]
+  },
+  {
+   "nombre": "pared der frente",
+   "poligono": [
+    [
+     3.0,
+     -2.5
+    ],
+    [
+     3.2,
+     -2.5
+    ],
+    [
+     3.2,
+     -0.7
+    ],
+    [
+     3.0,
+     -0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 0",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 1",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 2",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 3",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 4",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 5",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 6",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  },
+  {
+   "nombre": "lama 7",
+   "poligono": [
+    [
+     3.014,
+     -0.7
+    ],
+    [
+     3.086,
+     -0.7
+    ],
+    [
+     3.086,
+     0.7
+    ],
+    [
+     3.014,
+     0.7
+    ]
+   ]
+  }
+ ]
+}

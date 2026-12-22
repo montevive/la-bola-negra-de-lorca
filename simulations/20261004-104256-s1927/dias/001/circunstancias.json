@@ -1,0 +1,30 @@
+{
+ "dia": 1,
+ "fecha": "1936-07-14",
+ "fecha_larga": "martes 14 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [
+  "Llegas por la mañana a la Huerta de San Vicente, desde Madrid. Han instalado un teléfono y al poco te llama Constantino Ruiz Carnero, director de El Defensor de Granada, para darte la bienvenida. Traes en la maleta las cuatro cuartillas de La bola negra."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 35"
+ ]
+}

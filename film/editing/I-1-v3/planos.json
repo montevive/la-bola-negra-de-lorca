@@ -1,0 +1,1269 @@
+[
+ {
+  "n": 1,
+  "camara": "general",
+  "inicio": 0.0,
+  "duracion": 1.5,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T1-P01-P03-general-v1-mezcla-seedvr2.mp4",
+  "recorte": [
+   0.0,
+   1.5
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 2,
+  "camara": "hacia-reloj",
+  "inicio": 1.5,
+  "duracion": 3.5,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/inserto-P02-reloj-pendulo-v3-sonido.mp4",
+  "recorte": [
+   0.0,
+   3.5
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 3,
+  "camara": "general",
+  "inicio": 5.0,
+  "duracion": 12.458,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T1-P01-P03-general-v1-mezcla-seedvr2.mp4",
+  "recorte": [
+   5.0,
+   15.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 4,
+  "camara": "hacia-puerta",
+  "inicio": 17.458,
+  "duracion": 1.667,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿No ibas a salir?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T2-P04-puerta-v2-seedvr2.mp4",
+  "recorte": [
+   0.3,
+   5.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 5,
+  "camara": "carlos",
+  "inicio": 19.125,
+  "duracion": 0.5,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "No.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   0.0,
+   0.97
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 6,
+  "camara": "hermana",
+  "inicio": 19.625,
+  "duracion": 2.125,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Yo vengo del campo.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P06-P10-t3-1080.mp4",
+  "recorte": [
+   0.0,
+   1.75
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 7,
+  "camara": "carlos",
+  "inicio": 21.75,
+  "duracion": 2.125,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Debe estar maravilloso.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   1.91,
+   4.03
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 8,
+  "camara": "hermana",
+  "inicio": 23.875,
+  "duracion": 5.333,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Hace una tarde como para no estar sentado en la casa con los ojos en el techo como tú estás.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P06-P10-t3-1080.mp4",
+  "recorte": [
+   4.6,
+   8.75
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 9,
+  "camara": "carlos-cerrado",
+  "inicio": 29.208,
+  "duracion": 0.75,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Pienso.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A-carlos-P09-P15-t3b-1080.mp4",
+  "recorte": [
+   0.0,
+   1.6
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 10,
+  "camara": "hermana",
+  "inicio": 29.958,
+  "duracion": 7.417,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Si yo fuera un hombre como tú no pensaría, nunca. Me gustaría andar, irme a los ríos, trepar a los árboles.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P06-P10-t3-1080.mp4",
+  "recorte": [
+   10.7,
+   17.75
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 11,
+  "camara": "carlos",
+  "inicio": 37.375,
+  "duracion": 4.458,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "¿Y por qué no lo haces?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   5.14,
+   7.16
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 12,
+  "camara": "hermana-cerrado",
+  "inicio": 41.833,
+  "duracion": 10.125,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Porque soy mujer. Y me conformo con ser mujer. Por mi gusto, tiraría a la jabalina, pero debo endulzar naranjas. Debo y quiero.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-cerrado-P12-t3-1080.mp4",
+  "recorte": [
+   0.1,
+   9.8
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 13,
+  "camara": "carlos",
+  "inicio": 51.958,
+  "duracion": 0.75,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Y quieres.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   8.2,
+   9.66
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 14,
+  "camara": "hermana",
+  "inicio": 52.708,
+  "duracion": 4.958,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Sí. No me rebelo contra nada. ¿No quieres tocar el piano?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P14-P19-t3b-1080.mp4",
+  "recorte": [
+   0.3,
+   5.8
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 15,
+  "camara": "carlos-cerrado",
+  "inicio": 57.667,
+  "duracion": 0.5,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "No.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A-carlos-P09-P15-t3b-1080.mp4",
+  "recorte": [
+   1.8,
+   3.2
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 16,
+  "camara": "general",
+  "inicio": 58.167,
+  "duracion": 2.792,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/B-general-P16-seedvr2.mp4",
+  "recorte": [
+   1.0,
+   4.0
+  ],
+  "fuera": true
+ },
+ {
+  "n": 17,
+  "camara": "hermana",
+  "inicio": 60.958,
+  "duracion": 1.75,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Esperas a alguien?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P14-P19-t3b-1080.mp4",
+  "recorte": [
+   9.3,
+   10.65
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 18,
+  "camara": "carlos",
+  "inicio": 62.708,
+  "duracion": 0.875,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Al cartero.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   11.09,
+   12.81
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 19,
+  "camara": "hermana",
+  "inicio": 63.583,
+  "duracion": 4.625,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "El cartero pasa a las cuatro. Siempre ha pasado a las cuatro.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D-hermana-P14-P19-t3b-1080.mp4",
+  "recorte": [
+   11.9,
+   16.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 20,
+  "camara": "carlos",
+  "inicio": 68.208,
+  "duracion": 0.75,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Ya lo sé.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T13-A-carlos-medio-P05-P20-v1-seedvr2.mp4",
+  "recorte": [
+   14.28,
+   15.8
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 21,
+  "camara": "general",
+  "inicio": 68.958,
+  "duracion": 8.625,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Entonces, ¿para qué miras? Las he cortado en el camino. Papá dice que el azahar dentro de la casa da dolor de cabeza.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T3a-P21-general-t3d-1080-reloj.mp4",
+  "recorte": [
+   0.0,
+   8.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 22,
+  "camara": "general",
+  "inicio": 77.583,
+  "duracion": 1.417,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Qué carta es?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T3b-P22-P24-general-t3-1080-reloj.mp4",
+  "recorte": [
+   0.0,
+   3.35
+  ],
+  "efectos": "nativos",
+  "insertos": [
+   {
+    "desde": 0.0,
+    "hasta": 1.9,
+    "toma": "tomas/inserto-carlos-P21-P22-t3-1080.mp4",
+    "toma_desde": 0.5
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "camara": "general",
+  "inicio": 79.0,
+  "duracion": 3.875,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Ninguna. Una tontería del Casino.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T3b-P22-P24-general-t3-1080-reloj.mp4",
+  "recorte": [
+   3.35,
+   6.3
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 24,
+  "camara": "general",
+  "inicio": 82.875,
+  "duracion": 1.333,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Te has hecho socio?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T3b-P22-P24-general-t3-1080-reloj.mp4",
+  "recorte": [
+   6.3,
+   8.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 25,
+  "camara": "carlos",
+  "inicio": 84.208,
+  "duracion": 1.042,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Me han propuesto.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T16-I-carlos-P23-P29-v1-seedvr2.mp4",
+  "recorte": [
+   7.4,
+   9.5
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 26,
+  "camara": "hermana",
+  "inicio": 85.25,
+  "duracion": 0.667,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Quién?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-hermana-P26-P35-t3-1080.mp4",
+  "recorte": [
+   1.4,
+   2.7
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 27,
+  "camara": "carlos",
+  "inicio": 85.917,
+  "duracion": 2.542,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Fernando. Y José Manuel.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T16-I-carlos-P23-P29-v1-seedvr2.mp4",
+  "recorte": [
+   9.9,
+   13.06
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 28,
+  "camara": "hermana",
+  "inicio": 88.458,
+  "duracion": 5.792,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿José Manuel? Si José Manuel no te deja ni el paraguas.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-hermana-P26-P35-t3-1080.mp4",
+  "recorte": [
+   5.4,
+   9.4
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 29,
+  "camara": "carlos",
+  "inicio": 94.25,
+  "duracion": 5.25,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Esta vez ha firmado. Delante de mí. Con la pluma de papá.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T16-I-carlos-P23-P29-v1-seedvr2.mp4",
+  "recorte": [
+   14.59,
+   20.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 30,
+  "camara": "hermana",
+  "inicio": 99.5,
+  "duracion": 3.042,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Entonces, ¿qué miedo tienes?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-hermana-P26-P35-t3-1080.mp4",
+  "recorte": [
+   10.1,
+   13.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 31,
+  "camara": "carlos-cerrado",
+  "inicio": 102.542,
+  "duracion": 0.75,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Ninguno.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G-carlos-P31-P36-t3-1080.mp4",
+  "recorte": [
+   0.0,
+   1.4
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 32,
+  "camara": "hermana-cerrado",
+  "inicio": 103.292,
+  "duracion": 3.333,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Tienes las manos cerradas.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-hermana-cerrado-P32-t3b-1080.mp4",
+  "recorte": [
+   0.6,
+   3.1
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 33,
+  "camara": "manos-carlos",
+  "inicio": 106.625,
+  "duracion": 3.0,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-manos-P33-t3-1080.mp4",
+  "recorte": [
+   0.5,
+   4.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 34,
+  "camara": "carlos-cerrado",
+  "inicio": 109.625,
+  "duracion": 5.792,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Ha estado mi nombre quince días en el tablón. Al lado del aviso de la verbena.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G-carlos-P31-P36-t3-1080.mp4",
+  "recorte": [
+   3.4,
+   9.2
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 35,
+  "camara": "hermana",
+  "inicio": 115.417,
+  "duracion": 3.917,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Y qué? También ponen el nombre de los novios en la puerta de la iglesia.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/E-hermana-P26-P35-t3-1080.mp4",
+  "recorte": [
+   14.9,
+   19.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 36,
+  "camara": "carlos-cerrado",
+  "inicio": 119.333,
+  "duracion": 2.833,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Sí. Lo mismo.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G-carlos-P31-P36-t3-1080.mp4",
+  "recorte": [
+   11.7,
+   14.6
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 37,
+  "camara": "general",
+  "inicio": 122.167,
+  "duracion": 4.5,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T4-P37-general-t3-1080-reloj-campanilla-d3100.mp4",
+  "recorte": [
+   0.0,
+   5.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 38,
+  "camara": "hermana",
+  "inicio": 126.667,
+  "duracion": 1.542,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Es la leche.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/K-hermana-P38-t3-1080.mp4",
+  "recorte": [
+   1.0,
+   2.8
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 39,
+  "camara": "general",
+  "inicio": 128.208,
+  "duracion": 1.625,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Sí.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T5-P39-P41-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   0.0,
+   1.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 40,
+  "camara": "general",
+  "inicio": 129.833,
+  "duracion": 3.833,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T5-P39-P41-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   1.0,
+   3.9583
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 41,
+  "camara": "general",
+  "inicio": 133.667,
+  "duracion": 1.0,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Toco yo?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T5-P39-P41-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   6.6,
+   8.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 42,
+  "camara": "carlos",
+  "inicio": 134.667,
+  "duracion": 0.833,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Si quieres.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T14-K-carlos-P42-v1-seedvr2.mp4",
+  "recorte": [
+   1.86,
+   3.48
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 43,
+  "camara": "hacia-piano",
+  "inicio": 135.5,
+  "duracion": 13.917,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Está desafinado desde el invierno. Nadie lo toca más que tú.",
+    "desde": 7.042
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T11-P43-P45-piano-v1-seedvr2.mp4",
+  "recorte": [
+   0.0,
+   10.07
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 44,
+  "camara": "carlos",
+  "inicio": 149.417,
+  "duracion": 1.625,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Que venga el afinador.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T15-M-carlos-P44-P53-v1-seedvr2.mp4",
+  "recorte": [
+   0.03,
+   2.07
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 45,
+  "camara": "hacia-piano",
+  "inicio": 151.042,
+  "duracion": 1.292,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Viene los jueves.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T11-P43-P45-piano-v1-seedvr2.mp4",
+  "recorte": [
+   11.86,
+   14.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 46,
+  "camara": "hacia-reloj",
+  "inicio": 152.333,
+  "duracion": 6.792,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/inserto-P46-reloj-pendulo-v3-sonido-A.mp4",
+  "recorte": [
+   0.0,
+   6.8
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 47,
+  "camara": "hacia-piano",
+  "inicio": 159.125,
+  "duracion": 3.958,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Ahí está. ¿No bajas?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T12-P47-P54-piano-v2-seedvr2.mp4",
+  "recorte": [
+   0.48,
+   2.98
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 48,
+  "camara": "carlos-cerrado",
+  "inicio": 163.083,
+  "duracion": 0.5,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "No.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/M-carlos-P48-P55-t3-1080.mp4",
+  "recorte": [
+   0.0,
+   1.5
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 49,
+  "camara": "hacia-puerta",
+  "inicio": 163.583,
+  "duracion": 4.417,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/inserto-P49-puerta-zoom-v2.mp4",
+  "recorte": [
+   0.0,
+   4.42
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 50,
+  "camara": "hacia-piano",
+  "inicio": 168.0,
+  "duracion": 1.375,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Ha ido al despacho.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T12-P47-P54-piano-v2-seedvr2.mp4",
+  "recorte": [
+   8.82,
+   10.81
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 51,
+  "camara": "carlos",
+  "inicio": 169.375,
+  "duracion": 0.625,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Sí.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T15-M-carlos-P44-P53-v1-seedvr2.mp4",
+  "recorte": [
+   4.76,
+   6.1
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 52,
+  "camara": "hacia-piano",
+  "inicio": 170.0,
+  "duracion": 2.0,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Tus cartas te las suben aquí.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T12-P47-P54-piano-v2-seedvr2.mp4",
+  "recorte": [
+   13.56,
+   16.2
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 53,
+  "camara": "carlos",
+  "inicio": 172.0,
+  "duracion": 3.875,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Esa no es mía. Es de papá.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T15-M-carlos-P44-P53-v1-seedvr2.mp4",
+  "recorte": [
+   6.9,
+   9.62
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 54,
+  "camara": "hacia-piano",
+  "inicio": 175.875,
+  "duracion": 1.708,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Si es del Casino...",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T12-P47-P54-piano-v2-seedvr2.mp4",
+  "recorte": [
+   18.89,
+   21.0
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 55,
+  "camara": "carlos-cerrado",
+  "inicio": 177.583,
+  "duracion": 7.583,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Del Casino a papá. No tengo veintitrés años. Hasta los veintitrés años soy de papá.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/M-carlos-P48-P55-t3-1080.mp4",
+  "recorte": [
+   4.4,
+   13.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 56,
+  "camara": "general",
+  "inicio": 185.167,
+  "duracion": 11.625,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Estará leyendo el periódico. Siempre lee primero el periódico.",
+    "desde": 7.042
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T6-P56-P58-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   0.0,
+   9.95
+  ],
+  "efectos": "nativos",
+  "insertos": [
+   {
+    "desde": 3.8,
+    "hasta": 4.9,
+    "toma": "tomas/inserto-carlos-P21-P22-t3-1080.mp4",
+    "toma_desde": 2.6
+   }
+  ]
+ },
+ {
+  "n": 57,
+  "camara": "general",
+  "inicio": 196.792,
+  "duracion": 0.792,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Siempre.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T6-P56-P58-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   9.95,
+   10.9
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 58,
+  "camara": "general",
+  "inicio": 197.583,
+  "duracion": 5.583,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T6-P56-P58-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   10.9,
+   17.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 59,
+  "camara": "hacia-puerta",
+  "inicio": 203.167,
+  "duracion": 5.25,
+  "replicas": [
+   {
+    "personaje": "Criado",
+    "texto": "Dice el señor que vaya el señorito al despacho.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T7-P59-puerta-v1-seedvr2.mp4",
+  "recorte": [
+   0.3,
+   5.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 60,
+  "camara": "carlos-cerrado",
+  "inicio": 208.417,
+  "duracion": 2.042,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Ya voy.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/N-carlos-P60-t3-1080.mp4",
+  "recorte": [
+   3.0,
+   5.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 61,
+  "camara": "general",
+  "inicio": 210.458,
+  "duracion": 5.625,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T8-P61-general-t3b-1080-reloj.mp4",
+  "recorte": [
+   0.0,
+   4.6667
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 62,
+  "camara": "hacia-puerta",
+  "inicio": 216.083,
+  "duracion": 6.042,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Quita el azahar. A papá le da dolor de cabeza.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T9-P62-puerta-v1-topaz-1080.mp4",
+  "recorte": [
+   0.0,
+   6.04
+  ],
+  "efectos": "nativos"
+ },
+ {
+  "n": 63,
+  "camara": "general",
+  "inicio": 222.125,
+  "duracion": 6.708,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/T10-P63-general-t3c-1080-reloj.mp4",
+  "recorte": [
+   1.2083,
+   7.04
+  ],
+  "efectos": "nativos"
+ }
+]

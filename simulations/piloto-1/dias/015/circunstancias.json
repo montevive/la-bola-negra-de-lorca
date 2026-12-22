@@ -1,0 +1,24 @@
+{
+ "dia": 15,
+ "fecha": "1936-07-28",
+ "fecha_larga": "martes 28 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [
+  "padre",
+  "madre"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca"
+ ],
+ "sucesos": [
+  "Lees en el periódico la crónica de un pleito entre dos familias de la Vega por una herencia."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,26 @@
+{
+ "dia": 249,
+ "fecha": "1937-03-19",
+ "fecha_larga": "viernes 19 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "viento de marzo, que levanta polvo en los caminos",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Por la noche, desde el balcón, oyes a unos mozos cantar por el camino."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

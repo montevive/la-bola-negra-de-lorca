@@ -1,0 +1,1373 @@
+[
+  {
+    "n": 1,
+    "camara": "general",
+    "inicio": 0.0,
+    "duracion": 2.5,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/G3-P01-P03.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P01.mp4",
+        "toma": "tomas/G3-P01-P03.mp4",
+        "desde": 0.0,
+        "hasta": 13.04,
+        "duracion": 13.04
+      }
+    ],
+    "recorte": 0.0,
+    "corte": "tomas/cortes/A-P01.mp4",
+    "duracion_corte": 13.04
+  },
+  {
+    "n": 2,
+    "camara": "enrique",
+    "inicio": 2.5,
+    "duracion": 9.625,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/G3-P01-P03.mp4"
+  },
+  {
+    "n": 3,
+    "camara": "hojas",
+    "inicio": 12.125,
+    "duracion": 4.375,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "Treinta y siete y cuatro. Don Andrés dirá que es el sol.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/G3-P01-P03.mp4"
+  },
+  {
+    "n": 4,
+    "camara": "lorenzo",
+    "inicio": 16.5,
+    "duracion": 1.167,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Es el sol.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P04.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 0.0,
+        "hasta": 1.5,
+        "duracion": 1.5
+      }
+    ],
+    "recorte": 0.0,
+    "corte": "tomas/cortes/A-P04.mp4",
+    "duracion_corte": 1.5
+  },
+  {
+    "n": 5,
+    "camara": "tumbonas",
+    "inicio": 17.667,
+    "duracion": 2.25,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "¿Y tú?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E6-enrique.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P05.mp4",
+        "toma": "tomas/E6-enrique.mp4",
+        "desde": 1.0,
+        "hasta": 2.6,
+        "duracion": 1.6
+      }
+    ],
+    "recorte": 1.0,
+    "corte": "tomas/cortes/A-P05.mp4",
+    "duracion_corte": 1.6
+  },
+  {
+    "n": 6,
+    "camara": "carlos-cristales",
+    "inicio": 19.917,
+    "duracion": 1.583,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Treinta y seis y medio.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C1-carlos.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P06.mp4",
+        "toma": "tomas/C1-carlos.mp4",
+        "desde": 0.0,
+        "hasta": 2.2,
+        "duracion": 2.2
+      }
+    ],
+    "recorte": 0.0,
+    "corte": "tomas/cortes/A-P06.mp4",
+    "duracion_corte": 2.2
+  },
+  {
+    "n": 7,
+    "camara": "hojas",
+    "inicio": 21.5,
+    "duracion": 2.5,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/H1-hojas.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P07.mp4",
+        "toma": "tomas/H1-hojas.mp4",
+        "desde": 0.0,
+        "hasta": 3.5,
+        "duracion": 3.5
+      }
+    ],
+    "recorte": 0.0,
+    "corte": "tomas/cortes/A-P07.mp4",
+    "duracion_corte": 3.5
+  },
+  {
+    "n": 8,
+    "camara": "enrique",
+    "inicio": 24.0,
+    "duracion": 2.625,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "¿Cuántos días llevas?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E6-enrique.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P08.mp4",
+        "toma": "tomas/E6-enrique.mp4",
+        "desde": 5.1,
+        "hasta": 7.0,
+        "duracion": 1.9
+      }
+    ],
+    "recorte": 5.1,
+    "corte": "tomas/cortes/A-P08.mp4",
+    "duracion_corte": 1.9
+  },
+  {
+    "n": 9,
+    "camara": "carlos-cristales",
+    "inicio": 26.625,
+    "duracion": 0.875,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Diecinueve.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C1-carlos.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P09.mp4",
+        "toma": "tomas/C1-carlos.mp4",
+        "desde": 4.4,
+        "hasta": 5.8,
+        "duracion": 1.4
+      }
+    ],
+    "recorte": 4.4,
+    "corte": "tomas/cortes/A-P09.mp4",
+    "duracion_corte": 1.4
+  },
+  {
+    "n": 10,
+    "camara": "lorenzo",
+    "inicio": 27.5,
+    "duracion": 1.625,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Yo dejé de contar en Navidad.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P10.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 3.1,
+        "hasta": 5.6,
+        "duracion": 2.5
+      }
+    ],
+    "recorte": 3.1,
+    "corte": "tomas/cortes/A-P10.mp4",
+    "duracion_corte": 2.5
+  },
+  {
+    "n": 11,
+    "camara": "enrique",
+    "inicio": 29.125,
+    "duracion": 3.333,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "¿Y tú qué tienes?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E6-enrique.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P11.mp4",
+        "toma": "tomas/E6-enrique.mp4",
+        "desde": 8.2,
+        "hasta": 10.0,
+        "duracion": 1.8
+      }
+    ],
+    "recorte": 8.2,
+    "corte": "tomas/cortes/A-P11.mp4",
+    "duracion_corte": 1.8
+  },
+  {
+    "n": 12,
+    "camara": "lorenzo",
+    "inicio": 32.458,
+    "duracion": 1.208,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P12.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 5.8,
+        "hasta": 7.3,
+        "duracion": 1.5
+      }
+    ],
+    "recorte": 5.8,
+    "corte": "tomas/cortes/A-P12.mp4",
+    "duracion_corte": 1.5
+  },
+  {
+    "n": 13,
+    "camara": "carlos-cristales",
+    "inicio": 33.667,
+    "duracion": 0.667,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Frío.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C1-carlos.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P13.mp4",
+        "toma": "tomas/C1-carlos.mp4",
+        "desde": 7.3,
+        "hasta": 9.04,
+        "duracion": 1.74
+      }
+    ],
+    "recorte": 7.3,
+    "corte": "tomas/cortes/A-P13.mp4",
+    "duracion_corte": 1.74
+  },
+  {
+    "n": 14,
+    "camara": "enrique",
+    "inicio": 34.333,
+    "duracion": 4.25,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "El frío no es una enfermedad.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E7-enfermedad-toser-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P14.mp4",
+        "toma": "tomas/E7-enfermedad-toser-b.mp4",
+        "desde": 1.5,
+        "hasta": 4.0,
+        "duracion": 2.5
+      }
+    ],
+    "recorte": 1.5,
+    "corte": "tomas/cortes/A-P14.mp4",
+    "duracion_corte": 2.5
+  },
+  {
+    "n": 15,
+    "camara": "lorenzo",
+    "inicio": 38.583,
+    "duracion": 4.042,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Tiene algo en el pecho. Como yo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P15.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 7.7,
+        "hasta": 11.2,
+        "duracion": 3.5
+      }
+    ],
+    "recorte": 7.7,
+    "corte": "tomas/cortes/A-P15.mp4",
+    "duracion_corte": 3.5
+  },
+  {
+    "n": 16,
+    "camara": "enrique",
+    "inicio": 42.625,
+    "duracion": 5.167,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "Tú llevas un año aquí y no te he oído toser una vez.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E7-enfermedad-toser-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P16.mp4",
+        "toma": "tomas/E7-enfermedad-toser-b.mp4",
+        "desde": 7.2,
+        "hasta": 9.95,
+        "duracion": 2.75
+      }
+    ],
+    "recorte": 7.2,
+    "corte": "tomas/cortes/A-P16.mp4",
+    "duracion_corte": 2.75
+  },
+  {
+    "n": 17,
+    "camara": "lorenzo",
+    "inicio": 47.792,
+    "duracion": 1.292,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Porque me estoy curando.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P17.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 12.9,
+        "hasta": 15.0,
+        "duracion": 2.1
+      }
+    ],
+    "recorte": 12.9,
+    "corte": "tomas/cortes/A-P17.mp4",
+    "duracion_corte": 2.1
+  },
+  {
+    "n": 18,
+    "camara": "hacia-cristales",
+    "inicio": 49.083,
+    "duracion": 13.792,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/X2-seis-esquiadores.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P18.mp4",
+        "toma": "tomas/X2-seis-esquiadores.mp4",
+        "desde": 0.0,
+        "hasta": 7.6,
+        "duracion": 7.6
+      }
+    ],
+    "recorte": 0.0,
+    "corte": "tomas/cortes/A-P18.mp4",
+    "duracion_corte": 7.6
+  },
+  {
+    "n": 19,
+    "camara": "lorenzo",
+    "inicio": 62.875,
+    "duracion": 4.042,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "¡Si me deja don Andrés!",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/L3-lorenzo.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P19.mp4",
+        "toma": "tomas/L3-lorenzo.mp4",
+        "desde": 15.8,
+        "hasta": 17.9,
+        "duracion": 2.1
+      }
+    ],
+    "recorte": 15.8,
+    "corte": "tomas/cortes/A-P19.mp4",
+    "duracion_corte": 2.1
+  },
+  {
+    "n": 20,
+    "camara": "enrique",
+    "inicio": 66.917,
+    "duracion": 2.542,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "Seis. Ayer eran cuatro.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/E6-enrique.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/A-P20.mp4",
+        "toma": "tomas/E6-enrique.mp4",
+        "desde": 14.7,
+        "hasta": 18.04,
+        "duracion": 3.34
+      }
+    ],
+    "recorte": 14.7,
+    "corte": "tomas/cortes/A-P20.mp4",
+    "duracion_corte": 3.34
+  },
+  {
+    "n": 21,
+    "camara": "anciana",
+    "inicio": 69.458,
+    "duracion": 1.417,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/B-T1c-general-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P21-P23.mp4",
+        "toma": "tomas/B-T1c-general-v2.mp4",
+        "desde": 0.0,
+        "hasta": 15.04,
+        "duracion": 15.04
+      }
+    ],
+    "corte": "tomas/cortes/B-P21-P23.mp4"
+  },
+  {
+    "n": 22,
+    "camara": "tumbonas",
+    "inicio": 70.875,
+    "duracion": 1.625,
+    "replicas": [
+      {
+        "personaje": "Anciana",
+        "texto": "La E.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T1c-general-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P21-P23.mp4",
+        "toma": "tomas/B-T1c-general-v2.mp4",
+        "desde": 0.0,
+        "hasta": 15.04,
+        "duracion": 15.04
+      }
+    ],
+    "corte": "tomas/cortes/B-P21-P23.mp4"
+  },
+  {
+    "n": 23,
+    "camara": "general",
+    "inicio": 72.5,
+    "duracion": 14.958,
+    "replicas": [
+      {
+        "personaje": "Anciana",
+        "texto": "La L.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T1c-general-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P21-P23.mp4",
+        "toma": "tomas/B-T1c-general-v2.mp4",
+        "desde": 0.0,
+        "hasta": 15.04,
+        "duracion": 15.04
+      }
+    ],
+    "corte": "tomas/cortes/B-P21-P23.mp4"
+  },
+  {
+    "n": 24,
+    "camara": "carlos-cristales",
+    "inicio": 87.458,
+    "duracion": 4.875,
+    "replicas": [
+      {
+        "personaje": "Anciana",
+        "texto": "La C. Traía una mancha. No ha salido.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T2c-carlos-anciana-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P24-P26a.mp4",
+        "toma": "tomas/B-T2c-carlos-anciana-v1.mp4",
+        "desde": 0.0,
+        "hasta": 8.4,
+        "duracion": 8.4
+      }
+    ],
+    "corte": "tomas/cortes/B-P24-P26a.mp4"
+  },
+  {
+    "n": 25,
+    "camara": "carlos-cristales",
+    "inicio": 92.333,
+    "duracion": 0.75,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "Déjela.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T2c-carlos-anciana-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P24-P26a.mp4",
+        "toma": "tomas/B-T2c-carlos-anciana-v1.mp4",
+        "desde": 0.0,
+        "hasta": 8.4,
+        "duracion": 8.4
+      }
+    ],
+    "corte": "tomas/cortes/B-P24-P26a.mp4"
+  },
+  {
+    "n": 26,
+    "camara": "anciana",
+    "inicio": 93.083,
+    "duracion": 4.75,
+    "replicas": [
+      {
+        "personaje": "Anciana",
+        "texto": "Ya la dejo. Ha subido el de la leche.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T3-general-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P24-P26a.mp4",
+        "toma": "tomas/B-T2c-carlos-anciana-v1.mp4",
+        "desde": 0.0,
+        "hasta": 8.4,
+        "duracion": 8.4
+      },
+      {
+        "corte": "tomas/cortes/B-P26b-P27.mp4",
+        "toma": "tomas/B-T3-general-v1.mp4",
+        "desde": 0.0,
+        "hasta": 8.1,
+        "duracion": 8.1
+      }
+    ],
+    "corte": "tomas/cortes/B-P26b-P27.mp4"
+  },
+  {
+    "n": 27,
+    "camara": "carlos-cristales",
+    "inicio": 97.833,
+    "duracion": 2.0,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/B-T3-general-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P26b-P27.mp4",
+        "toma": "tomas/B-T3-general-v1.mp4",
+        "desde": 0.0,
+        "hasta": 8.1,
+        "duracion": 8.1
+      }
+    ],
+    "corte": "tomas/cortes/B-P26b-P27.mp4"
+  },
+  {
+    "n": 28,
+    "camara": "carlos-cristales",
+    "inicio": 99.833,
+    "duracion": 1.208,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "¿Nada más?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-P28-carlos-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P28.mp4",
+        "toma": "tomas/B-P28-carlos-v1.mp4",
+        "desde": 1.1,
+        "hasta": 3.0,
+        "duracion": 1.9
+      }
+    ],
+    "corte": "tomas/cortes/B-P28.mp4"
+  },
+  {
+    "n": 29,
+    "camara": "anciana",
+    "inicio": 101.042,
+    "duracion": 3.0,
+    "replicas": [
+      {
+        "personaje": "Anciana",
+        "texto": "Lo que ha subido.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T3-general-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P29.mp4",
+        "toma": "tomas/B-T3-general-v1.mp4",
+        "desde": 8.75,
+        "hasta": 13.04,
+        "duracion": 4.29
+      }
+    ],
+    "corte": "tomas/cortes/B-P29.mp4"
+  },
+  {
+    "n": 30,
+    "camara": "lorenzo",
+    "inicio": 104.042,
+    "duracion": 5.0,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/B-T4-lorenzo-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P30.mp4",
+        "toma": "tomas/B-T4-lorenzo-v1.mp4",
+        "desde": 0.0,
+        "hasta": 3.4,
+        "duracion": 3.4
+      }
+    ],
+    "corte": "tomas/cortes/B-P30.mp4"
+  },
+  {
+    "n": 31,
+    "camara": "enrique",
+    "inicio": 109.042,
+    "duracion": 1.042,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "¿Qué dice la novia?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T5-enrique-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P31.mp4",
+        "toma": "tomas/B-T5-enrique-v1.mp4",
+        "desde": 1.8,
+        "hasta": 3.7,
+        "duracion": 1.9
+      }
+    ],
+    "corte": "tomas/cortes/B-P31.mp4"
+  },
+  {
+    "n": 32,
+    "camara": "lorenzo",
+    "inicio": 110.083,
+    "duracion": 4.833,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Que en su pueblo ha llovido. Que su madre le manda recuerdos a la mía.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T4-lorenzo-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P32.mp4",
+        "toma": "tomas/B-T4-lorenzo-v1.mp4",
+        "desde": 3.4,
+        "hasta": 8.95,
+        "duracion": 5.55
+      }
+    ],
+    "corte": "tomas/cortes/B-P32.mp4"
+  },
+  {
+    "n": 33,
+    "camara": "enrique",
+    "inicio": 114.917,
+    "duracion": 1.25,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "¿Y tú qué le contestas?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T5-enrique-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P33.mp4",
+        "toma": "tomas/B-T5-enrique-v1.mp4",
+        "desde": 9.4,
+        "hasta": 11.04,
+        "duracion": 1.64
+      }
+    ],
+    "corte": "tomas/cortes/B-P33.mp4"
+  },
+  {
+    "n": 34,
+    "camara": "lorenzo",
+    "inicio": 116.167,
+    "duracion": 1.083,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Que aquí ha nevado.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/B-T4-lorenzo-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/B-P34.mp4",
+        "toma": "tomas/B-T4-lorenzo-v1.mp4",
+        "desde": 11.9,
+        "hasta": 13.8,
+        "duracion": 1.9
+      }
+    ],
+    "corte": "tomas/cortes/B-P34.mp4"
+  },
+  {
+    "n": 35,
+    "camara": "general",
+    "inicio": 117.25,
+    "duracion": 2.208,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/C-T1-general.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P35.mp4",
+        "toma": "tomas/C-T1-general.mp4",
+        "desde": 0.0,
+        "hasta": 1.0,
+        "duracion": 1.0
+      }
+    ],
+    "corte": "tomas/cortes/C-P35.mp4"
+  },
+  {
+    "n": 36,
+    "camara": "lorenzo",
+    "inicio": 119.458,
+    "duracion": 1.625,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "¿Has escrito a tu casa?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-R1-lorenzo-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P36.mp4",
+        "toma": "tomas/C-R1-lorenzo-v2.mp4",
+        "desde": 0.0,
+        "hasta": 2.3,
+        "duracion": 2.3
+      }
+    ],
+    "corte": "tomas/cortes/C-P36.mp4"
+  },
+  {
+    "n": 37,
+    "camara": "carlos-cristales",
+    "inicio": 121.083,
+    "duracion": 1.167,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No sé qué poner.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-R2-carlos-P37-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P37.mp4",
+        "toma": "tomas/C-R2-carlos-P37-v2.mp4",
+        "desde": 1.9,
+        "hasta": 3.9,
+        "duracion": 2.0
+      }
+    ],
+    "corte": "tomas/cortes/C-P37.mp4"
+  },
+  {
+    "n": 38,
+    "camara": "lorenzo",
+    "inicio": 122.25,
+    "duracion": 1.458,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Siéntate.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-R1-lorenzo-v2.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P38.mp4",
+        "toma": "tomas/C-R1-lorenzo-v2.mp4",
+        "desde": 6.4,
+        "hasta": 8.0,
+        "duracion": 1.6
+      }
+    ],
+    "corte": "tomas/cortes/C-P38.mp4"
+  },
+  {
+    "n": 39,
+    "camara": "general",
+    "inicio": 123.708,
+    "duracion": 7.667,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/C-N8-T4-v3.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P39.mp4",
+        "toma": "tomas/C-N8-T4-v3.mp4",
+        "desde": 0.0,
+        "hasta": 8.04,
+        "duracion": 8.04
+      }
+    ],
+    "corte": "tomas/cortes/C-P39.mp4"
+  },
+  {
+    "n": 40,
+    "camara": "lorenzo",
+    "inicio": 131.375,
+    "duracion": 1.625,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Querida mamá.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N3-R4-v1-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P40-P41.mp4",
+        "toma": "tomas/C-N3-R4-v1-b.mp4",
+        "desde": 0.7,
+        "hasta": 4.6,
+        "duracion": 3.9
+      }
+    ],
+    "corte": "tomas/cortes/C-P40-P41.mp4"
+  },
+  {
+    "n": 41,
+    "camara": "lorenzo",
+    "inicio": 133.0,
+    "duracion": 1.0,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Estoy mejor.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N3-R4-v1-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P40-P41.mp4",
+        "toma": "tomas/C-N3-R4-v1-b.mp4",
+        "desde": 0.7,
+        "hasta": 4.6,
+        "duracion": 3.9
+      }
+    ],
+    "corte": "tomas/cortes/C-P40-P41.mp4"
+  },
+  {
+    "n": 42,
+    "camara": "general",
+    "inicio": 134.0,
+    "duracion": 3.375,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "No estoy mejor. Tampoco estaba peor.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N2-T5a-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P42.mp4",
+        "toma": "tomas/C-N2-T5a-v1.mp4",
+        "desde": 4.5,
+        "hasta": 8.2,
+        "duracion": 3.7
+      }
+    ],
+    "corte": "tomas/cortes/C-P42.mp4"
+  },
+  {
+    "n": 43,
+    "camara": "lorenzo",
+    "inicio": 137.375,
+    "duracion": 6.208,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Por eso. Como bien. Duermo de un tirón. Don Andrés está contento conmigo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N3-R4-v1-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P43.mp4",
+        "toma": "tomas/C-N3-R4-v1-b.mp4",
+        "desde": 8.9,
+        "hasta": 16.8,
+        "duracion": 7.9
+      }
+    ],
+    "corte": "tomas/cortes/C-P43.mp4"
+  },
+  {
+    "n": 44,
+    "camara": "general",
+    "inicio": 143.583,
+    "duracion": 1.292,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "¿Y si me preguntan de qué?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N2-T5a-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P44.mp4",
+        "toma": "tomas/C-N2-T5a-v1.mp4",
+        "desde": 16.4,
+        "hasta": 18.35,
+        "duracion": 1.95
+      }
+    ],
+    "corte": "tomas/cortes/C-P44.mp4"
+  },
+  {
+    "n": 45,
+    "camara": "lorenzo",
+    "inicio": 144.875,
+    "duracion": 3.875,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "No preguntan. Nadie pregunta nunca de qué.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N3-R4-v1-b.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P45.mp4",
+        "toma": "tomas/C-N3-R4-v1-b.mp4",
+        "desde": 18.55,
+        "hasta": 22.0,
+        "duracion": 3.45
+      }
+    ],
+    "corte": "tomas/cortes/C-P45.mp4"
+  },
+  {
+    "n": 46,
+    "camara": "enrique",
+    "inicio": 148.75,
+    "duracion": 1.042,
+    "replicas": [
+      {
+        "personaje": "Enrique",
+        "texto": "Yo pregunto.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-T7-enrique.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P46.mp4",
+        "toma": "tomas/C-T7-enrique.mp4",
+        "desde": 2.3,
+        "hasta": 4.04,
+        "duracion": 1.74
+      }
+    ],
+    "corte": "tomas/cortes/C-P46.mp4"
+  },
+  {
+    "n": 47,
+    "camara": "lorenzo",
+    "inicio": 149.792,
+    "duracion": 1.167,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Tú tienes fiebre.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N4-R5-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P47.mp4",
+        "toma": "tomas/C-N4-R5-v1.mp4",
+        "desde": 0.58,
+        "hasta": 3.4,
+        "duracion": 2.82
+      }
+    ],
+    "corte": "tomas/cortes/C-P47.mp4"
+  },
+  {
+    "n": 48,
+    "camara": "general",
+    "inicio": 150.958,
+    "duracion": 2.5,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/C-N6-T5b-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P48.mp4",
+        "toma": "tomas/C-N6-T5b-v1.mp4",
+        "desde": 2.7,
+        "hasta": 3.35,
+        "duracion": 0.65
+      }
+    ],
+    "corte": "tomas/cortes/C-P48.mp4"
+  },
+  {
+    "n": 49,
+    "camara": "lorenzo",
+    "inicio": 153.458,
+    "duracion": 1.375,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Con la inicial basta.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N4-R5-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P49.mp4",
+        "toma": "tomas/C-N4-R5-v1.mp4",
+        "desde": 3.45,
+        "hasta": 6.5,
+        "duracion": 3.05
+      }
+    ],
+    "corte": "tomas/cortes/C-P49.mp4"
+  },
+  {
+    "n": 50,
+    "camara": "general",
+    "inicio": 154.833,
+    "duracion": 5.208,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/C-N6-T5b-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P50-P53.mp4",
+        "toma": "tomas/C-N6-T5b-v1.mp4",
+        "desde": 4.7,
+        "hasta": 19.0,
+        "duracion": 14.3
+      }
+    ],
+    "corte": "tomas/cortes/C-P50-P53.mp4"
+  },
+  {
+    "n": 51,
+    "camara": "lorenzo",
+    "inicio": 160.042,
+    "duracion": 5.208,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Yo lo pongo todas las semanas, hace un año. En junio bajo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N6-T5b-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P50-P53.mp4",
+        "toma": "tomas/C-N6-T5b-v1.mp4",
+        "desde": 4.7,
+        "hasta": 19.0,
+        "duracion": 14.3
+      }
+    ],
+    "corte": "tomas/cortes/C-P50-P53.mp4"
+  },
+  {
+    "n": 52,
+    "camara": "general",
+    "inicio": 165.25,
+    "duracion": 0.708,
+    "replicas": [
+      {
+        "personaje": "Carlos",
+        "texto": "¿Curado?",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N6-T5b-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P50-P53.mp4",
+        "toma": "tomas/C-N6-T5b-v1.mp4",
+        "desde": 4.7,
+        "hasta": 19.0,
+        "duracion": 14.3
+      }
+    ],
+    "corte": "tomas/cortes/C-P50-P53.mp4"
+  },
+  {
+    "n": 53,
+    "camara": "lorenzo",
+    "inicio": 165.958,
+    "duracion": 0.792,
+    "replicas": [
+      {
+        "personaje": "Lorenzo",
+        "texto": "Bajo.",
+        "desde": 0.0
+      }
+    ],
+    "audio": "nativo",
+    "prompt": "",
+    "elegida": "tomas/C-N6-T5b-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P50-P53.mp4",
+        "toma": "tomas/C-N6-T5b-v1.mp4",
+        "desde": 4.7,
+        "hasta": 19.0,
+        "duracion": 14.3
+      }
+    ],
+    "corte": "tomas/cortes/C-P50-P53.mp4"
+  },
+  {
+    "n": 54,
+    "camara": "general",
+    "inicio": 166.75,
+    "duracion": 13.083,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": "tomas/C-N7-T8-v1.mp4",
+    "cortes": [
+      {
+        "corte": "tomas/cortes/C-P54.mp4",
+        "toma": "tomas/C-N7-T8-v1.mp4",
+        "desde": 0.0,
+        "hasta": 13.04,
+        "duracion": 13.04
+      }
+    ],
+    "corte": "tomas/cortes/C-P54.mp4"
+  },
+  {
+    "n": 55,
+    "camara": "carlos-cristales",
+    "inicio": 179.833,
+    "duracion": 1.5,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": null,
+    "suprimido": true
+  },
+  {
+    "n": 56,
+    "camara": "hacia-cuerda",
+    "inicio": 181.333,
+    "duracion": 13.208,
+    "replicas": [],
+    "audio": "ninguno",
+    "prompt": "",
+    "elegida": null,
+    "suprimido": true
+  }
+]

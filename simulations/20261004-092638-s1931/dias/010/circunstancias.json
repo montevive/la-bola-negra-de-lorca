@@ -1,0 +1,20 @@
+{
+ "dia": 10,
+ "fecha": "1936-07-23",
+ "fecha_larga": "jueves 23 de julio de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "Fernando Vílchez"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

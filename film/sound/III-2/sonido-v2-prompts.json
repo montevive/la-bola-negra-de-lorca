@@ -1,0 +1,34 @@
+{
+ "S01": {
+  "prompt": "a clock strikes three muffled inside a house, cold silent night, a wooden door opens and closes softly",
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing, footsteps, walking, crunching",
+  "frames_24fps": 190,
+  "seed": 42,
+  "cfg": 4.5,
+  "steps": 25
+ },
+ "S02a": {
+  "prompt": "footsteps crunching in deep snow, a heavy wool coat rustling, frozen shirts creaking on a clothesline",
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+  "frames_24fps": 154,
+  "seed": 42,
+  "cfg": 4.5,
+  "steps": 25
+ },
+ "S02b": {
+  "prompt": "a man standing still in the snow touches a stiff frozen shirt on a clothesline, the frozen cloth crackles, heavy wool coat rustle, silent cold night",
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing, footsteps, walking, crunching",
+  "frames_24fps": 106,
+  "seed": 42,
+  "cfg": 4.5,
+  "steps": 25
+ },
+ "S04": {
+  "prompt": "silent cold night, a man standing still, faint heavy wool coat rustle, soft distant wind",
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing, footsteps, walking, crunching",
+  "frames_24fps": 288,
+  "seed": 42,
+  "cfg": 4.5,
+  "steps": 25
+ }
+}

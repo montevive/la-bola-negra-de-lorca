@@ -1,0 +1,4 @@
+# No dependencies of its own: the tests use the environment in ../agent.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "../agent"]

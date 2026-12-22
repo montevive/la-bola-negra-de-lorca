@@ -1,0 +1,20 @@
+{
+ "dia": 2,
+ "fecha": "1936-07-15",
+ "fecha_larga": "miércoles 15 de julio de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "calor, con algo de fresco al anochecer",
+ "presentes": [],
+ "presentes_nombres": [],
+ "sucesos": [
+  "El Defensor de Granada anuncia en primera plana tu llegada: «El ilustre autor de Bodas de sangre se propone pasar una breve temporada con sus familiares». Sigues pensando en reunirte con Margarita Xirgu en México, pero no tienes prisa."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 35"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "respuestas": [
+  {
+   "contenido": [
+    {
+     "type": "tool_use",
+     "id": "muestra-1",
+     "name": "buscar_en_obras",
+     "input": {
+      "consulta": "reloj",
+      "modo": "palabras",
+      "obras": []
+     }
+    }
+   ],
+   "stop_reason": "tool_use",
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "contenido": [
+    {
+     "type": "tool_use",
+     "id": "muestra-2",
+     "name": "anotar_en_cuaderno",
+     "input": {
+      "tipo": "idea",
+      "texto": "Un reloj parado en la sala. Que nadie diga desde cuándo: que se sepa por las macetas.",
+      "pieza": "",
+      "resuelve": []
+     }
+    }
+   ],
+   "stop_reason": "tool_use",
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "contenido": [
+    {
+     "type": "tool_use",
+     "id": "muestra-3",
+     "name": "escribir_pieza",
+     "input": {
+      "id": "a1-relojero",
+      "acto": 1,
+      "cuadro": 1,
+      "orden": 20,
+      "titulo": "El relojero",
+      "texto": "*Entra Blas con su maletín. Trae el sombrero mojado.*\n\nBLAS. Me han dicho que aquí hay un reloj que no anda.\n\nTERESA. Aquí hay un reloj que no quiere que sea de noche.\n\nBLAS. *(Abre la caja y acerca el oído.)* La cuerda está entera. El péndulo, también.\n\nTERESA. Entonces es usted el que sobra.\n\nBLAS. Puede. ¿Quién lo tocó el último?\n\nTERESA. Mi madre. Le dio cuerda un sábado y se fue a regar las macetas.\n\nBLAS. ¿Y después?\n\nTERESA. Después las macetas se secaron.\n\n*Silencio. Blas cierra la caja muy despacio.*\n\nBLAS. No se lo arreglo hoy.\n\nTERESA. ¿Le falta alguna pieza?\n\nBLAS. Me falta que usted me lo pida.",
+      "nota": "Primera versión de la visita."
+     }
+    }
+   ],
+   "stop_reason": "tool_use",
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "contenido": [
+    {
+     "type": "tool_use",
+     "id": "muestra-4",
+     "name": "revisar_pieza",
+     "input": {
+      "id": "a1-relojero",
+      "cambios": [
+       {
+        "buscar": "TERESA. Aquí hay un reloj que no quiere que sea de noche.",
+        "reemplazar": "TERESA. Anda. Anda hasta las cinco menos diez."
+       }
+      ],
+      "nota": "Demasiado bonito. Que diga solo la hora."
+     }
+    }
+   ],
+   "stop_reason": "tool_use",
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "contenido": [
+    {
+     "type": "tool_use",
+     "id": "muestra-5",
+     "name": "terminar_jornada",
+     "input": {
+      "resumen": "He escrito la visita del relojero y le he quitado una frase que sonaba a adorno. Mañana, Teresa tiene que pedírselo o no pedírselo.",
+      "animo": "sereno",
+      "plan_manana": "Seguir en la sala, con el relojero todavía de pie."
+     }
+    }
+   ],
+   "stop_reason": "tool_use",
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  }
+ ]
+}

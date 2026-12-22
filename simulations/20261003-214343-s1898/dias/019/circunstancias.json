@@ -1,0 +1,26 @@
+{
+ "dia": 19,
+ "fecha": "1936-08-01",
+ "fecha_larga": "sábado 1 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "tormenta de verano por la tarde: huele a tierra mojada",
+ "presentes": [
+  "padre",
+  "madre",
+  "manuel"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada"
+ ],
+ "sucesos": [
+  "Se celebra una boda en un cortijo cercano y se oye la música hasta muy tarde."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

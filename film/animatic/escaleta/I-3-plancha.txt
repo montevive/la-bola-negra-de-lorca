@@ -1,0 +1,116 @@
+= I.3 Cuarto de la plancha            decorado: plancha    luz: noche
+@ Madre de-pie ante-arca · Hermana sentado en-taburete · Carlos fuera puerta
+
+# Cuarto de la plancha, en lo alto de la casa. Paredes encaladas. Una mesa larga cubierta con una manta vieja y una
+# sábana. En el techo, una mancha de humedad ya seca, con un cerco pardo; debajo, en el suelo, un cubo vacío. Un arca de
+# nogal abierta. Sobre dos sillas, una maleta grande de cuero, abierta, con las correas colgando.
+# La Madre saca ropa del arca, la sacude, la dobla sobre la mesa y la pone en la maleta. La Hermana, en un taburete, cose
+# cintas blancas en el cuello de unas camisas. A su lado, en el suelo, las ramas de azahar, secas.
+[P1 general]
+% atrezo maleta-poca
+& Hermana: postura coser
+> Madre: gesto doblar-ropa 2; andar ante-mesa
+[P2 madre]
+MADRE. Seis camisas de día.    > Madre: gesto doblar-ropa 2.5
+[P3 hermana]
+HERMANA. Seis.
+[P4 madre]
+MADRE. Dos de franela para dormir. *(Dobla.)* Allí arriba refresca de noche hasta en junio.    > +1 Madre: gesto doblar-ropa 2
+[P5 hermana-cerrado]
+HERMANA. {toma 2} ¿Hasta junio va a estar?
+[P6 hacia-arca]
+MADRE. Los jerseis. El gris y el de cuello alto. *(Saca del arca un envoltorio de papel de estraza y lo abre: bolas de alcanfor.)* Abre la mano.    > Madre: andar ante-arca; coger bolas
+# La Hermana abre la mano. La Madre le pone un puñado de bolas.
+[P7 general]
+> Madre: andar ante-mesa
+& Hermana: gesto mirarse-manos 2
+> Madre: tocar Hermana 1.2
+[P8 madre]
+MADRE. Entre las camisas. Que no se vean desde arriba.
+[P9 hermana]
+HERMANA. *(Metiéndolas.)* Si las va a llevar puestas.
+[P10 madre]
+MADRE. La polilla entra igual. ¿Cuántas cintas llevas?    > Madre: dejar bolas mesa
+[P11 hermana]
+HERMANA. Cuatro.
+[P12 madre]
+MADRE. {toma 2} Todas. Camisas, calzoncillos, pañuelos. Allí se lava todo junto, en un caldero, y luego cada uno coge lo suyo por la letra.
+[P13 hermana]
+HERMANA. Como en el colegio.
+[P14 madre-cerrado]
+MADRE. Con hilo rojo. El azul se va con la lejía.
+# Pausa. La Hermana cose sin mirar la aguja.
+[P15 hermana-cerrado]
+% atrezo maleta-media
+~ 2
+HERMANA. Mamá. Lo del diván se lo dije yo a papá.
+[P16 madre]
+MADRE. Pásame las tijeras.
+[P17 general]
+HERMANA. *(Dándoselas.)* Me preguntó qué hacía Carlos por las tardes. Yo le dije que miraba al techo. No sabía para qué me lo preguntaba.    > Hermana: postura ninguna; levantarse; coger tijeras; dejar tijeras mesa; andar en-taburete; sentarse; postura coser
+[P18 madre-cerrado]
+MADRE. *(Mirando una camisa contra la luz.)* Este botón está flojo.    > Madre: coger camisa; gesto mirar-al-trasluz 3
+[P19 hermana-cerrado]
+HERMANA. Mamá, ¿qué tiene Carlos?
+[P20 madre]
+MADRE. {toma 3} Frío. Siempre ha tenido los pies fríos. Los calcetines de lana están en el fondo, con lo de tu hermano.    > Madre: dejar camisa mesa
+# La Hermana va al arca y saca, de entre unas sábanas bordadas, unos calcetines gruesos. Las sábanas tienen dos letras
+# enlazadas. Se queda mirándolas.
+[P21 hacia-arca]
+> Hermana: postura ninguna; levantarse; andar ante-arca; coger calcetines; gesto cabeza-baja 2.5
+[P22 hermana-arca]
+HERMANA. Las sábanas de José Manuel ya están marcadas.
+[P23 madre]
+MADRE. Desde Navidad.
+# La Hermana le da los calcetines. Mira al techo.
+[P24 general]
+% atrezo maleta-llena
+> Hermana: andar ante-mesa; dejar calcetines mesa; mirar mancha 2
+[P25 hacia-techo]
+HERMANA. ¿Ya no gotea?
+[P26 madre]
+MADRE. Subió el albañil el sábado. Cambió una teja.
+# La Madre se vuelve al arca a buscar la bufanda. La Hermana coge del suelo las ramas de azahar y las mete en la maleta,
+# debajo de las camisas. La Madre se vuelve con la bufanda y la ve. Pausa.
+[P27 general]
+> Madre: andar ante-arca; coger bufanda
+& Hermana: coger azahar; andar ante-maleta; dejar azahar encima-maleta
+> Madre: girarse Hermana
+~ 1.5
+[P28 madre-cerrado]
+MADRE. Eso se deshace y mancha.
+# No las saca. Pone la bufanda encima de todo y baja la tapa. La maleta no cierra.
+[P29 hacia-maleta]
+% atrezo maleta-tapada al Madre tocar
+> Hermana: andar ante-mesa
+& Madre: andar ante-maleta; dejar bufanda encima-maleta; tocar maleta 1.5
+[P30 madre]
+MADRE. Siéntate encima.
+# La Hermana se sienta en la maleta. La Madre se arrodilla y tira de las correas, una y otra, hasta que entran las
+# hebillas. Mientras lo hace, aparece Carlos en la puerta. Lleva la chaqueta puesta. Mira la maleta, y a su hermana
+# sentada en ella.
+[P31 hacia-maleta]
+> Madre: andar ante-correa; gesto apoyarse 6
+& Hermana: quieto 3; andar sobre-maleta; sentarse
+~ 1
+[P32 hacia-puerta]
+% atrezo maleta-cerrada
+> Carlos: entrar puerta; andar en-la-puerta; mirar maleta 2.5
+[P33 madre-cerrado]
+MADRE. *(Sin levantarse.)* La bufanda va arriba. Mañana te la pones al salir; en el puerto hace aire.
+[P34 hacia-puerta]
+CARLOS. {toma 2} Sí, mamá.
+[P35 madre]
+MADRE. Acuéstate. Tu hermano quiere salir temprano.
+# Carlos se queda un momento. Sale. La Hermana se levanta de la maleta. La Madre sigue de rodillas, con las manos en las
+# correas. Luego se las lleva a la cara. Huelen a alcanfor. Se levanta, va a la pared y apaga la luz.
+[P36 hacia-puerta]
+~ 1.5
+> Carlos: salir puerta
+[P37 general]
+> Hermana: levantarse
+& Madre: gesto manos-en-la-cara 3.5
+> Madre: andar ante-interruptor; tocar interruptor 0.8
+♪ interruptor
+~ 1.5
+# Telón.

@@ -1,0 +1,680 @@
+{
+ "seq": 49,
+ "piezas": [
+  {
+   "id": "personajes",
+   "acto": 0,
+   "cuadro": 0,
+   "orden": 0,
+   "titulo": "Personajes",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 1,
+     "palabras": 71,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    },
+    {
+     "n": 2,
+     "dia": 6,
+     "seq": 7,
+     "palabras": 72,
+     "cambio": 0.007,
+     "clase": "revision",
+     "nota": "Añado el criado de la casa, que es el del timbre."
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "Gabinete de familia burguesa",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 2,
+     "palabras": 177,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete-2",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 20,
+   "titulo": "Gabinete (continuación): el cartero",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 4,
+     "seq": 3,
+     "palabras": 263,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrito en la hora del anochecer, con bochorno. Carlos espera la carta del Casino antes de que la carta llegue al despacho. Las manos cerradas: las de la urna."
+    },
+    {
+     "n": 2,
+     "dia": 5,
+     "seq": 5,
+     "palabras": 238,
+     "cambio": 0.0579,
+     "clase": "revision",
+     "nota": "Quitada la pulla al padre y la ventana del despacho: mamá la oyó como cuenta pendiente, y se ve. El padre ya está en el azahar prohibido; basta con que Carlos calle."
+    },
+    {
+     "n": 3,
+     "dia": 6,
+     "seq": 9,
+     "palabras": 225,
+     "cambio": 0.0454,
+     "clase": "revision",
+     "nota": "Tras la lectura: fuera el «lo estás llamando», que era mío y no de ella (Concha); fuera la explicación del tablón, que sobraba (mamá). La verbena basta."
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete-3",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 30,
+   "titulo": "Gabinete (final del cuadro): las cuatro",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 6,
+     "seq": 6,
+     "palabras": 323,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Las cuatro: el cartero, la carta que pasa de largo hacia el despacho, el timbre lejano y el criado. Corto aquí; el despacho, otro día y aparte. La carta va al padre porque Carlos es menor de edad: así se dice sin decirlo que la sociedad lo tiene por suyo."
+    },
+    {
+     "n": 2,
+     "dia": 19,
+     "seq": 36,
+     "palabras": 315,
+     "cambio": 0.0125,
+     "clase": "revision",
+     "nota": "Fuera la frase que explica la casa. Ya lo dicen el cartero a las cuatro y el afinador los jueves."
+    },
+    {
+     "n": 3,
+     "dia": 20,
+     "seq": 40,
+     "palabras": 312,
+     "cambio": 0.0112,
+     "clase": "revision",
+     "nota": "Pausas: fuera la del principio (el cuadro viene de un silencio y el gesto basta) y la de «No se oye nada», que ya es la pausa."
+    },
+    {
+     "n": 4,
+     "dia": 21,
+     "seq": 46,
+     "palabras": 309,
+     "cambio": 0.0081,
+     "clase": "revision",
+     "nota": "«Como al principio» era yo dándole con el codo al lector. El gesto ya se repite solo."
+    }
+   ]
+  },
+  {
+   "id": "a1-despacho",
+   "acto": 1,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "El despacho",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 8,
+     "seq": 10,
+     "palabras": 726,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrito de un tirón por la noche. La palabra no se dice: Carlos empieza «porque yo soy...» y el padre termina la frase por él con «enfermo». La palabra queda para más adelante, una sola vez."
+    },
+    {
+     "n": 2,
+     "dia": 8,
+     "seq": 12,
+     "palabras": 711,
+     "cambio": 0.0118,
+     "clase": "revision",
+     "nota": "Tras leerlo a mamá y a Luis Rosales: fuera el tío Baltasar (guiño que hace sonreír donde no se debe). La media frase de Carlos se queda más corta: «porque yo...». Ya no llega a decir «soy»; el padre le pone el nombre antes."
+    },
+    {
+     "n": 3,
+     "dia": 9,
+     "seq": 13,
+     "palabras": 709,
+     "cambio": 0.0099,
+     "clase": "revision",
+     "nota": "Fuera «Los enfermos son los últimos en saberlo»: era una sentencia, y el padre no discute, dispone. Que no le conteste es peor que cualquier frase."
+    },
+    {
+     "n": 4,
+     "dia": 19,
+     "seq": 38,
+     "palabras": 705,
+     "cambio": 0.0042,
+     "clase": "revision",
+     "nota": "Fuera «quitando la teja rota»: era yo diciendo lo que va a pasar. Lo de la teja ya lo dice la Madre en la plancha, «Cambió una teja», y allí no lo subraya nadie."
+    },
+    {
+     "n": 5,
+     "dia": 20,
+     "seq": 41,
+     "palabras": 703,
+     "cambio": 0.0014,
+     "clase": "revision",
+     "nota": "Pausas: la hoja del periódico ya es el silencio; y las preguntas del padre tienen que venir seguidas, como un interrogatorio que no quiere serlo."
+    },
+    {
+     "n": 6,
+     "dia": 21,
+     "seq": 45,
+     "palabras": 702,
+     "cambio": 0.0007,
+     "clase": "revision",
+     "nota": "Al quitar la pausa ayer se quedaron dos réplicas del Padre seguidas, cosida mal. Una sola réplica: la carta y la primera pregunta sin respirar."
+    },
+    {
+     "n": 7,
+     "dia": 22,
+     "seq": 48,
+     "palabras": 697,
+     "cambio": 0.005,
+     "clase": "revision",
+     "nota": "Con luz de día: «como se sienta un enfermo» era yo repitiendo al padre. El actor lo hace sin que se lo diga."
+    }
+   ]
+  },
+  {
+   "id": "a1-maleta",
+   "acto": 1,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "El cuarto de la plancha",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 10,
+     "seq": 14,
+     "palabras": 613,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrito de un tirón por la noche, después de ver el arca de mamá y el alcanfor. Cierra el acto primero."
+    },
+    {
+     "n": 2,
+     "dia": 10,
+     "seq": 16,
+     "palabras": 576,
+     "cambio": 0.0311,
+     "clase": "revision",
+     "nota": "Después de leerlo a mamá, Concha y Vílchez: fuera la nota del piano (rareza mía, puerta a otra obra) y fuera el cubo dicho; el cubo se queda en la acotación, callado."
+    },
+    {
+     "n": 3,
+     "dia": 11,
+     "seq": 17,
+     "palabras": 576,
+     "cambio": 0.0017,
+     "clase": "revision",
+     "nota": "Cuentas de días: el afinador viene los jueves y la hermana lo dice como cosa que no es hoy; el despacho es viernes, el albañil sube «mañana», sábado. Y así el afinador vendrá el jueves cuando Carlos ya no esté."
+    },
+    {
+     "n": 4,
+     "dia": 20,
+     "seq": 42,
+     "palabras": 575,
+     "cambio": 0.0009,
+     "clase": "revision",
+     "nota": "La madre no se para: cambia de ropa a ropa sin respirar. Esa pausa era mía."
+    }
+   ]
+  },
+  {
+   "id": "a2-casino",
+   "acto": 2,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "El Casino",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 12,
+     "seq": 18,
+     "palabras": 1009,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrito de noche, de un tirón y ya quitando, sin haber visto la urna. El padre, decidido: viene, se levanta el último, dobla el periódico en cuatro y vota, y nadie sabe qué. Dos bolas por socio. Todos dicen «blanca». Falta comprobar el paño, la boca y el cajón en la urna de verdad."
+    },
+    {
+     "n": 2,
+     "dia": 13,
+     "seq": 20,
+     "palabras": 1026,
+     "cambio": 0.0152,
+     "clase": "revision",
+     "nota": "Domingo, en frío. Quito el «Bueno...» del Socio Tercero: ya lo dice José Manuel y estorba antes de la última réplica. La Caroca no habla: se mira en el cristal como Carlos. La calle también se ve a sí misma."
+    },
+    {
+     "n": 3,
+     "dia": 14,
+     "seq": 22,
+     "palabras": 996,
+     "cambio": 0.0336,
+     "clase": "revision",
+     "nota": "Leído a Manolo. A un padre no le dejan votar sobre su hijo: Pancracio tapa los cuencos con la mano, como el padre tapaba la carta en el despacho, y nadie dice nada. Quitados el serrín y el «¿Barro?», que sobraban."
+    }
+   ]
+  },
+  {
+   "id": "a3-galeria",
+   "acto": 3,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "La galería, de día",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 15,
+     "seq": 23,
+     "palabras": 754,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Primer cuadro de la sierra, escrito de un tirón por la tarde. Sin canciones: en la sierra no se canta. Lorenzo dobla en cuatro como el padre. La firma con la inicial prepara la camisa que sobra."
+    },
+    {
+     "n": 2,
+     "dia": 15,
+     "seq": 24,
+     "palabras": 755,
+     "cambio": 0.002,
+     "clase": "revision",
+     "nota": "Que llamen todos a la vez, no uno: son el grupo de los sanos."
+    },
+    {
+     "n": 3,
+     "dia": 15,
+     "seq": 26,
+     "palabras": 737,
+     "cambio": 0.0201,
+     "clase": "revision",
+     "nota": "Tras leerlo a mamá y a Manolo. Fuera los números repetidos de la fiebre: basta la raya de la hoja. La mancha, sin decir de qué: el azahar ya lo vio el público en la maleta."
+    },
+    {
+     "n": 4,
+     "dia": 16,
+     "seq": 27,
+     "palabras": 721,
+     "cambio": 0.011,
+     "clase": "revision",
+     "nota": "Releída en frío. Fuera la tos de Enrique al final: su fiebre ya está en la hoja y en el «Tú tienes fiebre», y el cuadro tiene que acabar en silencio. Fuera «Mejor no se puede comprobar»: con «Por eso» basta."
+    },
+    {
+     "n": 5,
+     "dia": 18,
+     "seq": 34,
+     "palabras": 730,
+     "cambio": 0.009,
+     "clase": "revision",
+     "nota": "Para que la hoja tenga solo la letra, y el lápiz se quede colgando cuando Lorenzo la descuelgue en la mañana."
+    },
+    {
+     "n": 6,
+     "dia": 20,
+     "seq": 43,
+     "palabras": 728,
+     "cambio": 0.0041,
+     "clase": "revision",
+     "nota": "Dos pausas mías: el escribir y la pluma en el aire ya callan solos."
+    }
+   ]
+  },
+  {
+   "id": "a3-noche",
+   "acto": 3,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "La noche, fuera",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 16,
+     "seq": 28,
+     "palabras": 373,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrito de noche, de un tirón. La palabra una vez, como respuesta; dos cortes alrededor: el del padre en el primer acto y el de Lorenzo aquí. La Nieve sin palabra y sin cara."
+    },
+    {
+     "n": 2,
+     "dia": 16,
+     "seq": 29,
+     "palabras": 367,
+     "cambio": 0.0081,
+     "clase": "revision",
+     "nota": "Releído antes de acostarme: lo de la cara sobraba; si no se la distingue, ya no tiene cara."
+    },
+    {
+     "n": 3,
+     "dia": 17,
+     "seq": 30,
+     "palabras": 354,
+     "cambio": 0.0208,
+     "clase": "revision",
+     "nota": "Fuera el vaho: es adorno. Con mirar la casa y la ladera basta, y la palabra entra más desnuda. «No se sabe si es el camino» se queda: es lo único que no debo resolver."
+    },
+    {
+     "n": 4,
+     "dia": 17,
+     "seq": 32,
+     "palabras": 324,
+     "cambio": 0.059,
+     "clase": "revision",
+     "nota": "Mamá: la Nieve andando le sobra un poco, con las huellas basta. No la quito, que está en las cuartillas desde el principio y es el único traje de poesía del acto, pero le quito lo que explicaba: decía tres veces que borra."
+    },
+    {
+     "n": 5,
+     "dia": 20,
+     "seq": 44,
+     "palabras": 323,
+     "cambio": 0.0046,
+     "clase": "revision",
+     "nota": "«Espera» ya es la pausa. Decirlo dos veces era yo."
+    }
+   ]
+  },
+  {
+   "id": "a3-manana",
+   "acto": 3,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "La mañana, en la galería",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 18,
+     "seq": 33,
+     "palabras": 253,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escrita de un tirón, como la vi en la siesta del día 17. Sin termómetro, sin carta, sin don Andrés. Lo único que se mueve al final es el lápiz."
+    },
+    {
+     "n": 2,
+     "dia": 19,
+     "seq": 37,
+     "palabras": 244,
+     "cambio": 0.0262,
+     "clase": "revision",
+     "nota": "Quitado «No dice nada»: ya se ve que no lo dice. Y la hoja ya no lleva el nombre de Carlos en la acotación: es la tercera, y el nombre lo dice Enrique al final, él solo."
+    },
+    {
+     "n": 3,
+     "dia": 21,
+     "seq": 47,
+     "palabras": 243,
+     "cambio": 0.0021,
+     "clase": "revision",
+     "nota": "Fuera «justo». El que ha visto la noche ya lo sabe; el «justo» lo subraya."
+    },
+    {
+     "n": 4,
+     "dia": 22,
+     "seq": 49,
+     "palabras": 242,
+     "cambio": 0.0062,
+     "clase": "revision",
+     "nota": "El nombre lo dice Enrique, el primero. Ni siquiera la acotación se lo adelanta."
+    }
+   ]
+  }
+ ],
+ "lecturas": [
+  {
+   "dia": 5,
+   "seq": 4,
+   "oyentes": [
+    "concha",
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete": 1,
+    "a1-gabinete-2": 1
+   }
+  },
+  {
+   "dia": 6,
+   "seq": 8,
+   "oyentes": [
+    "madre",
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete-2": 2,
+    "a1-gabinete-3": 1
+   }
+  },
+  {
+   "dia": 8,
+   "seq": 11,
+   "oyentes": [
+    "madre",
+    "rosales"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-gabinete-3": 1,
+    "a1-despacho": 1
+   }
+  },
+  {
+   "dia": 10,
+   "seq": 15,
+   "oyentes": [
+    "madre",
+    "concha",
+    "vilchez"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-maleta": 1
+   }
+  },
+  {
+   "dia": 12,
+   "seq": 19,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-casino": 1
+   }
+  },
+  {
+   "dia": 14,
+   "seq": 21,
+   "oyentes": [
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-casino": 2
+   }
+  },
+  {
+   "dia": 15,
+   "seq": 25,
+   "oyentes": [
+    "madre",
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-galeria": 2
+   }
+  },
+  {
+   "dia": 17,
+   "seq": 31,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-galeria": 4,
+    "a3-noche": 3
+   }
+  },
+  {
+   "dia": 18,
+   "seq": 35,
+   "oyentes": [
+    "rosales"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-galeria": 5,
+    "a3-noche": 4,
+    "a3-manana": 1
+   }
+  },
+  {
+   "dia": 19,
+   "seq": 39,
+   "oyentes": [
+    "padre",
+    "madre"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 2,
+    "a1-gabinete": 1,
+    "a1-gabinete-2": 3,
+    "a1-gabinete-3": 2,
+    "a1-despacho": 4,
+    "a1-maleta": 3,
+    "a2-casino": 3,
+    "a3-galeria": 5,
+    "a3-noche": 4,
+    "a3-manana": 2
+   }
+  }
+ ],
+ "planes": [
+  {
+   "n": 1,
+   "dia": 1,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 2,
+   "dia": 7,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 3,
+   "dia": 8,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 4,
+   "dia": 9,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 5,
+   "dia": 10,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 6,
+   "dia": 12,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 7,
+   "dia": 14,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 8,
+   "dia": 15,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 9,
+   "dia": 16,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 10,
+   "dia": 17,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 11,
+   "dia": 18,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 12,
+   "dia": 19,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 13,
+   "dia": 20,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  }
+ ]
+}

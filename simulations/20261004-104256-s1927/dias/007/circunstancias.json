@@ -1,0 +1,26 @@
+{
+ "dia": 7,
+ "fecha": "1936-07-20",
+ "fecha_larga": "lunes 20 de julio de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "ceron",
+  "rosales",
+  "falla"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Luis Rosales",
+  "Manuel de Falla"
+ ],
+ "sucesos": [
+  "Pasas la mañana con los niños en la alberca."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

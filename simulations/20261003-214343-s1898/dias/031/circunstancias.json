@@ -1,0 +1,27 @@
+{
+ "dia": 31,
+ "fecha": "1936-08-13",
+ "fecha_larga": "jueves 13 de agosto de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "rosales",
+  "rapun"
+ ],
+ "presentes_nombres": [
+  "Luis Rosales",
+  "Rafael Rodríguez Rapún"
+ ],
+ "sucesos": [
+  "Hace dos años que murió Ignacio Sánchez Mejías. Te acuerdas de él toda la mañana.",
+  "Un vecino de la Vega te cuenta la historia de dos hermanos que no se hablan desde hace veinte años."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 31 (Ignacio murió el 13 de agosto de 1934)"
+ ]
+}

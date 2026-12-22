@@ -1,0 +1,307 @@
+{
+ "model": "MMAudio large_44k_v2 (hkchengrex/MMAudio @974010a), bf16, 25 euler steps, 44.1 kHz; delivered as mono 24-bit WAV",
+ "defaults": {
+  "negative": "speech, talking, voices, whispering, singing, music",
+  "cfg": 4.5,
+  "seed": 42,
+  "mask_away_clip": false
+ },
+ "cuts": {
+  "A-P01": {
+   "file": "mmaudio/A-P01.wav",
+   "duration_s": 13.041667,
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 12.41,
+   "method": "two overlapping windows, equal-power crossfade over 5.04-8.00 s",
+   "pieces": [
+    {
+     "start": 0.0,
+     "end": 8.0,
+     "prompt": "a wooden deck chair creaks as a man gets up, heavy wool blanket rustling, slow footsteps on wooden floorboards, a pencil scratching on a paper chart pinned to the wall, fountain pen scratching on paper"
+    },
+    {
+     "start": 5.04,
+     "end": 13.05,
+     "prompt": "a pencil scratching on a paper chart pinned to the wall, slow footsteps on wooden floorboards, a canvas deck chair creaking as a man lies down, heavy wool blanket rustling, fountain pen scratching on paper"
+    }
+   ],
+   "alt_whole_single_pass": {
+    "file": "alt/A-P01_entero.wav",
+    "prompt": "a wooden deck chair creaks as a man gets up, wool blanket rustling, slow footsteps on wooden floorboards, pencil scratching on a paper chart on the wall, footsteps back, canvas deck chair creaking as he lies down, fountain pen scratching on paper",
+    "gen_seconds": 15.99
+   }
+  },
+  "A-P04": {
+   "file": "mmaudio/A-P04.wav",
+   "duration_s": 1.5,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.67
+  },
+  "A-P05": {
+   "file": "mmaudio/A-P05.wav",
+   "duration_s": 1.625,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.66
+  },
+  "A-P06": {
+   "file": "mmaudio/A-P06.wav",
+   "duration_s": 2.208333,
+   "prompt": "quiet room by large windows, very soft wind against glass, wool coat fabric rustle, a shoe shifting on a wooden floor",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 8.62
+  },
+  "A-P07": {
+   "file": "mmaudio/A-P07.wav",
+   "duration_s": 3.5,
+   "prompt": "quiet empty room, faint rustle of paper charts on a wall, very soft wind against the windows",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 10.94
+  },
+  "A-P08": {
+   "file": "mmaudio/A-P08.wav",
+   "duration_s": 1.958334,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, mumbling, murmuring, whispering, breathing, singing, music",
+   "cfg": 4.5,
+   "seed": 1,
+   "mask_away_clip": false,
+   "gen_seconds": 8.44,
+   "rerolled": "v1 (seed 42) had speech-like murmur per Silero VAD; kept best of 6 re-rolls",
+   "v1_file": "alt/A-P08_v1_seed42.wav",
+   "vad_speech_s_per_candidate": {
+    "v1_seed42_cfg4.5": 1.3,
+    "seed1_cfg4.5": 0.0,
+    "seed2_cfg4.5": 0.0,
+    "seed3_cfg6.0": 0.0,
+    "seed4_cfg6.0": 1.37,
+    "seed5_cfg4.5_maskclip": 0.0,
+    "seed6_cfg6.0_maskclip": 0.0
+   }
+  },
+  "A-P09": {
+   "file": "mmaudio/A-P09.wav",
+   "duration_s": 1.416667,
+   "prompt": "quiet room by large windows, very soft wind against glass, wool coat fabric rustle, a shoe shifting on a wooden floor",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.49
+  },
+  "A-P10": {
+   "file": "mmaudio/A-P10.wav",
+   "duration_s": 2.541667,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, mumbling, murmuring, whispering, breathing, singing, music",
+   "cfg": 4.5,
+   "seed": 1,
+   "mask_away_clip": false,
+   "gen_seconds": 9.35,
+   "rerolled": "v1 (seed 42) had speech-like murmur per Silero VAD; kept best of 6 re-rolls",
+   "v1_file": "alt/A-P10_v1_seed42.wav",
+   "vad_speech_s_per_candidate": {
+    "v1_seed42_cfg4.5": 1.34,
+    "seed1_cfg4.5": 0.0,
+    "seed2_cfg4.5": 0.0,
+    "seed3_cfg6.0": 0.0,
+    "seed4_cfg6.0": 0.96,
+    "seed5_cfg4.5_maskclip": 0.0,
+    "seed6_cfg6.0_maskclip": 1.54
+   }
+  },
+  "A-P11": {
+   "file": "mmaudio/A-P11.wav",
+   "duration_s": 1.833333,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.97
+  },
+  "A-P12": {
+   "file": "mmaudio/A-P12.wav",
+   "duration_s": 1.541667,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.7
+  },
+  "A-P13": {
+   "file": "mmaudio/A-P13.wav",
+   "duration_s": 1.75,
+   "prompt": "quiet room by large windows, very soft wind against glass, wool coat fabric rustle, a shoe shifting on a wooden floor",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 7.86
+  },
+  "A-P14": {
+   "file": "mmaudio/A-P14.wav",
+   "duration_s": 2.5,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 8.9
+  },
+  "A-P15": {
+   "file": "mmaudio/A-P15.wav",
+   "duration_s": 3.5,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, mumbling, murmuring, whispering, breathing, singing, music",
+   "cfg": 6.0,
+   "seed": 6,
+   "mask_away_clip": true,
+   "gen_seconds": 10.99,
+   "rerolled": "v1 (seed 42) had speech-like murmur per Silero VAD; kept best of 6 re-rolls",
+   "v1_file": "alt/A-P15_v1_seed42.wav",
+   "vad_speech_s_per_candidate": {
+    "v1_seed42_cfg4.5": 2.68,
+    "seed1_cfg4.5": 2.88,
+    "seed2_cfg4.5": 2.81,
+    "seed3_cfg6.0": 2.65,
+    "seed4_cfg6.0": 1.85,
+    "seed5_cfg4.5_maskclip": 1.15,
+    "seed6_cfg6.0_maskclip": 0.0
+   }
+  },
+  "A-P16": {
+   "file": "mmaudio/A-P16.wav",
+   "duration_s": 2.75,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 9.33
+  },
+  "A-P17": {
+   "file": "mmaudio/A-P17.wav",
+   "duration_s": 2.125,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, mumbling, murmuring, whispering, breathing, singing, music",
+   "cfg": 4.5,
+   "seed": 2,
+   "mask_away_clip": false,
+   "gen_seconds": 8.26,
+   "rerolled": "v1 (seed 42) had speech-like murmur per Silero VAD; kept best of 6 re-rolls",
+   "v1_file": "alt/A-P17_v1_seed42.wav",
+   "vad_speech_s_per_candidate": {
+    "v1_seed42_cfg4.5": 1.69,
+    "seed1_cfg4.5": 1.66,
+    "seed2_cfg4.5": 0.0,
+    "seed3_cfg6.0": 0.0,
+    "seed4_cfg6.0": 0.0,
+    "seed5_cfg4.5_maskclip": 0.0,
+    "seed6_cfg6.0_maskclip": 0.0
+   }
+  },
+  "A-P18": {
+   "file": "mmaudio/A-P18.wav",
+   "duration_s": 7.625,
+   "prompt": "skiers gliding past outside on snow, skis swishing and wooden skis clattering, distant muffled laughter outside behind the glass, knuckles knocking on a window pane, footsteps crunching in snow",
+   "negative": "speech, talking, words, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 16.2
+  },
+  "A-P19": {
+   "file": "mmaudio/A-P19.wav",
+   "duration_s": 2.166667,
+   "prompt": "fountain pen scratching on paper, wool blanket rustling softly, faint creak of a wooden chair, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 8.35
+  },
+  "A-P20": {
+   "file": "mmaudio/A-P20.wav",
+   "duration_s": 3.333333,
+   "prompt": "heavy wool blanket rustling softly, canvas deck chair creaking gently, quiet room",
+   "negative": "speech, talking, voices, whispering, singing, music",
+   "cfg": 4.5,
+   "seed": 42,
+   "mask_away_clip": false,
+   "gen_seconds": 10.26
+  }
+ },
+ "ambience": {
+  "file": "ambiente.wav",
+  "duration_s": 57.0,
+  "mode": "MMAudio text-to-audio, single 57 s pass",
+  "prompt": "quiet mountain room tone, very soft steady wind against window glass, faint occasional creaks of a wooden gallery, muffled snowy silence, constant low ambience",
+  "negative": "speech, talking, voices, music, birds, footsteps, knocking, loud sounds, thunder, rain",
+  "cfg": 4.5,
+  "seed": 31,
+  "candidates_metrics": {
+   "7": {
+    "p90_p10_db": 2.35,
+    "max_minus_median_db": 9.33,
+    "transients": 4,
+    "vad": 0.0,
+    "rms_dbfs": -28.3,
+    "gen_s": 39.9
+   },
+   "11": {
+    "p90_p10_db": 2.66,
+    "max_minus_median_db": 2.68,
+    "transients": 0,
+    "vad": 0.0,
+    "rms_dbfs": -12.6,
+    "gen_s": 38.7
+   },
+   "23": {
+    "p90_p10_db": 4.99,
+    "max_minus_median_db": 12.17,
+    "transients": 21,
+    "vad": 0.0,
+    "rms_dbfs": -32.3,
+    "gen_s": 38.6
+   },
+   "31": {
+    "p90_p10_db": 2.15,
+    "max_minus_median_db": 2.01,
+    "transients": 0,
+    "vad": 0.0,
+    "rms_dbfs": -15.9,
+    "gen_s": 38.6
+   },
+   "47": {
+    "p90_p10_db": 3.59,
+    "max_minus_median_db": 2.83,
+    "transients": 0,
+    "vad": 0.0,
+    "rms_dbfs": -17.8,
+    "gen_s": 39.5
+   }
+  },
+  "alts": [
+   "alt/ambiente/ambiente_seed7_unapasada.wav",
+   "alt/ambiente/ambiente_cosido_8x10s.wav (8 x 10 s windows, seeds 1000-1007, 3 s crossfades)"
+  ]
+ }
+}

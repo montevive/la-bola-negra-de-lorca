@@ -1,0 +1,184 @@
+= I.1 Gabinete                        decorado: gabinete    luz: tarde
+@ Carlos sentado diván-izq · Hermana fuera puerta-izq · Criado fuera puerta-izq · sombrero con Hermana · cesto con Hermana · azahar con Hermana
+
+# Gabinete de familia burguesa. Aparece Carlos sentado en un diván. Carlos es rubio, ágil. A veces adopta una actitud
+# como de hombre cansado.
+[P1 general]
+~ 1.5
+# Dan las tres de la tarde en un reloj. Es primavera.
+[P2 hacia-reloj]
+♪ campanadas-3
+~ 3.5
+# Carlos se levanta, se asoma al balcón con aire inquieto y se dirige rápidamente a la puerta de la izquierda. Ya en
+# ella se detiene y vuelve a sentarse en el diván.
+[P3 general]
+> Carlos: levantarse; andar balcón; mirar calle 1.5; andar ante-puerta 2.2; dudar; andar diván-izq; sentarse
+[P4 hacia-puerta]
+HERMANA. *(Entrando.)* ¿No ibas a salir?    > Hermana: entrar puerta-izq; andar centro
+[P5 carlos]
+CARLOS. No.
+[P6 hermana]
+HERMANA. Yo vengo del campo.
+[P7 carlos]
+CARLOS. Debe estar maravilloso.
+[P8 hermana]
+HERMANA. Hace una tarde como para no estar sentado en la casa con los ojos en el techo como tú estás.
+[P9 carlos-cerrado]
+CARLOS. Pienso.
+[P10 hermana]
+HERMANA. Si yo fuera un hombre como tú no pensaría, nunca. Me gustaría andar, irme a los ríos, trepar a los árboles.
+[P11 carlos]
+CARLOS. ¿Y por qué no lo haces?
+[P12 hermana-cerrado]
+HERMANA. Porque soy mujer. Y me conformo con ser mujer. Por mi gusto, tiraría a la jabalina, pero debo endulzar naranjas. Debo y quiero.
+[P13 carlos]
+CARLOS. Y quieres.
+[P14 hermana]
+HERMANA. Sí. No me rebelo contra nada. *(Pausa.)* ¿No quieres tocar el piano?
+[P15 carlos-cerrado]
+CARLOS. No.
+# Pausa. Carlos mira hacia el balcón.
+[P16 general]
+~ 0.8
+> Carlos: mirar balcón 2
+[P17 hermana]
+HERMANA. ¿Esperas a alguien?
+[P18 carlos]
+CARLOS. Al cartero.
+[P19 hermana]
+HERMANA. El cartero pasa a las cuatro. Siempre ha pasado a las cuatro.
+[P20 carlos]
+CARLOS. Ya lo sé.
+[P21 general]
+HERMANA. Entonces, ¿para qué miras? *(Deja el sombrero de paja sobre una silla y saca del cesto unas ramas de azahar.)* Las he cortado en el camino. Papá dice que el azahar dentro de la casa da dolor de cabeza.    > Hermana: andar junto-mesa; dejar sombrero mesa-sombrero; dejar cesto mesa-cesto
+# Carlos no contesta.
+~ 1.2
+[P22 general]
+HERMANA. *(Poniendo las ramas en un búcaro.)* ¿Qué carta es?    > Hermana: dejar azahar mesa
+[P23 carlos]
+CARLOS. Ninguna. Una tontería del Casino.
+[P24 general]
+HERMANA. ¿Te has hecho socio?    > Hermana: andar centro
+[P25 carlos]
+CARLOS. Me han propuesto.
+[P26 hermana]
+HERMANA. {toma 2} ¿Quién?
+[P27 carlos]
+CARLOS. Fernando. Y José Manuel.
+[P28 hermana]
+HERMANA. ¿José Manuel? *(Ríe.)* Si José Manuel no te deja ni el paraguas.
+[P29 carlos]
+CARLOS. Esta vez ha firmado. Delante de mí. Con la pluma de papá.
+[P30 hermana]
+HERMANA. Entonces, ¿qué miedo tienes?
+[P31 carlos-cerrado]
+CARLOS. Ninguno.
+[P32 hermana-cerrado]
+HERMANA. Tienes las manos cerradas.
+# Carlos abre las manos despacio y se las mira.
+[P33 manos-carlos]
+> Carlos: gesto mirarse-manos 3
+[P34 carlos-cerrado]
+CARLOS. Ha estado mi nombre quince días en el tablón. Al lado del aviso de la verbena.
+[P35 hermana]
+HERMANA. ¿Y qué? También ponen el nombre de los novios en la puerta de la iglesia.
+[P36 carlos-cerrado]
+CARLOS. *(Mirándola.)* Sí. Lo mismo.
+# Suena abajo la campanilla de la cancela. Carlos se levanta de golpe. Pausa. Se oyen pasos en la escalera, que luego
+# se alejan.
+[P37 general]
+♪ timbre-cancela
+> Carlos: levantarse 0.5
+~ 1.2
+♪ pasos-escalera
+~ 2.8
+[P38 hermana]
+HERMANA. Es la leche.
+[P39 general]
+CARLOS. Sí.
+# Vuelve a sentarse en el diván.
+> Carlos: sentarse
+# La hermana arregla las ramas en el búcaro. Carlos coge un libro del velador, lo abre y no lee.
+[P40 general]
+> Hermana: andar junto-mesa; tocar búcaro 2.5
+& Carlos: coger libro; gesto leer-periodico 3
+[P41 general]
+HERMANA. ¿Toco yo?
+[P42 carlos]
+CARLOS. Si quieres.
+# La hermana se sienta al piano, levanta la tapa, toca dos compases de un vals y se para.
+[P43 hacia-piano]
+> Hermana: andar ante-piano; sentarse
+♪ vals
+> Hermana: gesto teclado 3.5
+~ 0.6
+HERMANA. Está desafinado desde el invierno. Nadie lo toca más que tú.
+[P44 carlos]
+CARLOS. Que venga el afinador.
+[P45 hacia-piano]
+HERMANA. Viene los jueves. *(Cierra la tapa.)*    > Hermana: gesto teclado 1
+# Empieza a dar las cuatro el reloj. Carlos no se mueve. Al último golpe suena abajo la campanilla de la cancela.
+[P46 hacia-reloj]
+~ 0.8
+♪ campanadas-4
+~ 4.6
+♪ timbre-cancela
+~ 1.4
+[P47 hacia-piano]
+HERMANA. Ahí está. *(Pausa.)* ¿No bajas?
+[P48 carlos-cerrado]
+CARLOS. No.
+# Pasos en la escalera. Suben despacio. Pasan por delante de la puerta del gabinete sin detenerse. Al fondo se abre una
+# puerta y se cierra.
+[P49 hacia-puerta]
+♪ pasos-escalera
+~ 3.2
+♪ puerta-cierra
+~ 1.2
+[P50 hacia-piano]
+HERMANA. Ha ido al despacho.
+[P51 carlos]
+CARLOS. Sí.
+[P52 hacia-piano]
+HERMANA. Tus cartas te las suben aquí.
+[P53 carlos]
+CARLOS. Esa no es mía. Es de papá.
+[P54 hacia-piano]
+HERMANA. Si es del Casino...
+[P55 carlos-cerrado]
+CARLOS. Del Casino a papá. No tengo veintitrés años. Hasta los veintitrés años soy de papá.
+# No se oye nada en toda la casa. La hermana coge el sombrero de paja de la mesa y vuelve a dejarlo.
+# (Sin silla: deja el sombrero y el cesto en la mesa, de su lado de la puerta; el director, 2026-10-09.)
+[P56 general]
+~ 1.5
+> Hermana: levantarse; andar junto-mesa; coger sombrero; dejar sombrero mesa-sombrero
+HERMANA. Estará leyendo el periódico. Siempre lee primero el periódico.
+[P57 carlos]
+CARLOS. Siempre.
+# Lejos, en el fondo de la casa, suena un timbre. Una vez. Los dos lo oyen. Pasos de alguien que acude por el pasillo;
+# otra puerta. Pausa. Los pasos vuelven y se paran delante del gabinete.
+[P58 general]
+~ 0.8
+♪ timbre-despacho vol -14
+& Carlos: mirar puerta-izq 2
+& Hermana: mirar puerta-izq 2
+~ 1.6
+♪ pasos-pasillo vol -6
+~ 3.2
+[P59 hacia-puerta]
+CRIADO. *(En la puerta.)* Dice el señor que vaya el señorito al despacho.    > Criado: entrar puerta-izq
+[P60 carlos-cerrado]
+CARLOS. Ya voy.
+# Sale el criado. Carlos se pone de pie, se abrocha la chaqueta y va hacia la puerta. Ya en ella se detiene y se vuelve.
+[P61 general]
+> Criado: salir puerta-izq
+& Carlos: levantarse; gesto abrocharse 1.5; andar ante-puerta
+> Carlos: girarse Hermana
+[P62 hacia-puerta]
+CARLOS. Quita el azahar. A papá le da dolor de cabeza.
+# Sale. La hermana se queda sola. Saca las ramas del búcaro y se queda con ellas en la mano, sin saber dónde ponerlas.
+> Carlos: salir puerta-izq
+[P63 general]
+> Hermana: andar junto-mesa; coger azahar; quieto 3
+~ 1
+# Telón.

@@ -1,0 +1,1051 @@
+{
+ "seq": 82,
+ "piezas": [
+  {
+   "id": "personajes",
+   "acto": 0,
+   "cuadro": 0,
+   "orden": 0,
+   "titulo": "Personajes",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 1,
+     "palabras": 71,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    },
+    {
+     "n": 2,
+     "dia": 10,
+     "seq": 16,
+     "palabras": 75,
+     "cambio": 0.0274,
+     "clase": "revision",
+     "nota": "Añadidas las dos Carocas que hablan en la calle."
+    },
+    {
+     "n": 3,
+     "dia": 13,
+     "seq": 34,
+     "palabras": 77,
+     "cambio": 0.0132,
+     "clase": "revision",
+     "nota": "Añadido el Criado del despacho."
+    },
+    {
+     "n": 4,
+     "dia": 19,
+     "seq": 47,
+     "palabras": 95,
+     "cambio": 0.1047,
+     "clase": "revision",
+     "nota": "Añadidas las funciones con que hablan los tres socios; la lista antigua queda intacta."
+    }
+   ]
+  },
+  {
+   "id": "a1-gabinete",
+   "acto": 1,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "Gabinete de familia burguesa",
+   "estado": "activa",
+   "origen": "manuscrito-1936",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 0,
+     "seq": 2,
+     "palabras": 177,
+     "cambio": 1.0,
+     "clase": "inicial",
+     "nota": "Las cuartillas de 1935-1936"
+    }
+   ]
+  },
+  {
+   "id": "a1-despacho",
+   "acto": 1,
+   "cuadro": 2,
+   "orden": 20,
+   "titulo": "El despacho del padre",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 4,
+     "seq": 3,
+     "palabras": 392,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena seca del despacho; el padre pregunta por una deuda."
+    },
+    {
+     "n": 2,
+     "dia": 4,
+     "seq": 5,
+     "palabras": 380,
+     "cambio": 0.0181,
+     "clase": "revision",
+     "nota": "Quitada la risa de la calle: subrayado (Cerón)."
+    },
+    {
+     "n": 3,
+     "dia": 13,
+     "seq": 33,
+     "palabras": 389,
+     "cambio": 0.0143,
+     "clase": "revision",
+     "nota": "Más silencio antes de la respuesta, a petición de mamá."
+    },
+    {
+     "n": 4,
+     "dia": 23,
+     "seq": 50,
+     "palabras": 372,
+     "cambio": 0.0223,
+     "clase": "revision",
+     "nota": "Quito el primer cambio de sitio; queda solo el de la carta doblada que no sabe dónde poner."
+    }
+   ]
+  },
+  {
+   "id": "a2-casino-botones",
+   "acto": 2,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "El Casino, a la hora del café",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 6,
+     "seq": 6,
+     "palabras": 455,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Primera escena del Casino; nadie dice por qué."
+    },
+    {
+     "n": 2,
+     "dia": 8,
+     "seq": 7,
+     "palabras": 460,
+     "cambio": 0.0142,
+     "clase": "revision",
+     "nota": "El calor no deja aire; la cortina que se mueve sola inquieta más que el viento."
+    },
+    {
+     "n": 3,
+     "dia": 8,
+     "seq": 10,
+     "palabras": 442,
+     "cambio": 0.0244,
+     "clase": "revision",
+     "nota": "Quitado lo que se repite: los botones ya lo han dicho con 'Yo cuento vasos'. Cortina sin explicación."
+    },
+    {
+     "n": 4,
+     "dia": 11,
+     "seq": 24,
+     "palabras": 431,
+     "cambio": 0.0126,
+     "clase": "revision",
+     "nota": "Quitado el eco 'una gran familia', que repetía."
+    },
+    {
+     "n": 5,
+     "dia": 13,
+     "seq": 30,
+     "palabras": 418,
+     "cambio": 0.0153,
+     "clase": "revision",
+     "nota": "Casino más corto: fuera el 'pobre familia' y el eco de 'aquí no ocurre nada' al final del primer tramo; queda para el padre."
+    },
+    {
+     "n": 6,
+     "dia": 14,
+     "seq": 37,
+     "palabras": 430,
+     "cambio": 0.0142,
+     "clase": "revision",
+     "nota": "Lo que se cuenta hoy en el Casino: la risa de uno, sin eco, y nadie dice por qué."
+    },
+    {
+     "n": 7,
+     "dia": 19,
+     "seq": 44,
+     "palabras": 407,
+     "cambio": 0.1039,
+     "clase": "escritura",
+     "nota": "Los socios pasan a llamarse por su función (Abogado, Banquero, Coronel), como en mis últimas obras. Los nombres de feria siguen en la lista de las cuartillas, pero ya no suenan en escena. Cuatro oyentes distintos los notaron."
+    },
+    {
+     "n": 8,
+     "dia": 37,
+     "seq": 61,
+     "palabras": 429,
+     "cambio": 0.0359,
+     "clase": "revision",
+     "nota": "La risa de los socios, como la oí en el Casino: de pasada, contagiada, sin maldad y sin decir por qué."
+    },
+    {
+     "n": 9,
+     "dia": 56,
+     "seq": 73,
+     "palabras": 405,
+     "cambio": 0.0336,
+     "clase": "revision",
+     "nota": "Quitado lo que decía demasiado: el «para ver quién se pone pálido», el cuello secado otra vez y la frase del calor que sobraba. Tras leerlo a madre, Concha y Rosales."
+    }
+   ]
+  },
+  {
+   "id": "a2-casino-padre",
+   "acto": 2,
+   "cuadro": 1,
+   "orden": 20,
+   "titulo": "El padre entra en el Casino",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 8,
+     "seq": 8,
+     "palabras": 408,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Entrada del padre en el Casino: silla ocupada, luto riguroso sin que nadie pregunte, y acaba diciendo la frase de los socios."
+    },
+    {
+     "n": 2,
+     "dia": 11,
+     "seq": 25,
+     "palabras": 397,
+     "cambio": 0.0137,
+     "clase": "revision",
+     "nota": "Quitado el comentario sobre los lutos, que sobraba tras el de Sexifonte."
+    },
+    {
+     "n": 3,
+     "dia": 14,
+     "seq": 35,
+     "palabras": 394,
+     "cambio": 0.0063,
+     "clase": "revision",
+     "nota": "Quito 'Nadie lo oye': el reloj ya lo dice."
+    },
+    {
+     "n": 4,
+     "dia": 16,
+     "seq": 39,
+     "palabras": 368,
+     "cambio": 0.0341,
+     "clase": "revision",
+     "nota": "Quito la gradación de lutos con su gracia: la silla pedía menos broma. Queda la corbata y la pregunta del coronel."
+    },
+    {
+     "n": 5,
+     "dia": 19,
+     "seq": 45,
+     "palabras": 358,
+     "cambio": 0.0716,
+     "clase": "escritura",
+     "nota": "Mismo cambio de nombres a funciones. Sin tocar nada más."
+    },
+    {
+     "n": 6,
+     "dia": 23,
+     "seq": 52,
+     "palabras": 347,
+     "cambio": 0.0184,
+     "clase": "revision",
+     "nota": "Tercer cambio de sitio del padre fuera; el gesto único queda en el despacho (la carta que no sabe dónde poner)."
+    },
+    {
+     "n": 7,
+     "dia": 56,
+     "seq": 74,
+     "palabras": 341,
+     "cambio": 0.0087,
+     "clase": "revision",
+     "nota": "Un secarse el cuello menos."
+    }
+   ]
+  },
+  {
+   "id": "a1-corbata",
+   "acto": 1,
+   "cuadro": 3,
+   "orden": 30,
+   "titulo": "La corbata",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 9,
+     "seq": 11,
+     "palabras": 443,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "La Madre: no habla del hijo, habla del luto y de la bandeja. Ella decide el riguroso y le da al padre la frase del Casino. Piano de la escena del gabinete."
+    },
+    {
+     "n": 2,
+     "dia": 9,
+     "seq": 12,
+     "palabras": 443,
+     "cambio": 0.0045,
+     "clase": "revision",
+     "nota": "Gesto claro."
+    },
+    {
+     "n": 3,
+     "dia": 9,
+     "seq": 14,
+     "palabras": 395,
+     "cambio": 0.0716,
+     "clase": "revision",
+     "nota": "Quitado lo explicado de la bandeja, el papel doblado y la ventana azul repetida. Se queda el piano."
+    },
+    {
+     "n": 4,
+     "dia": 23,
+     "seq": 51,
+     "palabras": 406,
+     "cambio": 0.0462,
+     "clase": "revision",
+     "nota": "Quito el gesto de tomar/dejar la corbata. La piedad, en un gesto: el dedo del padre sigue la escala que ha mandado callar."
+    },
+    {
+     "n": 5,
+     "dia": 44,
+     "seq": 65,
+     "palabras": 404,
+     "cambio": 0.0049,
+     "clase": "revision",
+     "nota": "Leída a madre y Concha: el piano se entiende sin tocar. Aclaro «luto aliviado» y quito «Es distinto», que explicaba de más."
+    }
+   ]
+  },
+  {
+   "id": "a2-calle",
+   "acto": 2,
+   "cuadro": 3,
+   "orden": 10,
+   "titulo": "La calle, a la hora del paseo",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 10,
+     "seq": 15,
+     "palabras": 672,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Cuadro de la calle: las dos aceras, la gente prefiere el sol, las Carocas dan el pésame sin muerto, el balcón azul y el piano de la hermana (solo sonido)."
+    },
+    {
+     "n": 2,
+     "dia": 10,
+     "seq": 17,
+     "palabras": 672,
+     "cambio": 0.003,
+     "clase": "revision",
+     "nota": "Frase torpe."
+    },
+    {
+     "n": 3,
+     "dia": 10,
+     "seq": 19,
+     "palabras": 660,
+     "cambio": 0.009,
+     "clase": "revision",
+     "nota": "Quitado pico a las Carocas (Concha). | mover el día 12: Entra un cuadro del cuarto antes de la calle."
+    },
+    {
+     "n": 4,
+     "dia": 13,
+     "seq": 31,
+     "palabras": 652,
+     "cambio": 0.0061,
+     "clase": "revision",
+     "nota": "Carocas, un poco menos de pico."
+    },
+    {
+     "n": 5,
+     "dia": 14,
+     "seq": 36,
+     "palabras": 649,
+     "cambio": 0.0023,
+     "clase": "revision",
+     "nota": "Quito 'Se nos perdona': explicaba lo que la calle ya hace."
+    },
+    {
+     "n": 6,
+     "dia": 16,
+     "seq": 41,
+     "palabras": 648,
+     "cambio": 0.0008,
+     "clase": "revision",
+     "nota": "Quito 'Aprovecha': Enrique ya lo ha dicho con el brazo."
+    },
+    {
+     "n": 7,
+     "dia": 26,
+     "seq": 57,
+     "palabras": 640,
+     "cambio": 0.0062,
+     "clase": "revision",
+     "nota": "Quito la agudeza de salón de Lorenzo (reparo de Cerón); la mercería ya lo dice."
+    },
+    {
+     "n": 8,
+     "dia": 28,
+     "seq": 59,
+     "palabras": 635,
+     "cambio": 0.0039,
+     "clase": "revision",
+     "nota": "Quito el truco de sainete de la Caroca; Rapún lo vio."
+    },
+    {
+     "n": 9,
+     "dia": 46,
+     "seq": 67,
+     "palabras": 611,
+     "cambio": 0.0193,
+     "clase": "revision",
+     "nota": "Leída a Isabel: las Carocas se alargaban; el caramelo de violeta hace el trabajo. A Lorenzo no lo mira ni la beatería: «A mí no me mira nadie»."
+    },
+    {
+     "n": 10,
+     "dia": 47,
+     "seq": 69,
+     "palabras": 603,
+     "cambio": 0.0082,
+     "clase": "revision",
+     "nota": "Mamá: demasiado claro lo de las aceras; quito la explicación de la sombra, queda la sombrilla y el sudor."
+    }
+   ]
+  },
+  {
+   "id": "a3-gabinete",
+   "acto": 3,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "El gabinete otra vez",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 11,
+     "seq": 20,
+     "palabras": 455,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Acto 3 escrito de un tirón: espejo del gabinete; la hermana habla una vez; balcón abierto; billete sin decidir."
+    },
+    {
+     "n": 2,
+     "dia": 11,
+     "seq": 22,
+     "palabras": 438,
+     "cambio": 0.0347,
+     "clase": "revision",
+     "nota": "Recortada la réplica de la hermana tras la lectura: que no explique, que solo diga el 'ya no'."
+    },
+    {
+     "n": 3,
+     "dia": 19,
+     "seq": 46,
+     "palabras": 432,
+     "cambio": 0.0092,
+     "clase": "revision",
+     "nota": "Cerón: la Hermana se explica de más. Fuera la razón lógica; queda el sitio donde no se contesta nada."
+    },
+    {
+     "n": 4,
+     "dia": 26,
+     "seq": 56,
+     "palabras": 418,
+     "cambio": 0.0165,
+     "clase": "revision",
+     "nota": "Isabel: «Ya no» solo basta; fuera la explicación de la hermana."
+    },
+    {
+     "n": 5,
+     "dia": 42,
+     "seq": 63,
+     "palabras": 422,
+     "cambio": 0.0119,
+     "clase": "revision",
+     "nota": "El padre apunta menos; la madre pregunta con la cabeza."
+    },
+    {
+     "n": 6,
+     "dia": 50,
+     "seq": 71,
+     "palabras": 409,
+     "cambio": 0.0181,
+     "clase": "revision",
+     "nota": "Quitado lo que subrayaba, según Cerón. | mover el día 67: Entra delante el cuarto de Enrique, donde Carlos dice lo que quiere."
+    }
+   ]
+  },
+  {
+   "id": "a2-hermano",
+   "acto": 2,
+   "cuadro": 2,
+   "orden": 10,
+   "titulo": "El cuarto de Carlos",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 12,
+     "seq": 26,
+     "palabras": 400,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Cuadro de Carlos con su hermano: desea algo y lo dice sin la palabra."
+    },
+    {
+     "n": 2,
+     "dia": 12,
+     "seq": 28,
+     "palabras": 397,
+     "cambio": 0.0113,
+     "clase": "revision",
+     "nota": "Coherencia con José Manuel del acto 3."
+    },
+    {
+     "n": 3,
+     "dia": 13,
+     "seq": 32,
+     "palabras": 387,
+     "cambio": 0.0128,
+     "clase": "revision",
+     "nota": "Quitado el calor del cuarto, que ya está en el acto 3."
+    },
+    {
+     "n": 4,
+     "dia": 16,
+     "seq": 40,
+     "palabras": 378,
+     "cambio": 0.0222,
+     "clase": "revision",
+     "nota": "Quito la aclaración de José Manuel: la frase del sol se sostiene sola."
+    },
+    {
+     "n": 5,
+     "dia": 21,
+     "seq": 49,
+     "palabras": 346,
+     "cambio": 0.0525,
+     "clase": "revision",
+     "nota": "Isabel: el río y la toalla se alargaban; recorto."
+    }
+   ]
+  },
+  {
+   "id": "a3-enrique",
+   "acto": 3,
+   "cuadro": 1,
+   "orden": 10,
+   "titulo": "El cuarto de Enrique",
+   "estado": "activa",
+   "origen": "nueva",
+   "versiones": [
+    {
+     "n": 1,
+     "dia": 67,
+     "seq": 75,
+     "palabras": 548,
+     "cambio": 1.0,
+     "clase": "escritura",
+     "nota": "Escena nueva: Carlos dice por fin lo que quiere (nada heroico: que sea aburrido). Enrique, único que pregunta. Objeto final: la bufanda doblada sobre Kant."
+    },
+    {
+     "n": 2,
+     "dia": 67,
+     "seq": 78,
+     "palabras": 555,
+     "cambio": 0.0426,
+     "clase": "revision",
+     "nota": "Tras leerla a Concha: quitar lo «de cabeza» de la bola negra, aligerar los «quiero», no repetir la ventana azul del despacho."
+    },
+    {
+     "n": 3,
+     "dia": 68,
+     "seq": 79,
+     "palabras": 518,
+     "cambio": 0.0382,
+     "clase": "revision",
+     "nota": "Releída en frío: quito lo que explica (el recuento de quién dijo qué, la sentencia del billete) y el «peor/mejor» demasiado ingenioso."
+    },
+    {
+     "n": 4,
+     "dia": 68,
+     "seq": 81,
+     "palabras": 505,
+     "cambio": 0.0186,
+     "clase": "revision",
+     "nota": "Oído a madre, Concha e Isabel: fuera Kant (de libro) y la frase que explicaba «aburrida»."
+    }
+   ]
+  }
+ ],
+ "lecturas": [
+  {
+   "dia": 4,
+   "seq": 4,
+   "oyentes": [
+    "vilchez",
+    "ceron"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-despacho": 1
+   }
+  },
+  {
+   "dia": 8,
+   "seq": 9,
+   "oyentes": [
+    "padre",
+    "concha",
+    "manuel",
+    "ruiz-carnero"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-casino-botones": 2,
+    "a2-casino-padre": 1
+   }
+  },
+  {
+   "dia": 9,
+   "seq": 13,
+   "oyentes": [
+    "madre",
+    "padre",
+    "concha",
+    "manuel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-corbata": 2
+   }
+  },
+  {
+   "dia": 10,
+   "seq": 18,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "manuel",
+    "ruiz-carnero"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 2,
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-corbata": 3,
+    "a2-casino-botones": 3,
+    "a2-casino-padre": 1,
+    "a2-calle": 2
+   }
+  },
+  {
+   "dia": 11,
+   "seq": 21,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "rosales"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-gabinete": 1
+   }
+  },
+  {
+   "dia": 11,
+   "seq": 23,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha",
+    "rosales"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 2,
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-corbata": 3,
+    "a2-casino-botones": 3,
+    "a2-casino-padre": 1,
+    "a2-calle": 3,
+    "a3-gabinete": 2
+   }
+  },
+  {
+   "dia": 13,
+   "seq": 29,
+   "oyentes": [
+    "padre",
+    "madre",
+    "concha"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 2,
+    "a1-gabinete": 1,
+    "a1-despacho": 2,
+    "a1-corbata": 3,
+    "a2-casino-botones": 4,
+    "a2-casino-padre": 2,
+    "a2-hermano": 2,
+    "a2-calle": 3,
+    "a3-gabinete": 2
+   }
+  },
+  {
+   "dia": 15,
+   "seq": 38,
+   "oyentes": [
+    "padre",
+    "madre"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 3,
+    "a1-gabinete": 1,
+    "a1-despacho": 3,
+    "a1-corbata": 3,
+    "a2-casino-botones": 6,
+    "a2-casino-padre": 3,
+    "a2-hermano": 3,
+    "a2-calle": 5,
+    "a3-gabinete": 2
+   }
+  },
+  {
+   "dia": 17,
+   "seq": 42,
+   "oyentes": [
+    "madre",
+    "padre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-calle": 6,
+    "a3-gabinete": 2
+   }
+  },
+  {
+   "dia": 19,
+   "seq": 43,
+   "oyentes": [
+    "concha",
+    "ceron",
+    "vilchez"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 3,
+    "a1-gabinete": 1,
+    "a1-despacho": 3,
+    "a1-corbata": 3,
+    "a2-casino-botones": 6,
+    "a2-casino-padre": 4,
+    "a2-hermano": 4,
+    "a2-calle": 6,
+    "a3-gabinete": 2
+   }
+  },
+  {
+   "dia": 21,
+   "seq": 48,
+   "oyentes": [
+    "isabel",
+    "madre",
+    "concha"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 3,
+    "a1-corbata": 3,
+    "a2-casino-botones": 7,
+    "a2-casino-padre": 5,
+    "a2-hermano": 4,
+    "a2-calle": 6,
+    "a3-gabinete": 3
+   }
+  },
+  {
+   "dia": 23,
+   "seq": 53,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-corbata": 4
+   }
+  },
+  {
+   "dia": 25,
+   "seq": 54,
+   "oyentes": [
+    "padre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-calle": 6
+   }
+  },
+  {
+   "dia": 26,
+   "seq": 55,
+   "oyentes": [
+    "isabel",
+    "ceron"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-corbata": 4,
+    "a2-casino-botones": 7,
+    "a2-casino-padre": 6,
+    "a2-hermano": 5,
+    "a2-calle": 6,
+    "a3-gabinete": 3
+   }
+  },
+  {
+   "dia": 28,
+   "seq": 58,
+   "oyentes": [
+    "rapun"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-calle": 7,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 30,
+   "seq": 60,
+   "oyentes": [
+    "madre",
+    "concha"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-corbata": 4,
+    "a2-casino-botones": 7,
+    "a2-casino-padre": 6,
+    "a2-hermano": 5,
+    "a2-calle": 8,
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 41,
+   "seq": 62,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-gabinete": 4
+   }
+  },
+  {
+   "dia": 44,
+   "seq": 64,
+   "oyentes": [
+    "madre",
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-corbata": 4
+   }
+  },
+  {
+   "dia": 46,
+   "seq": 66,
+   "oyentes": [
+    "isabel"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-hermano": 5,
+    "a2-calle": 8
+   }
+  },
+  {
+   "dia": 47,
+   "seq": 68,
+   "oyentes": [
+    "madre"
+   ],
+   "completa": false,
+   "versiones": {
+    "a2-calle": 9
+   }
+  },
+  {
+   "dia": 49,
+   "seq": 70,
+   "oyentes": [
+    "ceron"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-gabinete": 5
+   }
+  },
+  {
+   "dia": 56,
+   "seq": 72,
+   "oyentes": [
+    "madre",
+    "concha",
+    "rosales"
+   ],
+   "completa": false,
+   "versiones": {
+    "a1-corbata": 5,
+    "a2-casino-botones": 8,
+    "a2-casino-padre": 6,
+    "a3-gabinete": 6
+   }
+  },
+  {
+   "dia": 67,
+   "seq": 77,
+   "oyentes": [
+    "concha"
+   ],
+   "completa": false,
+   "versiones": {
+    "a3-enrique": 1
+   }
+  },
+  {
+   "dia": 68,
+   "seq": 80,
+   "oyentes": [
+    "madre",
+    "concha",
+    "isabel"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-corbata": 5,
+    "a2-casino-botones": 9,
+    "a2-casino-padre": 7,
+    "a2-hermano": 5,
+    "a2-calle": 10,
+    "a3-enrique": 3,
+    "a3-gabinete": 6
+   }
+  },
+  {
+   "dia": 72,
+   "seq": 82,
+   "oyentes": [
+    "padre",
+    "madre",
+    "ruiz-carnero"
+   ],
+   "completa": true,
+   "versiones": {
+    "personajes": 4,
+    "a1-gabinete": 1,
+    "a1-despacho": 4,
+    "a1-corbata": 5,
+    "a2-casino-botones": 9,
+    "a2-casino-padre": 7,
+    "a2-hermano": 5,
+    "a2-calle": 10,
+    "a3-enrique": 4,
+    "a3-gabinete": 6
+   }
+  }
+ ],
+ "planes": [
+  {
+   "n": 1,
+   "dia": 5,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 2,
+   "dia": 9,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 3,
+   "dia": 10,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": false
+  },
+  {
+   "n": 4,
+   "dia": 11,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  },
+  {
+   "n": 5,
+   "dia": 13,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  },
+  {
+   "n": 6,
+   "dia": 67,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  },
+  {
+   "n": 7,
+   "dia": 80,
+   "titulo_trabajo": "La bola negra",
+   "titulo_decidido": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "dia": 45,
+ "fecha": "1936-08-27",
+ "fecha_larga": "jueves 27 de agosto de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "noche de luna llena muy clara",
+ "presentes": [
+  "falla"
+ ],
+ "presentes_nombres": [
+  "Manuel de Falla"
+ ],
+ "sucesos": [
+  "Te escribe Adolfo Salazar desde Madrid con noticias de música y de teatro."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

@@ -1,0 +1,24 @@
+{
+ "dia": 51,
+ "fecha": "1936-09-02",
+ "fecha_larga": "miércoles 2 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "padre",
+  "isabel",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu hermana Isabel",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

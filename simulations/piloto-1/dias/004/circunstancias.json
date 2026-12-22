@@ -1,0 +1,32 @@
+{
+ "dia": 4,
+ "fecha": "1936-07-17",
+ "fecha_larga": "viernes 17 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "un calor seco que no deja respirar a mediodía",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "vilchez",
+  "ceron"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "Fernando Vílchez",
+  "Miguel Cerón"
+ ],
+ "sucesos": [
+  "Lees La casa de Bernarda Alba a unos amigos en el carmen de Alonso Cano, en el Albaicín, que es de Fernando Vílchez. Allí conociste a Falla hace quince años. Le dejas a Vílchez la copia a máquina."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 35 (fecha aproximada)"
+ ]
+}

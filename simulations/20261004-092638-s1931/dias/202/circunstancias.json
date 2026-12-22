@@ -1,0 +1,28 @@
+{
+ "dia": 202,
+ "fecha": "1937-01-31",
+ "fecha_larga": "domingo 31 de enero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "nieva en la Sierra y baja un aire helado",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

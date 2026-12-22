@@ -1,0 +1,1430 @@
+[
+ {
+  "n": 1,
+  "camara": "general",
+  "inicio": 0.0,
+  "duracion": 2.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/G1-P01.mp4",
+  "recorte": 0.5,
+  "corte": "tomas/cortes/A-P01.mp4",
+  "duracion_corte": 3.54
+ },
+ {
+  "n": 2,
+  "camara": "socios",
+  "inicio": 2.5,
+  "duracion": 2.458,
+  "replicas": [
+   {
+    "personaje": "Botones primero",
+    "texto": "Los lunes no viene nadie.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S0b-P02.mp4",
+  "recorte": 1.3,
+  "corte": "tomas/cortes/A-P02.mp4",
+  "duracion_corte": 2.74
+ },
+ {
+  "n": 3,
+  "camara": "apartados",
+  "inicio": 4.958,
+  "duracion": 1.958,
+  "replicas": [
+   {
+    "personaje": "Botones segundo",
+    "texto": "Hoy sí.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A1-P03.mp4",
+  "recorte": 0.6,
+  "corte": "tomas/cortes/A-P03.mp4",
+  "duracion_corte": 2.0
+ },
+ {
+  "n": 4,
+  "camara": "hacia-puerta",
+  "inicio": 6.917,
+  "duracion": 11.042,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta1-P04.mp4",
+  "recorte": 0.3,
+  "corte": "tomas/cortes/A-P04.mp4",
+  "duracion_corte": 7.7
+ },
+ {
+  "n": 5,
+  "camara": "burgundorfero",
+  "inicio": 17.958,
+  "duracion": 4.5,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Buenos días, mi general.",
+    "desde": 0.0
+   },
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "Coronel.",
+    "desde": 3.25
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B1-burgundorfero.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P05.mp4",
+  "duracion_corte": 4.3
+ },
+ {
+  "n": 6,
+  "camara": "socios",
+  "inicio": 22.458,
+  "duracion": 7.292,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Para mí, general. Iba al banco y he dicho: entro un momento a ver los periódicos.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S1b-P06-P10.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P06.mp4",
+  "duracion_corte": 5.75
+ },
+ {
+  "n": 7,
+  "camara": "burgundorfero",
+  "inicio": 29.75,
+  "duracion": 1.417,
+  "replicas": [
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "Están sin abrir.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B2-P07.mp4",
+  "recorte": 0.25,
+  "corte": "tomas/cortes/A-P07.mp4",
+  "duracion_corte": 1.6
+ },
+ {
+  "n": 8,
+  "camara": "socios",
+  "inicio": 31.167,
+  "duracion": 0.833,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Pues eso.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S1b-P06-P10.mp4",
+  "recorte": 7.35,
+  "corte": "tomas/cortes/A-P08.mp4",
+  "duracion_corte": 5.65
+ },
+ {
+  "n": 9,
+  "camara": "hacia-puerta",
+  "inicio": 32.0,
+  "duracion": 2.042,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta2-P09.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P09.mp4",
+  "duracion_corte": 4.04
+ },
+ {
+  "n": 10,
+  "camara": "socios",
+  "inicio": 34.042,
+  "duracion": 4.458,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "¿No tenía usted juicio?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S3-P10.mp4",
+  "recorte": 1.3,
+  "corte": "tomas/cortes/A-P10.mp4",
+  "duracion_corte": 2.3
+ },
+ {
+  "n": 11,
+  "camara": "hacia-urna",
+  "inicio": 38.5,
+  "duracion": 4.375,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Se ha aplazado. Es decir, lo he aplazado yo.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/U3-P11-cuencos.mp4",
+  "recorte": 0.4,
+  "corte": "tomas/cortes/A-P11.mp4",
+  "duracion_corte": 5.64
+ },
+ {
+  "n": 12,
+  "camara": "urna-cenital",
+  "inicio": 42.875,
+  "duracion": 3.583,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/C1-P12.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P12.mp4",
+  "duracion_corte": 4.04
+ },
+ {
+  "n": 13,
+  "camara": "hacia-puerta",
+  "inicio": 46.458,
+  "duracion": 2.875,
+  "replicas": [
+   {
+    "personaje": "Socio primero",
+    "texto": "...a cuatro duros la tonelada, si llega.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/puerta3-P13.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P13.mp4",
+  "duracion_corte": 5.04
+ },
+ {
+  "n": 14,
+  "camara": "general",
+  "inicio": 49.333,
+  "duracion": 4.042,
+  "replicas": [
+   {
+    "personaje": "Socio segundo",
+    "texto": "No llega. Buenos días. Pasábamos.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G2-P14-P17.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/A-P14.mp4",
+  "duracion_corte": 3.55
+ },
+ {
+  "n": 15,
+  "camara": "burgundorfero",
+  "inicio": 53.375,
+  "duracion": 2.167,
+  "replicas": [
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "Aquí todo el mundo pasaba.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B1-burgundorfero.mp4",
+  "recorte": 11.5,
+  "corte": "tomas/cortes/A-P15.mp4",
+  "duracion_corte": 2.1
+ },
+ {
+  "n": 16,
+  "camara": "socios",
+  "inicio": 55.542,
+  "duracion": 4.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/G2-P14-P17.mp4",
+  "recorte": 4.9,
+  "corte": "tomas/cortes/A-P16-P17.mp4",
+  "duracion_corte": 6.1
+ },
+ {
+  "n": 17,
+  "camara": "general",
+  "inicio": 60.042,
+  "duracion": 1.708,
+  "replicas": [
+   {
+    "personaje": "Socio segundo",
+    "texto": "¿Trae agua el Darro?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G2-P14-P17.mp4",
+  "recorte": 4.9,
+  "corte": "tomas/cortes/A-P16-P17.mp4",
+  "duracion_corte": 6.1
+ },
+ {
+  "n": 18,
+  "camara": "socios",
+  "inicio": 61.75,
+  "duracion": 5.25,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Lo que baja de la sierra.",
+    "desde": 0.0
+   },
+   {
+    "personaje": "Socio primero",
+    "texto": "Este año ha nevado hasta tarde.",
+    "desde": 1.625
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S2b-P18.mp4",
+  "recorte": 1.3,
+  "corte": "tomas/cortes/A-P18.mp4",
+  "duracion_corte": 4.6
+ },
+ {
+  "n": 19,
+  "camara": "hacia-puerta",
+  "inicio": 67.0,
+  "duracion": 4.542,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta4-P19.mp4",
+  "recorte": 0.2,
+  "corte": "tomas/cortes/B-P19.mp4",
+  "duracion_corte": 6.833
+ },
+ {
+  "n": 20,
+  "camara": "apartados",
+  "inicio": 71.542,
+  "duracion": 4.042,
+  "replicas": [
+   {
+    "personaje": "Socio tercero",
+    "texto": "¿Y el padre viene?",
+    "desde": 0.0
+   },
+   {
+    "personaje": "Socio cuarto",
+    "texto": "Lo ha pedido él.",
+    "desde": 1.208
+   },
+   {
+    "personaje": "Socio tercero",
+    "texto": "Entonces viene.",
+    "desde": 2.5
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P20-P30.mp4",
+  "recorte": 0.6,
+  "corte": "tomas/cortes/B-P20.mp4",
+  "duracion_corte": 5.333
+ },
+ {
+  "n": 21,
+  "camara": "socios",
+  "inicio": 75.583,
+  "duracion": 3.625,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "En octubre se casa José Manuel.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S4-P21.mp4",
+  "recorte": 1.7,
+  "corte": "tomas/cortes/B-P21.mp4",
+  "duracion_corte": 3.333
+ },
+ {
+  "n": 22,
+  "camara": "general",
+  "inicio": 79.208,
+  "duracion": 7.583,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Buena chica.",
+    "desde": 0.0
+   },
+   {
+    "personaje": "Socio primero",
+    "texto": "Buena familia.",
+    "desde": 1.708
+   },
+   {
+    "personaje": "Socio segundo",
+    "texto": "Buenas tierras. Las de abajo, hasta el río.",
+    "desde": 3.208
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G3-P22-P27.mp4",
+  "recorte": 0.3,
+  "corte": "tomas/cortes/B-P22.mp4",
+  "duracion_corte": 7.125
+ },
+ {
+  "n": 23,
+  "camara": "apartados",
+  "inicio": 86.792,
+  "duracion": 1.583,
+  "replicas": [
+   {
+    "personaje": "Socio tercero",
+    "texto": "El otro muchacho...",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P20-P30.mp4",
+  "recorte": 7.55,
+  "corte": "tomas/cortes/B-P23.mp4",
+  "duracion_corte": 1.917
+ },
+ {
+  "n": 24,
+  "camara": "burgundorfero",
+  "inicio": 88.375,
+  "duracion": 6.25,
+  "replicas": [
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "¿Han visto ustedes la sierra esta mañana? Todavía blanca.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B3-P24-P26.mp4",
+  "recorte": 0.3,
+  "corte": "tomas/cortes/B-P24.mp4",
+  "duracion_corte": 4.333
+ },
+ {
+  "n": 25,
+  "camara": "apartados",
+  "inicio": 94.625,
+  "duracion": 0.667,
+  "replicas": [
+   {
+    "personaje": "Socio tercero",
+    "texto": "Sí.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P20-P30.mp4",
+  "recorte": 10.3,
+  "corte": "tomas/cortes/B-P25.mp4",
+  "duracion_corte": 1.25
+ },
+ {
+  "n": 26,
+  "camara": "burgundorfero",
+  "inicio": 95.292,
+  "duracion": 2.0,
+  "replicas": [
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "Blanca entera.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B3-P24-P26.mp4",
+  "recorte": 6.5,
+  "corte": "tomas/cortes/B-P26.mp4",
+  "duracion_corte": 1.542
+ },
+ {
+  "n": 27,
+  "camara": "general",
+  "inicio": 97.292,
+  "duracion": 3.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/G3-P22-P27.mp4",
+  "recorte": 7.4,
+  "corte": "tomas/cortes/B-P27.mp4",
+  "duracion_corte": 2.625
+ },
+ {
+  "n": 28,
+  "camara": "apartados",
+  "inicio": 100.292,
+  "duracion": 1.0,
+  "replicas": [
+   {
+    "personaje": "Socio cuarto",
+    "texto": "¿Y Fernando?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P20-P30.mp4",
+  "recorte": 12.45,
+  "corte": "tomas/cortes/B-P28.mp4",
+  "duracion_corte": 1.333
+ },
+ {
+  "n": 29,
+  "camara": "general",
+  "inicio": 101.292,
+  "duracion": 3.667,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Ha mandado recado de que tenía que ir al cortijo.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G4-P28-P31.mp4",
+  "recorte": 2.0,
+  "corte": "tomas/cortes/B-P29.mp4",
+  "duracion_corte": 3.25
+ },
+ {
+  "n": 30,
+  "camara": "apartados",
+  "inicio": 104.958,
+  "duracion": 1.458,
+  "replicas": [
+   {
+    "personaje": "Socio cuarto",
+    "texto": "Un lunes.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P20-P30.mp4",
+  "recorte": 14.8,
+  "corte": "tomas/cortes/B-P30.mp4",
+  "duracion_corte": 1.208
+ },
+ {
+  "n": 31,
+  "camara": "general",
+  "inicio": 106.417,
+  "duracion": 2.083,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Los cortijos no saben qué día es.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/G4-P28-P31.mp4",
+  "recorte": 6.45,
+  "corte": "tomas/cortes/B-P31.mp4",
+  "duracion_corte": 2.583
+ },
+ {
+  "n": 32,
+  "camara": "hacia-puerta",
+  "inicio": 108.5,
+  "duracion": 1.917,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta5-P32.mp4",
+  "recorte": 0.6,
+  "corte": "tomas/cortes/C-P32.mp4",
+  "duracion_corte": 3.708
+ },
+ {
+  "n": 33,
+  "camara": "general",
+  "inicio": 110.417,
+  "duracion": 11.958,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/G5-P33.mp4",
+  "recorte": 3.3,
+  "corte": "tomas/cortes/C-P33.mp4",
+  "duracion_corte": 8.708
+ },
+ {
+  "n": 34,
+  "camara": "socios",
+  "inicio": 122.375,
+  "duracion": 1.125,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Buenos días.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/S5-P34.mp4",
+  "recorte": 1.5,
+  "corte": "tomas/cortes/C-P34.mp4",
+  "duracion_corte": 1.833
+ },
+ {
+  "n": 35,
+  "camara": "padre",
+  "inicio": 123.5,
+  "duracion": 1.167,
+  "replicas": [
+   {
+    "personaje": "Padre",
+    "texto": "Buenos días.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/P1-P35-P36-limpia.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/C-P35.mp4",
+  "duracion_corte": 1.417
+ },
+ {
+  "n": 36,
+  "camara": "padre",
+  "inicio": 124.667,
+  "duracion": 1.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/P1-P35-P36-limpia.mp4",
+  "recorte": 1.4,
+  "corte": "tomas/cortes/C-P36.mp4",
+  "duracion_corte": 3.625
+ },
+ {
+  "n": 37,
+  "camara": "calle",
+  "inicio": 126.167,
+  "duracion": 5.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/C1-P37.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/D-P37.mp4",
+  "duracion_corte": 6.042
+ },
+ {
+  "n": 38,
+  "camara": "general",
+  "inicio": 131.167,
+  "duracion": 1.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/G6b-P38.mp4",
+  "recorte": 0.3,
+  "corte": "tomas/cortes/D-P38.mp4",
+  "duracion_corte": 3.333
+ },
+ {
+  "n": 39,
+  "camara": "hacia-ventanal",
+  "inicio": 132.667,
+  "duracion": 2.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/V1-P39.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/D-P39.mp4",
+  "duracion_corte": 4.042
+ },
+ {
+  "n": 40,
+  "camara": "hacia-puerta",
+  "inicio": 134.667,
+  "duracion": 3.542,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta6-P40-P41.mp4",
+  "recorte": 0.5,
+  "corte": "tomas/cortes/D-P40.mp4",
+  "duracion_corte": 3.917
+ },
+ {
+  "n": 41,
+  "camara": "hacia-puerta",
+  "inicio": 138.208,
+  "duracion": 4.75,
+  "replicas": [
+   {
+    "personaje": "José Manuel",
+    "texto": "Buenos días, señores. Llevo prisa. Hay que pasar el puerto antes del mediodía.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/puerta6-P40-P41.mp4",
+  "recorte": 4.4,
+  "corte": "tomas/cortes/D-P41.mp4",
+  "duracion_corte": 4.625
+ },
+ {
+  "n": 42,
+  "camara": "pancracio",
+  "inicio": 142.958,
+  "duracion": 3.208,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Cuando ustedes gusten.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/K5-P42.mp4",
+  "recorte": 0.3,
+  "corte": "tomas/cortes/E6-P42.mp4",
+  "duracion_corte": 3.74,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P42.mp4",
+    "toma": "tomas/K5-P42.mp4",
+    "desde": 0.3,
+    "hasta": 4.04,
+    "duracion": 3.74
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "camara": "hacia-urna",
+  "inicio": 146.167,
+  "duracion": 3.375,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U18-P43.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/E6-P43.mp4",
+  "duracion_corte": 5.04,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P43.mp4",
+    "toma": "tomas/U18-P43.mp4",
+    "desde": 0,
+    "hasta": 5.04,
+    "duracion": 5.04
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "camara": "hacia-urna",
+  "inicio": 149.542,
+  "duracion": 11.792,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U20-P44a.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/E6-P44a.mp4",
+  "duracion_corte": 16.12,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P44a.mp4",
+    "toma": "tomas/U20-P44a.mp4",
+    "desde": 0,
+    "hasta": 5.04,
+    "duracion": 5.04
+   },
+   {
+    "corte": "tomas/cortes/E6-P44i1.mp4",
+    "toma": "tomas/I5-jm-bolas.mp4",
+    "desde": 0,
+    "hasta": 6.04,
+    "duracion": 6.04
+   },
+   {
+    "corte": "tomas/cortes/E6-P44i2.mp4",
+    "toma": "tomas/I6-jm-urnas.mp4",
+    "desde": 0,
+    "hasta": 5.04,
+    "duracion": 5.04
+   }
+  ],
+  "plan": [
+   {
+    "plano": "P44a",
+    "toma": "tomas/U20-P44a.mp4"
+   },
+   {
+    "plano": "P44i1",
+    "toma": "tomas/I5-jm-bolas.mp4"
+   },
+   {
+    "plano": "P44i2",
+    "toma": "tomas/I6-jm-urnas.mp4"
+   }
+  ]
+ },
+ {
+  "n": 45,
+  "camara": "calle",
+  "inicio": 161.333,
+  "duracion": 4.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/C2-P45-kling-854.mp4",
+  "recorte": 3.0,
+  "corte": "tomas/cortes/E6-P45.mp4",
+  "duracion_corte": 2.04,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P45.mp4",
+    "toma": "tomas/C2-P45-kling-854.mp4",
+    "desde": 3.0,
+    "hasta": 5.04,
+    "duracion": 2.04
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "camara": "hacia-urna",
+  "inicio": 165.833,
+  "duracion": 9.542,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U24-P46a.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/E6-P46a.mp4",
+  "duracion_corte": 13.12,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P46a.mp4",
+    "toma": "tomas/U24-P46a.mp4",
+    "desde": 0,
+    "hasta": 4.04,
+    "duracion": 4.04
+   },
+   {
+    "corte": "tomas/cortes/E6-P46i.mp4",
+    "toma": "tomas/I8-sx-urnas.mp4",
+    "desde": 0,
+    "hasta": 5.04,
+    "duracion": 5.04
+   },
+   {
+    "corte": "tomas/cortes/E6-P46c.mp4",
+    "toma": "tomas/U23-P46c.mp4",
+    "desde": 2.0,
+    "hasta": 6.04,
+    "duracion": 4.04
+   }
+  ],
+  "plan": [
+   {
+    "plano": "P46a",
+    "toma": "tomas/U24-P46a.mp4"
+   },
+   {
+    "plano": "P46i",
+    "toma": "tomas/I8-sx-urnas.mp4"
+   },
+   {
+    "plano": "P46c",
+    "toma": "tomas/U23-P46c.mp4",
+    "desde": 2.0
+   }
+  ]
+ },
+ {
+  "n": 47,
+  "camara": "desde-la-calle",
+  "inicio": 175.375,
+  "duracion": 33.125,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/A2-P47-mezcla.mp4",
+  "recorte": 0.0,
+  "corte": "tomas/cortes/E6-P47.mp4",
+  "duracion_corte": 10.5,
+  "cortes": [
+   {
+    "corte": "tomas/cortes/E6-P47.mp4",
+    "toma": "tomas/A2-P47-mezcla.mp4",
+    "desde": 0,
+    "hasta": 10.5,
+    "duracion": 10.5
+   }
+  ]
+ },
+ {
+  "n": 48,
+  "camara": "general",
+  "inicio": 208.5,
+  "duracion": 1.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": null
+ },
+ {
+  "n": 49,
+  "camara": "padre",
+  "inicio": 209.5,
+  "duracion": 5.625,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/P2-P49.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/F-P49.mp4",
+    "toma": "tomas/P2-P49.mp4",
+    "desde": 3.0,
+    "hasta": 3.75,
+    "duracion": 0.75
+   }
+  ],
+  "recorte": 3.0,
+  "corte": "tomas/cortes/F-P49.mp4",
+  "duracion_corte": 0.75
+ },
+ {
+  "n": 50,
+  "camara": "hacia-urna",
+  "inicio": 215.125,
+  "duracion": 7.208,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U28-P50-P51.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/F-P50a.mp4",
+    "toma": "tomas/U28-P50-P51.mp4",
+    "desde": 2.5,
+    "hasta": 6.5,
+    "duracion": 4.0
+   },
+   {
+    "corte": "tomas/cortes/F-P50pp.mp4",
+    "toma": "tomas/PP2-P50-padre-kling-854.mp4",
+    "desde": 0.3,
+    "hasta": 4.8,
+    "duracion": 4.5
+   },
+   {
+    "corte": "tomas/cortes/F-P50i.mp4",
+    "toma": "tomas/I9-P50-bolas.mp4",
+    "desde": 0,
+    "hasta": 1.6,
+    "duracion": 1.6
+   }
+  ],
+  "recorte": 2.5,
+  "corte": "tomas/cortes/F-P50a.mp4",
+  "duracion_corte": 10.1
+ },
+ {
+  "n": 51,
+  "camara": "hacia-urna",
+  "inicio": 222.333,
+  "duracion": 7.333,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U28-P50-P51.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/F-P51.mp4",
+    "toma": "tomas/U28-P50-P51.mp4",
+    "desde": 8.2,
+    "hasta": 14.04,
+    "duracion": 5.84
+   }
+  ],
+  "recorte": 8.2,
+  "corte": "tomas/cortes/F-P51.mp4",
+  "duracion_corte": 5.84
+ },
+ {
+  "n": 52,
+  "camara": "urna-cenital",
+  "inicio": 229.667,
+  "duracion": 7.917,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/M2a-P52.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/F-P52a.mp4",
+    "toma": "tomas/M2a-P52.mp4",
+    "desde": 1.0,
+    "hasta": 4.04,
+    "duracion": 3.04
+   },
+   {
+    "corte": "tomas/cortes/F-P52b.mp4",
+    "toma": "tomas/M3b-P52.mp4",
+    "desde": 1.0,
+    "hasta": 5.04,
+    "duracion": 4.04
+   }
+  ],
+  "recorte": 1.0,
+  "corte": "tomas/cortes/F-P52a.mp4",
+  "duracion_corte": 7.08
+ },
+ {
+  "n": 53,
+  "camara": "hacia-urna",
+  "inicio": 237.583,
+  "duracion": 3.417,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/U30-P53.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/F-P53.mp4",
+    "toma": "tomas/U30-P53.mp4",
+    "desde": 0,
+    "hasta": 4.04,
+    "duracion": 4.04
+   }
+  ],
+  "recorte": 0,
+  "corte": "tomas/cortes/F-P53.mp4",
+  "duracion_corte": 4.04
+ },
+ {
+  "n": 54,
+  "camara": "apartados",
+  "inicio": 241.0,
+  "duracion": 3.333,
+  "replicas": [
+   {
+    "personaje": "Socio cuarto",
+    "texto": "Más que la otra vez.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/AP2-P54.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P54.mp4",
+    "toma": "tomas/AP2-P54.mp4",
+    "desde": 0.0,
+    "hasta": 3.84,
+    "duracion": 3.84
+   }
+  ],
+  "recorte": 0.0,
+  "corte": "tomas/cortes/G-P54.mp4",
+  "duracion_corte": 3.84
+ },
+ {
+  "n": 55,
+  "camara": "hacia-urna",
+  "inicio": 244.333,
+  "duracion": 6.542,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Se comunicará por escrito.",
+    "desde": 3.208
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/H1-P55-P59.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P55.mp4",
+    "toma": "tomas/H1-P55-P59.mp4",
+    "desde": 5.3,
+    "hasta": 8.0,
+    "duracion": 2.7
+   }
+  ],
+  "recorte": 5.3,
+  "corte": "tomas/cortes/G-P55.mp4",
+  "duracion_corte": 2.7
+ },
+ {
+  "n": 56,
+  "camara": "hacia-puerta",
+  "inicio": 250.875,
+  "duracion": 2.667,
+  "replicas": [
+   {
+    "personaje": "José Manuel",
+    "texto": "Bueno, pues...",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/puerta7-P56-P63.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P56.mp4",
+    "toma": "tomas/puerta7-P56-P63.mp4",
+    "desde": 0.5,
+    "hasta": 3.4,
+    "duracion": 2.9
+   }
+  ],
+  "recorte": 0.5,
+  "corte": "tomas/cortes/G-P56.mp4",
+  "duracion_corte": 2.9
+ },
+ {
+  "n": 57,
+  "camara": "padre",
+  "inicio": 253.542,
+  "duracion": 4.542,
+  "replicas": [
+   {
+    "personaje": "Don Sexifonte",
+    "texto": "Yo, la blanca. Usted ya lo sabe.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/PD-P57.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P57.mp4",
+    "toma": "tomas/PD-P57.mp4",
+    "desde": 2.3,
+    "hasta": 6.04,
+    "duracion": 3.74
+   }
+  ],
+  "recorte": 2.3,
+  "corte": "tomas/cortes/G-P57.mp4",
+  "duracion_corte": 3.74
+ },
+ {
+  "n": 58,
+  "camara": "padre",
+  "inicio": 258.083,
+  "duracion": 3.167,
+  "replicas": [
+   {
+    "personaje": "Socio primero",
+    "texto": "Blanca.",
+    "desde": 0.0
+   },
+   {
+    "personaje": "Socio segundo",
+    "texto": "Blanca, por supuesto.",
+    "desde": 1.458
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/PA-P58.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P58.mp4",
+    "toma": "tomas/PA-P58.mp4",
+    "desde": 0.0,
+    "hasta": 3.04,
+    "duracion": 3.04
+   }
+  ],
+  "recorte": 0.0,
+  "corte": "tomas/cortes/G-P58.mp4",
+  "duracion_corte": 3.04
+ },
+ {
+  "n": 59,
+  "camara": "hacia-urna",
+  "inicio": 261.25,
+  "duracion": 4.458,
+  "replicas": [
+   {
+    "personaje": "Don Pancracio",
+    "texto": "Aquí todos somos amigos de la casa.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/H1-P55-P59.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P59.mp4",
+    "toma": "tomas/H1-P55-P59.mp4",
+    "desde": 8.6,
+    "hasta": 12.04,
+    "duracion": 3.44
+   }
+  ],
+  "recorte": 8.6,
+  "corte": "tomas/cortes/G-P59.mp4",
+  "duracion_corte": 3.44
+ },
+ {
+  "n": 60,
+  "camara": "padre",
+  "inicio": 265.708,
+  "duracion": 1.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/PB-P60-P62.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P60.mp4",
+    "toma": "tomas/PB-P60-P62.mp4",
+    "desde": 0.0,
+    "hasta": 3.3,
+    "duracion": 3.3
+   }
+  ],
+  "recorte": 0.0,
+  "corte": "tomas/cortes/G-P60.mp4",
+  "duracion_corte": 3.3
+ },
+ {
+  "n": 61,
+  "camara": "hacia-puerta",
+  "inicio": 267.208,
+  "duracion": 2.542,
+  "replicas": [
+   {
+    "personaje": "José Manuel",
+    "texto": "Papá, me voy.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/puerta7-P56-P63.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P61.mp4",
+    "toma": "tomas/puerta7-P56-P63.mp4",
+    "desde": 5.3,
+    "hasta": 7.4,
+    "duracion": 2.1
+   }
+  ],
+  "recorte": 5.3,
+  "corte": "tomas/cortes/G-P61.mp4",
+  "duracion_corte": 2.1
+ },
+ {
+  "n": 62,
+  "camara": "padre",
+  "inicio": 269.75,
+  "duracion": 3.667,
+  "replicas": [
+   {
+    "personaje": "Padre",
+    "texto": "Que no se quite la bufanda en el puerto.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/PB-P60-P62.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P62.mp4",
+    "toma": "tomas/PB-P60-P62.mp4",
+    "desde": 3.3,
+    "hasta": 6.04,
+    "duracion": 2.74
+   }
+  ],
+  "recorte": 3.3,
+  "corte": "tomas/cortes/G-P62.mp4",
+  "duracion_corte": 2.74
+ },
+ {
+  "n": 63,
+  "camara": "hacia-puerta",
+  "inicio": 273.417,
+  "duracion": 2.542,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/puerta7-P56-P63.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P63.mp4",
+    "toma": "tomas/puerta7-P56-P63.mp4",
+    "desde": 7.4,
+    "hasta": 9.55,
+    "duracion": 2.15
+   }
+  ],
+  "recorte": 7.4,
+  "corte": "tomas/cortes/G-P63.mp4",
+  "duracion_corte": 2.15
+ },
+ {
+  "n": 64,
+  "camara": "hacia-ventanal",
+  "inicio": 275.958,
+  "duracion": 7.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/V2-P64.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P64.mp4",
+    "toma": "tomas/V2-P64.mp4",
+    "desde": 4.2,
+    "hasta": 8.04,
+    "duracion": 3.84
+   }
+  ],
+  "recorte": 4.2,
+  "corte": "tomas/cortes/G-P64.mp4",
+  "duracion_corte": 3.84
+ },
+ {
+  "n": 65,
+  "camara": "hacia-urna",
+  "inicio": 283.458,
+  "duracion": 8.5,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/H2-P65.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P65.mp4",
+    "toma": "tomas/H2-P65.mp4",
+    "desde": 0.0,
+    "hasta": 8.04,
+    "duracion": 8.04
+   }
+  ],
+  "recorte": 0.0,
+  "corte": "tomas/cortes/G-P65.mp4",
+  "duracion_corte": 8.04
+ },
+ {
+  "n": 66,
+  "camara": "burgundorfero",
+  "inicio": 291.958,
+  "duracion": 3.292,
+  "replicas": [
+   {
+    "personaje": "Don Burgundórfero",
+    "texto": "En la sierra todavía nieva.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B4-P66-nieva4.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P66.mp4",
+    "toma": "tomas/B4-P66-nieva4.mp4",
+    "desde": 0.3,
+    "hasta": 4.04,
+    "duracion": 3.74
+   }
+  ],
+  "recorte": 0.3,
+  "corte": "tomas/cortes/G-P66.mp4",
+  "duracion_corte": 3.74
+ },
+ {
+  "n": 67,
+  "camara": "padre",
+  "inicio": 295.25,
+  "duracion": 4.0,
+  "replicas": [],
+  "audio": "ninguno",
+  "prompt": "",
+  "elegida": "tomas/PC-P67.mp4",
+  "cortes": [
+   {
+    "corte": "tomas/cortes/G-P67.mp4",
+    "toma": "tomas/PC-P67.mp4",
+    "desde": 0.0,
+    "hasta": 4.04,
+    "duracion": 4.04
+   }
+  ],
+  "recorte": 0.0,
+  "corte": "tomas/cortes/G-P67.mp4",
+  "duracion_corte": 4.04
+ }
+]

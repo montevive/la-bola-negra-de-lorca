@@ -1,0 +1,27 @@
+{
+ "dia": 76,
+ "fecha": "1936-09-27",
+ "fecha_larga": "domingo 27 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "ceron",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Luis Rosales"
+ ],
+ "sucesos": [
+  "Último domingo de septiembre: la Virgen de las Angustias, patrona de Granada, sale en procesión. Toda la ciudad está en la calle.",
+  "Un periodista de Granada te pide una entrevista sobre tus proyectos."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": [
+  "tradición granadina; Gibson, cap. 22 (devoción de Lorca por la Virgen de las Angustias)"
+ ]
+}

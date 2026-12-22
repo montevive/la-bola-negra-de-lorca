@@ -1,0 +1,28 @@
+{
+ "dia": 246,
+ "fecha": "1937-03-16",
+ "fecha_larga": "martes 16 de marzo de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "viento de marzo, que levanta polvo en los caminos",
+ "presentes": [
+  "madre",
+  "concha",
+  "manuel",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Viene a comer un amigo de tu padre, terrateniente, que habla mal de los jornaleros y de la República."
+ ],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

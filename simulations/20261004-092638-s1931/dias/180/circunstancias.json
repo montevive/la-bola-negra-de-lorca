@@ -1,0 +1,26 @@
+{
+ "dia": 180,
+ "fecha": "1937-01-09",
+ "fecha_larga": "sábado 9 de enero de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "frío limpio y cielo muy azul sobre la Sierra",
+ "presentes": [
+  "rosales",
+  "ruiz-carnero",
+  "falla"
+ ],
+ "presentes_nombres": [
+  "Luis Rosales",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada",
+  "Manuel de Falla"
+ ],
+ "sucesos": [
+  "Pasas la tarde al piano; te sale una canción vieja que no recordabas."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

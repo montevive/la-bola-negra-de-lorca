@@ -1,0 +1,26 @@
+{
+ "dia": 204,
+ "fecha": "1937-02-02",
+ "fecha_larga": "martes 2 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "racha",
+ "narracion": "Te has levantado con la cabeza llena de cosas. Tienes el día entero y la noche por delante.",
+ "tiempo": "frío de febrero, con sol a mediodía",
+ "presentes": [
+  "madre",
+  "concha",
+  "isabel"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel"
+ ],
+ "sucesos": [
+  "Lees en una revista francesa una crítica de teatro que te da que pensar."
+ ],
+ "cupo": 3000,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

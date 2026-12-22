@@ -1,0 +1,866 @@
+[
+ {
+  "n": 1,
+  "camara": "general",
+  "inicio": 0.0,
+  "duracion": 4.375,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A1-general-P01-v1-seedvr2.mp4",
+  "corte": "tomas/corteA-P01.mp4",
+  "recorte": [
+   1.75,
+   5.0
+  ],
+  "duracion_corte": 3.0,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 2,
+  "camara": "madre",
+  "inicio": 4.375,
+  "duracion": 2.083,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Seis camisas de día.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A2-madre-P02-P04-v1-seedvr2.mp4",
+  "corte": "tomas/corteA-P02.mp4",
+  "recorte": [
+   0.3,
+   2.15
+  ],
+  "duracion_corte": 2.5,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 3,
+  "camara": "hermana",
+  "inicio": 6.458,
+  "duracion": 1.375,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Seis.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-hermana-P03-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P03.mp4",
+  "recorte": [
+   0.3,
+   2.2
+  ],
+  "duracion_corte": 1.708,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 4,
+  "camara": "madre",
+  "inicio": 7.833,
+  "duracion": 5.125,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Dos de franela para dormir. Allí arriba refresca de noche hasta en junio.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A2-madre-P02-P04-v1-seedvr2.mp4",
+  "corte": "tomas/corteA-P04.mp4",
+  "recorte": [
+   3.0,
+   8.9
+  ],
+  "duracion_corte": 4.542,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 5,
+  "camara": "hermana-cerrado",
+  "inicio": 12.958,
+  "duracion": 2.25,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Hasta junio va a estar?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-hermana-cerrado-P05-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P05.mp4",
+  "recorte": [
+   0.8,
+   3.2
+  ],
+  "duracion_corte": 2.583,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 6,
+  "camara": "hacia-arca",
+  "inicio": 15.208,
+  "duracion": 4.875,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Los jerseis. El gris y el de cuello alto. Abre la mano.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A3-arca-P06-v6-1080.mp4",
+  "corte": "tomas/corteA-P06.mp4",
+  "recorte": [
+   0.0,
+   9.0
+  ],
+  "duracion_corte": 5.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 7,
+  "camara": "general",
+  "inicio": 20.083,
+  "duracion": 3.583,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A4b-general-P07-v4-seedvr2.mp4",
+  "corte": "tomas/corteA-P07.mp4",
+  "recorte": [
+   0.0,
+   4.95
+  ],
+  "duracion_corte": 5.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 8,
+  "camara": "madre",
+  "inicio": 23.667,
+  "duracion": 2.708,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Entre las camisas. Que no se vean desde arriba.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A5-madre-P08-P10-v1-seedvr2.mp4",
+  "corte": "tomas/corteA-P08.mp4",
+  "recorte": [
+   0.2,
+   3.7
+  ],
+  "duracion_corte": 3.583,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 9,
+  "camara": "hermana",
+  "inicio": 26.375,
+  "duracion": 2.042,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Si las va a llevar puestas.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-hermana-P09-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P09.mp4",
+  "recorte": [
+   0.6,
+   3.05
+  ],
+  "duracion_corte": 2.792,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 10,
+  "camara": "madre",
+  "inicio": 28.417,
+  "duracion": 5.542,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "La polilla entra igual. ¿Cuántas cintas llevas?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A5-madre-P08-P10-v1-seedvr2.mp4",
+  "corte": "tomas/corteA-P10.mp4",
+  "recorte": [
+   5.2,
+   9.98
+  ],
+  "duracion_corte": 7.583,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 11,
+  "camara": "hermana",
+  "inicio": 33.958,
+  "duracion": 1.167,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Cuatro.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-hermana-P11-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P11.mp4",
+  "recorte": [
+   1.6,
+   3.25
+  ],
+  "duracion_corte": 1.208,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 12,
+  "camara": "madre",
+  "inicio": 35.125,
+  "duracion": 8.958,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Todas. Camisas, calzoncillos, pañuelos. Allí se lava todo junto, en un caldero, y luego cada uno coge lo suyo por la letra.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A6-madre-P12-v1-mezcla-seedvr2.mp4",
+  "corte": "tomas/corteA-P12.mp4",
+  "recorte": [
+   0.0,
+   10.7
+  ],
+  "duracion_corte": 9.458,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 13,
+  "camara": "hermana",
+  "inicio": 44.083,
+  "duracion": 1.417,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Como en el colegio.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-hermana-P13-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P13.mp4",
+  "recorte": [
+   1.2,
+   3.35
+  ],
+  "duracion_corte": 2.583,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 14,
+  "camara": "madre-cerrado",
+  "inicio": 45.5,
+  "duracion": 3.875,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Con hilo rojo. El azul se va con la lejía.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-A-madre-cerrado-P14-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corteA-P14.mp4",
+  "recorte": [
+   0.05,
+   3.95
+  ],
+  "duracion_corte": 4.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 141,
+  "camara": "manos, cinta (Pausa)",
+  "inicio": 45.5,
+  "duracion": 0.0,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/A7-manos-cinta-v2-seedvr2.mp4",
+  "corte": "tomas/corteA-P14.mp4",
+  "recorte": [
+   0.1,
+   2.8083
+  ],
+  "duracion_corte": 4.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 15,
+  "camara": "hermana-cerrado",
+  "inicio": 49.375,
+  "duracion": 6.917,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Mamá. Lo del diván se lo dije yo a papá.",
+    "desde": 2.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B15-hermana-cerrado-P15-v1-seedvr2.mp4",
+  "corte": "tomas/corte-P15-a.mp4",
+  "duracion_corte": 7.042,
+  "recorte": [
+   0.0,
+   6.95
+  ],
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 16,
+  "camara": "madre",
+  "inicio": 56.292,
+  "duracion": 1.875,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Pásame las tijeras.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B16-madre-P16-v1-seedvr2.mp4",
+  "corte": "tomas/corte-P16-a.mp4",
+  "duracion_corte": 2.0,
+  "recorte": [
+   1.4,
+   3.9
+  ],
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 17,
+  "camara": "general",
+  "inicio": 58.167,
+  "duracion": 6.417,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Me preguntó qué hacía Carlos por las tardes. Yo le dije que miraba al techo. No sabía para qué me lo preguntaba.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B17-general-P17-v4-1080.mp4",
+  "corte": "tomas/corte-P17-d.mp4",
+  "duracion_corte": 6.833,
+  "efectos": "nativos",
+  "insertos": [],
+  "recorte": [
+   0.0,
+   7.95
+  ]
+ },
+ {
+  "n": 18,
+  "camara": "madre-cerrado",
+  "inicio": 64.583,
+  "duracion": 4.25,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Este botón está flojo.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B18-madre-cerrado-P18-v2-1080.mp4",
+  "corte": "tomas/corte-P18-b.mp4",
+  "duracion_corte": 4.708,
+  "efectos": "nativos",
+  "insertos": [],
+  "recorte": [
+   0.0,
+   4.95
+  ]
+ },
+ {
+  "n": 19,
+  "camara": "hermana-cerrado",
+  "inicio": 68.833,
+  "duracion": 1.75,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Mamá, ¿qué tiene Carlos?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/I3-B-hermana-cerrado-P19-anim-r5-seedvr2.mp4",
+  "corte": "tomas/corte-P19-c.mp4",
+  "duracion_corte": 2.417,
+  "efectos": "nativos",
+  "insertos": [],
+  "recorte": [
+   0.9,
+   3.15
+  ]
+ },
+ {
+  "n": 20,
+  "camara": "madre",
+  "inicio": 70.583,
+  "duracion": 6.083,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Frío. Siempre ha tenido los pies fríos. Los calcetines de lana están en el fondo, con lo de tu hermano.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B20-madre-P20-v2-seedvr2.mp4",
+  "corte": "tomas/corte-P20-b.mp4",
+  "duracion_corte": 8.0,
+  "efectos": "nativos",
+  "insertos": [],
+  "recorte": [
+   0.0,
+   8.9
+  ]
+ },
+ {
+  "n": 21,
+  "camara": "hacia-arca",
+  "inicio": 76.667,
+  "duracion": 5.917,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B21-arca-P21-v1-mezcla-seedvr2.mp4",
+  "corte": "tomas/corte-P21-a.mp4",
+  "duracion_corte": 3.292,
+  "recorte": [
+   2.375,
+   4.95
+  ],
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 22,
+  "camara": "hermana-arca",
+  "inicio": 82.583,
+  "duracion": 3.833,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "Las sábanas de José Manuel ya están marcadas.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B22-hermana-arca-P22-v1-seedvr2.mp4",
+  "corte": "tomas/corte-P22-a.mp4",
+  "duracion_corte": 4.125,
+  "recorte": [
+   0.5,
+   3.9
+  ],
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 23,
+  "camara": "madre",
+  "inicio": 86.417,
+  "duracion": 1.792,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Desde Navidad.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/B23-madre-P23-v1-seedvr2.mp4",
+  "corte": "tomas/corte-P23-b.mp4",
+  "duracion_corte": 2.208,
+  "recorte": [
+   1.4,
+   3.6
+  ],
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 24,
+  "camara": "general",
+  "inicio": 88.208,
+  "duracion": 5.125,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C24-general-P24-v2-1080.mp4",
+  "corte": "tomas/corteC-P24.mp4",
+  "recorte": [
+   0.0,
+   4.95
+  ],
+  "duracion_corte": 5.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 25,
+  "camara": "hacia-techo",
+  "inicio": 93.333,
+  "duracion": 1.375,
+  "replicas": [
+   {
+    "personaje": "Hermana",
+    "texto": "¿Ya no gotea?",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C25-techo-P25-local.mp4",
+  "corte": "tomas/corteC-P25.mp4",
+  "recorte": [
+   0.0,
+   4.0
+  ],
+  "duracion_corte": 1.75,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 26,
+  "camara": "madre",
+  "inicio": 94.708,
+  "duracion": 4.583,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Subió el albañil el sábado. Cambió una teja.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C26-madre-P26-v1-seedvr2.mp4",
+  "corte": "tomas/corteC-P26.mp4",
+  "recorte": [
+   0.1,
+   4.6
+  ],
+  "duracion_corte": 5.6,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 27,
+  "camara": "general",
+  "inicio": 99.292,
+  "duracion": 6.208,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C27-general-P27-v3-1080.mp4",
+  "corte": "tomas/corteC-P27.mp4",
+  "recorte": [
+   0.0,
+   5.1
+  ],
+  "duracion_corte": 6.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 271,
+  "camara": "maleta, azahar",
+  "inicio": 99.292,
+  "duracion": 0.0,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C27b-azahar-P27b-v1-seedvr2.mp4",
+  "corte": "tomas/corteC-P27.mp4",
+  "recorte": [
+   0.0,
+   3.95
+  ],
+  "duracion_corte": 6.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 28,
+  "camara": "hacia-arca",
+  "inicio": 105.5,
+  "duracion": 2.625,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Eso se deshace y mancha.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C28-arca-P28-v1-seedvr2.mp4",
+  "corte": "tomas/corteC-P28.mp4",
+  "recorte": [
+   0.0,
+   2.9
+  ],
+  "duracion_corte": 3.7,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 29,
+  "camara": "maleta (cerca)",
+  "inicio": 108.125,
+  "duracion": 0.5,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C29-maleta-P29-v3-seedvr2.mp4",
+  "corte": "tomas/corteC-P29.mp4",
+  "recorte": [
+   0.0,
+   4.95
+  ],
+  "duracion_corte": 5.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 30,
+  "camara": "general",
+  "inicio": 108.625,
+  "duracion": 2.333,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Siéntate encima.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C30-madre-P30-v1-seedvr2.mp4",
+  "corte": "tomas/corteC-P30.mp4",
+  "recorte": [
+   0.8,
+   3.3
+  ],
+  "duracion_corte": 5.042,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 31,
+  "camara": "maleta (cerca)",
+  "inicio": 110.958,
+  "duracion": 9.875,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/C31-maleta-P31-v4-1080.mp4",
+  "corte": "tomas/corteC-P31.mp4",
+  "recorte": [
+   0.0,
+   3.95
+  ],
+  "duracion_corte": 5.4,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 32,
+  "camara": "hacia-puerta",
+  "inicio": 120.833,
+  "duracion": 4.0,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D36-puerta-P36-v2-seedvr2.mp4",
+  "corte": "tomas/corteD-P32.mp4",
+  "recorte": [
+   0.0,
+   1.8
+  ],
+  "duracion_corte": 2.9,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 33,
+  "camara": "madre de rodillas (cerrado)",
+  "inicio": 124.833,
+  "duracion": 4.75,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "La bufanda va arriba. Mañana te la pones al salir; en el puerto hace aire.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D33-madre-P33-P35-v1-seedvr2.mp4",
+  "corte": "tomas/corteD-P33.mp4",
+  "recorte": [
+   0.0,
+   4.65
+  ],
+  "duracion_corte": 4.6,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 34,
+  "camara": "hacia-puerta",
+  "inicio": 129.583,
+  "duracion": 0.75,
+  "replicas": [
+   {
+    "personaje": "Carlos",
+    "texto": "Sí, mamá.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D32-puerta-P32-P34-v1-seedvr2.mp4",
+  "corte": "tomas/corteD-P34.mp4",
+  "recorte": [
+   7.0,
+   8.9
+  ],
+  "duracion_corte": 1.3,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 35,
+  "camara": "madre de rodillas (cerrado)",
+  "inicio": 130.333,
+  "duracion": 5.0,
+  "replicas": [
+   {
+    "personaje": "Madre",
+    "texto": "Acuéstate. Tu hermano quiere salir temprano.",
+    "desde": 0.0
+   }
+  ],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D33-madre-P33-P35-v1-seedvr2.mp4",
+  "corte": "tomas/corteD-P35.mp4",
+  "recorte": [
+   6.9,
+   10.85
+  ],
+  "duracion_corte": 3.5,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 36,
+  "camara": "hacia-puerta",
+  "inicio": 135.333,
+  "duracion": 2.708,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D36-puerta-P36-v2-seedvr2.mp4",
+  "corte": "tomas/corteD-P36.mp4",
+  "recorte": [
+   1.8,
+   4.6
+  ],
+  "duracion_corte": 5.04,
+  "efectos": "nativos",
+  "insertos": []
+ },
+ {
+  "n": 37,
+  "camara": "general",
+  "inicio": 138.042,
+  "duracion": 8.833,
+  "replicas": [],
+  "audio": "nativo",
+  "prompt": "",
+  "elegida": "tomas/D37-general-P37-v4-final.mp4",
+  "corte": "tomas/corteD-P37.mp4",
+  "recorte": [
+   0.0,
+   16.0
+  ],
+  "duracion_corte": 11.75,
+  "efectos": "nativos",
+  "insertos": []
+ }
+]

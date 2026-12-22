@@ -1,0 +1,19 @@
+Manifiesto de La bola negra (agente_lorca, Montevive), 2026-10-05 19:54 +0200
+Huellas SHA-256 de las obras terminadas por el agente y de su publicación, para fijar la fecha con OpenTimestamps.
+
+Commit del repositorio Montevive/lorca (rama feat/ajuste-fino-gemma): a075a54ee2477d45b85304b64fdd33c9420097d4 (2026-10-05 19:08:09 +0200)
+
+924cc0b273371b258fa21917d7add53c0700e10fc8c6bdf96a3eebfa21c3149f  ejecuciones/20261003-214343-s1898/obra_final.md  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+5e598cf5e9bc43b0d55b7799b92c06c81e1af5021d73059dacd7eb8918d0742d  ejecuciones/20261004-104256-s1927/obra_final.md  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+e9c784647fde62f9efab89c054ea399e81d6ae6f0f42da270847165a432b709f  ejecuciones/20261004-115906-s1929/obra_final.md  (añadido en fc2fb24 2026-10-04 12:39:09 +0200)
+879a4e9bed9eac9c633f5b0673f1c0c7b238cf8a184ed8ad2bf6f355b79fed86  ejecuciones/piloto-1/obra_final.md  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+35363679d1ec97421475c344066c4be64b0a7747fd5ce49a04b8fdf01b31fd59  ejecuciones/20261003-214343-s1898/publicacion/la-bola-negra-20261003-214343-s1898.epub  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+881ba7b4bb5e67679d491b37a2bc14a79a333a4b847202f06297ac7e922b71a7  ejecuciones/20261004-092638-s1931/publicacion/la-bola-negra-20261004-092638-s1931.epub  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+85fd68649a1366f79598dc1fac49f5fcf39725c2176d9bf1a0b7ce6af18a0d6b  ejecuciones/20261004-104256-s1927/publicacion/la-bola-negra-20261004-104256-s1927.epub  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+c0bd97ed7fa19fc6c5650419635f26aaf313fba6530b9d5ccfbe5d8a0f9c56a0  ejecuciones/20261004-115906-s1929/publicacion/la-bola-negra-20261004-115906-s1929.epub  (añadido en fc2fb24 2026-10-04 12:39:09 +0200)
+5788cad9705c4fb79de1172377b91a5cf8e1921b416a84e39b0881e7ba62a5ec  ejecuciones/piloto-1/publicacion/la-bola-negra-piloto-1.epub  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+a39e528b5847eb2a3151a0da161ed366c98dd431eb024c186e4547effc01de3d  ejecuciones/20261003-214343-s1898/publicacion/la-bola-negra-20261003-214343-s1898.pdf  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+687d85900fc1c2475cc549872e578b2e464a6f810e60074e8ab895bf4de2541b  ejecuciones/20261004-092638-s1931/publicacion/la-bola-negra-20261004-092638-s1931.pdf  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+b898136bf61450de03bcf055d12a805a21b3cd356d5533672bce424d3117b954  ejecuciones/20261004-104256-s1927/publicacion/la-bola-negra-20261004-104256-s1927.pdf  (añadido en d752de8 2026-10-04 11:06:53 +0200)
+8b62277805389b1e6ba953341298dfe4495e9b59b9dca394435b3780482980f5  ejecuciones/20261004-115906-s1929/publicacion/la-bola-negra-20261004-115906-s1929.pdf  (añadido en fc2fb24 2026-10-04 12:39:09 +0200)
+ee43565c6d9ad0f3f8693abeadb9399f7f4f677958d6344f8f5fa6dc113d2eba  ejecuciones/piloto-1/publicacion/la-bola-negra-piloto-1.pdf  (añadido en d752de8 2026-10-04 11:06:53 +0200)

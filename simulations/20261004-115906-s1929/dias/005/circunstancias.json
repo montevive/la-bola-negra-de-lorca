@@ -1,0 +1,37 @@
+{
+ "dia": 5,
+ "fecha": "1936-07-18",
+ "fecha_larga": "sábado 18 de julio de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "bochorno y nubes de tormenta por la tarde",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "manuel",
+  "ceron",
+  "vilchez",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Miguel Cerón",
+  "Fernando Vílchez",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [
+  "Es san Federico, tu santo y el de tu padre. En la Huerta se celebra con gran jolgorio, como todos los años: familia, amigos, música hasta tarde.",
+  "Un muchacho de la Vega que estudia en Madrid viene a pedirte que leas sus versos."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "Gibson, cap. 35"
+ ]
+}

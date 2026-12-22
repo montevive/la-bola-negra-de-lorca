@@ -1,0 +1,26 @@
+{
+ "dia": 57,
+ "fecha": "1936-09-08",
+ "fecha_larga": "martes 8 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños"
+ ],
+ "sucesos": [
+  "Llega carta de Margarita Xirgu desde México: las funciones van bien y te insiste en que vayas."
+ ],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

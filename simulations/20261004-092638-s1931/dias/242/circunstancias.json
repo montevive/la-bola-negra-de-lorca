@@ -1,0 +1,24 @@
+{
+ "dia": 242,
+ "fecha": "1937-03-12",
+ "fecha_larga": "viernes 12 de marzo de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "viento de marzo, que levanta polvo en los caminos",
+ "presentes": [
+  "manuel",
+  "vilchez"
+ ],
+ "presentes_nombres": [
+  "tu cuñado Manuel Fernández-Montesinos, alcalde de Granada",
+  "Fernando Vílchez"
+ ],
+ "sucesos": [
+  "Llega carta de Rafael desde Madrid: cuenta cosas de La Barraca y de los amigos, y pregunta cuándo vuelves."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

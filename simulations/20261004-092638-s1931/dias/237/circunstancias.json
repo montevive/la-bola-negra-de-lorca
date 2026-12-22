@@ -1,0 +1,20 @@
+{
+ "dia": 237,
+ "fecha": "1937-03-07",
+ "fecha_larga": "domingo 7 de marzo de 1937",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "primeros días templados: la Vega se pone verde",
+ "presentes": [
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

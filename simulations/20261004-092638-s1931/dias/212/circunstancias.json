@@ -1,0 +1,22 @@
+{
+ "dia": 212,
+ "fecha": "1937-02-10",
+ "fecha_larga": "miércoles 10 de febrero de 1937",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "frio",
+ "narracion": "Hace un frío que no deja calentar las manos: solo un rato de mesa, junto al brasero.",
+ "tiempo": "los almendros en flor por los caminos de la Vega",
+ "presentes": [
+  "madre"
+ ],
+ "presentes_nombres": [
+  "tu madre, Vicenta Lorca"
+ ],
+ "sucesos": [
+  "Sube a la Huerta un fotógrafo de un periódico de Madrid para hacerte un retrato."
+ ],
+ "cupo": 700,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

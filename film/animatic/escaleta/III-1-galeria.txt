@@ -1,0 +1,159 @@
+= III.1 Galería                       decorado: galeria    luz: dia
+@ Enrique sentado tumbona-E · Lorenzo sentado silla-L · Carlos de-pie cristales · Anciana fuera puerta-casa · Esquiador primero fuera esqui-izq · Esquiador segundo fuera esqui-izq · Esquiador tercero fuera esqui-izq · termometro con Enrique · cesto con Anciana · camisa-C con Anciana · carta con Anciana
+
+# Galería de cristales en la casa de don Andrés, en la sierra. Tres tumbonas de lona con mantas pardas. Una mesa de pino
+# con tintero y papel de cartas. En la pared, colgadas de un clavo, tres hojas de temperatura, cada una con una letra
+# grande arriba, y al lado su lápiz, atado al clavo con un cordel.
+# Enrique, tendido en una tumbona, con la manta hasta la barbilla y un termómetro en la boca. Lorenzo, sentado a la mesa,
+# escribe. Carlos, de pie junto a los cristales, con la bufanda puesta.
+[P1 general]
+& Enrique: postura tumbado
+& Lorenzo: postura mirarse-manos
+~ 2.5
+# Enrique se saca el termómetro, lo mira contra la luz, se levanta despacio y apunta en su hoja.
+[P2 enrique]
+> Enrique: postura ninguna; gesto leer-periodico 2; levantarse 1.6; andar ante-hoja-E; gesto mirarse-manos 2
+[P3 hojas]
+ENRIQUE. Treinta y siete y cuatro. *(Vuelve a la tumbona y se tapa.)* Don Andrés dirá que es el sol.    > Enrique: andar tumbona-E; sentarse; postura tumbado
+[P4 lorenzo]
+LORENZO. *(Sin levantar la cabeza.)* Es el sol.
+[P5 tumbonas]
+ENRIQUE. *(A Carlos.)* ¿Y tú?    > Enrique: mirar Carlos 2
+[P6 carlos-cristales]
+CARLOS. Treinta y seis y medio.
+# Enrique mira la hoja de Carlos en la pared: una raya derecha de lado a lado, sin un pico.
+[P7 hojas]
+~ 0.5
+& Enrique: mirar hoja-C 2.5
+~ 2
+[P8 enrique]
+ENRIQUE. ¿Cuántos días llevas?
+[P9 carlos-cristales]
+CARLOS. Diecinueve.
+[P10 lorenzo]
+LORENZO. Yo dejé de contar en Navidad.
+[P11 enrique]
+ENRIQUE. *(Pausa.)* ¿Y tú qué tienes?
+# Lorenzo deja de escribir.
+[P12 lorenzo]
+& Lorenzo: postura ninguna
+~ 1.2
+[P13 carlos-cristales]
+CARLOS. Frío.
+[P14 enrique]
+ENRIQUE. El frío no es una enfermedad.
+[P15 lorenzo]
+LORENZO. *(Mojando la pluma.)* Tiene algo en el pecho. Como yo.
+[P16 enrique]
+ENRIQUE. {toma 2} Tú llevas un año aquí y no te he oído toser una vez.
+[P17 lorenzo]
+LORENZO. Porque me estoy curando.
+# Fuera, voces y risas. Por detrás de los cristales pasan los Esquiadores, colorados de sol, con los esquíes al hombro.
+# Uno da con los nudillos en el cristal y saluda, como se saluda a los de un tren. Siguen ladera arriba. En la nieve
+# quedan sus huellas.
+[P18 hacia-cristales]
+♪ risas
+> Esquiador primero: entrar esqui-izq; andar golpe-cristal; tocar Carlos 0.8; señalar Lorenzo 1
+& +0.6 Esquiador segundo: entrar esqui-izq; salir esqui-der
+& +1.2 Esquiador tercero: entrar esqui-izq; salir esqui-der
+LOS ESQUIADORES. {off} *(Desde fuera, lejos.)* ¡Lorenzo! ¿El domingo?    > Esquiador primero: salir esqui-der
+[P19 lorenzo]
+LORENZO. {alto} *(Alzando la voz, sin moverse.)* ¡Si me deja don Andrés!
+[P20 enrique]
+ENRIQUE. Seis. Ayer eran cuatro.
+# Entra la Anciana con un cesto grande de ropa limpia, apoyado en la cadera. Huele a lejía y a humo. No mira a nadie a la
+# cara. Mira la ropa.
+[P21 anciana]
+> Anciana: entrar puerta-casa; andar ante-casa
+[P22 tumbonas]
+ANCIANA. {toma 2} La E.    > Anciana: andar ante-hoja-E; tocar sobre-manta-E 1.2
+# Deja un montón sobre la manta de Enrique.
+[P23 general]
+ANCIANA. La L.    > Anciana: andar ante-casa; tocar mesa 1.2
+# Deja otro en la mesa, al lado del papel de Lorenzo. Saca del cesto una camisa, busca el cuello y pasa el dedo gordo
+# por la letra roja, despacio, como por una costura vieja.
+> Anciana: gesto mirarse-manos 3
+[P24 carlos-cristales]
+ANCIANA. La C. *(Se la da a Carlos.)* Traía una mancha. No ha salido.    > Anciana: andar cristales-C; dar camisa-C Carlos
+[P25 carlos-cristales]
+CARLOS. Déjela.
+[P26 anciana]
+ANCIANA. Ya la dejo. *(Saca del bolsillo del delantal una carta.)* Ha subido el de la leche.    > Anciana: andar ante-casa; dar carta Lorenzo
+# Se la da a Lorenzo. Carlos la mira, y mira el bolsillo del delantal.
+[P27 carlos-cristales]
+> Carlos: mirar Anciana 2
+[P28 carlos-cristales]
+CARLOS. ¿Nada más?
+[P29 anciana]
+ANCIANA. Lo que ha subido.
+# Coge el cesto vacío y sale. Lorenzo abre la carta y la lee sin cambiar de cara. La dobla despacio, en cuatro, y se la
+# guarda.
+> Anciana: salir puerta-casa
+[P30 lorenzo]
+> Lorenzo: gesto leer-periodico 3; gesto doblar-periodico 2
+[P31 enrique]
+ENRIQUE. ¿Qué dice la novia?
+[P32 lorenzo]
+LORENZO. Que en su pueblo ha llovido. Que su madre le manda recuerdos a la mía.
+[P33 enrique]
+ENRIQUE. ¿Y tú qué le contestas?
+[P34 lorenzo]
+LORENZO. Que aquí ha nevado.
+# Pausa. Lorenzo pone delante de la otra silla un pliego en blanco y deja la pluma encima.
+[P35 general]
+~ 1
+> Lorenzo: tocar pliego 1.2
+[P36 lorenzo]
+LORENZO. ¿Has escrito a tu casa?
+[P37 carlos-cristales]
+CARLOS. No sé qué poner.
+[P38 lorenzo]
+LORENZO. Siéntate.
+# Carlos se sienta. Coge la pluma.
+[P39 general]
+> Carlos: andar silla-C; sentarse; coger pluma
+[P40 lorenzo]
+LORENZO. Querida mamá.
+# Carlos escribe.
+& Carlos: gesto mirarse-manos 3
+[P41 lorenzo]
+LORENZO. Estoy mejor.
+[P42 general]
+CARLOS. *(Sin escribir.)* No estoy mejor. Tampoco estaba peor.
+[P43 lorenzo]
+LORENZO. Por eso. *(Carlos escribe.)* Como bien. Duermo de un tirón. Don Andrés está contento conmigo.    > Carlos: gesto mirarse-manos 6
+[P44 general]
+CARLOS. *(Escribiendo.)* ¿Y si me preguntan de qué?    > Carlos: gesto mirarse-manos 2
+[P45 lorenzo]
+LORENZO. No preguntan. Nadie pregunta nunca de qué.
+[P46 enrique]
+ENRIQUE. *(Desde la tumbona.)* Yo pregunto.
+[P47 lorenzo]
+LORENZO. *(Sin volverse.)* Tú tienes fiebre.
+# Carlos va a firmar y se detiene con la pluma en el aire.
+[P48 general]
+> Carlos: gesto teclado 2.5
+[P49 lorenzo]
+LORENZO. Con la inicial basta.
+# Carlos pone una letra. Lorenzo seca el pliego con la palma de la mano, lo dobla en cuatro y lo junta con el suyo.
+[P50 general]
+> Carlos: gesto mirarse-manos 1
+> Lorenzo: tocar pliego 1; coger pliego; gesto doblar-periodico 2
+[P51 lorenzo]
+LORENZO. Yo lo pongo todas las semanas, hace un año. En junio bajo.
+[P52 general]
+CARLOS. ¿Curado?
+[P53 lorenzo]
+LORENZO. Bajo.
+# Se guarda las dos cartas y sale. Carlos se levanta con la camisa en la mano y va a los cristales.
+[P54 general]
+> Lorenzo: levantarse; salir puerta-casa
+> Carlos: dejar pluma mesa; levantarse; andar cristales
+# Fuera, junto al cobertizo, la Anciana tiende la ropa en una cuerda, encima de la nieve: camisas blancas sobre lo
+# blanco, y en cada cuello una letra.
+[P55 carlos-cristales]
+~ 1.5
+[P56 hacia-cuerda]
+> Anciana: entrar esqui-izq; andar ante-cuerda; gesto abrazar 2.5; gesto abrazar 2.5
+~ 1
+# Telón.

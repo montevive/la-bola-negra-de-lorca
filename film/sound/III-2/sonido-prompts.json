@@ -1,0 +1,270 @@
+{
+ "model": "MMAudio large_44k_v2 (hkchengrex/MMAudio @974010a), bf16, 25 euler steps, 44.1 kHz; delivered as mono 24-bit WAV",
+ "defaults": {
+  "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+  "seed": 42,
+  "cfg": 4.5,
+  "mask_away_clip": false,
+  "long_cuts": "> 8 s: overlapping 8 s windows, equal-power 2 s crossfade",
+  "variants_if_vad": "seeds 1-2 cfg 4.5, 3-4 cfg 6.0, 5 cfg 4.5 mask_away_clip, 6 cfg 6.0 mask_away_clip"
+ },
+ "mix": "final/mezclar_sonido.py: voice (MelBand-RoFormer vocals) + foley -30 LUFS ducked 20 dB under speech + ambience -40 LUFS ducked 6 dB; stereo -16 LUFS, limiter -1 dBFS",
+ "cuts": {
+  "S01": {
+   "file": "mmaudio/S01.wav",
+   "duration_s": 7.916667,
+   "frames_24fps": 190,
+   "prompt": "a clock strikes three muffled inside a house, cold silent night, a wooden door opens and closes softly, footsteps crunching in snow",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.91
+  },
+  "S02": {
+   "file": "mmaudio/S02.wav",
+   "duration_s": 10.833333,
+   "frames_24fps": 260,
+   "prompt": "footsteps crunching in deep snow, a heavy wool coat rustling, frozen shirts creaking on a clothesline",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "2 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     2.8333,
+     10.8333
+    ]
+   ],
+   "whisper_min_no_speech_prob": 0.8
+  },
+  "S03": {
+   "file": "mmaudio/S03.wav",
+   "duration_s": 5.0,
+   "frames_24fps": 120,
+   "prompt": "a stiff frozen shirt crackling in hands, heavy wool coat rustle, silent cold night",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.92
+  },
+  "S04": {
+   "file": "mmaudio/S04.wav",
+   "duration_s": 12.0,
+   "frames_24fps": 288,
+   "prompt": "a few footsteps crunching in snow, heavy wool coat rustle, silent cold night",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "2 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     4.0,
+     12.0
+    ]
+   ],
+   "whisper_min_no_speech_prob": 0.29
+  },
+  "S05": {
+   "file": "mmaudio/S05.wav",
+   "duration_s": 4.416667,
+   "frames_24fps": 106,
+   "prompt": "a small wooden window opens with a creak, silent cold night",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.75
+  },
+  "S06": {
+   "file": "mmaudio/S06.wav",
+   "duration_s": 2.0,
+   "frames_24fps": 48,
+   "prompt": "silent cold night, faint wool coat rustle",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.82
+  },
+  "S07": {
+   "file": "mmaudio/S07.wav",
+   "duration_s": 9.375,
+   "frames_24fps": 225,
+   "prompt": "a small wooden window closes with a soft thud and a latch, silent cold night",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "2 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     1.375,
+     9.375
+    ]
+   ],
+   "whisper_min_no_speech_prob": 1.0
+  },
+  "S08": {
+   "file": "mmaudio/S08.wav",
+   "duration_s": 5.0,
+   "frames_24fps": 120,
+   "prompt": "soft wind, snowflakes falling, heavy wool coat rustle",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "single pass, video-to-audio",
+   "vad_speech_s": 0.0,
+   "whisper_min_no_speech_prob": 0.79
+  },
+  "S09": {
+   "file": "mmaudio/S09.wav",
+   "duration_s": 11.708333,
+   "frames_24fps": 281,
+   "prompt": "slow footsteps crunching in snow fading away, soft wind",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "2 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     3.7083,
+     11.7083
+    ]
+   ],
+   "whisper_min_no_speech_prob": 1.0
+  },
+  "S10": {
+   "file": "mmaudio/S10.wav",
+   "duration_s": 17.25,
+   "frames_24fps": 414,
+   "prompt": "soft wind blowing snow across a slope, a gust of powdery snow swirling, wind",
+   "negative": "speech, talking, voices, music, mumbling, murmuring, breathing, singing",
+   "seed": 42,
+   "cfg": 4.5,
+   "steps": 25,
+   "mask_away_clip": false,
+   "mode": "3 overlapping 8 s windows (frame-aligned), equal-power crossfade of 2.0 s centred in each overlap",
+   "vad_speech_s": 0.0,
+   "windows": [
+    [
+     0.0,
+     8.0
+    ],
+    [
+     4.625,
+     12.625
+    ],
+    [
+     9.25,
+     17.25
+    ]
+   ],
+   "whisper_min_no_speech_prob": 0.64
+  }
+ },
+ "ambience": {
+  "ladera-noche": {
+   "file": "ambiente/ladera-noche.wav",
+   "duration_s": 60.0,
+   "mode": "MMAudio text-to-audio, single 60.0 s pass",
+   "prompt": "a snowy mountain slope at night, soft steady wind, deep muffled snowy silence, constant low ambience",
+   "negative": "speech, talking, voices, music, singing, footsteps, animals, howling, birds, bells, loud sounds, thunder, rain",
+   "cfg": 4.5,
+   "steps": 25,
+   "seed": 31,
+   "candidates_metrics": {
+    "7": {
+     "p90_p10_db": 5.71,
+     "max_minus_median_db": 6.3,
+     "transients": 7,
+     "vad": 0.0,
+     "rms_dbfs": -32.2,
+     "gen_s": 38.2
+    },
+    "11": {
+     "p90_p10_db": 6.27,
+     "max_minus_median_db": 11.91,
+     "transients": 29,
+     "vad": 0.0,
+     "rms_dbfs": -24.1,
+     "gen_s": 34.5
+    },
+    "23": {
+     "p90_p10_db": 5.49,
+     "max_minus_median_db": 11.31,
+     "transients": 14,
+     "vad": 0.0,
+     "rms_dbfs": -31.0,
+     "gen_s": 35.0
+    },
+    "31": {
+     "p90_p10_db": 1.63,
+     "max_minus_median_db": 1.93,
+     "transients": 0,
+     "vad": 0.0,
+     "rms_dbfs": -16.6,
+     "gen_s": 35.4
+    },
+    "47": {
+     "p90_p10_db": 4.35,
+     "max_minus_median_db": 3.42,
+     "transients": 0,
+     "vad": 0.0,
+     "rms_dbfs": -19.0,
+     "gen_s": 35.3
+    }
+   },
+   "alts": [
+    "alt/ambiente/ladera-noche_seed7.wav",
+    "alt/ambiente/ladera-noche_seed11.wav",
+    "alt/ambiente/ladera-noche_seed23.wav",
+    "alt/ambiente/ladera-noche_seed31.wav",
+    "alt/ambiente/ladera-noche_seed47.wav"
+   ]
+  }
+ },
+ "note": "Segments = 10 visual cuts of final/III-2/III-2.mp4 (scdet 9 cuts, all real; no corrections). planos.json has 12 shots: P1-P2 (general) and P6-P7 (hacia-ventanita) are continuous single-camera takes with no visible cut, so S01 = P1-P2, S02 = P3, S03 = P4, S04 = P5, S05 = P6-P7, S06 = P8, S07 = P9, S08 = P10, S09 = P11, S10 = P12. The clock striking three, the window and the wind are generated by MMAudio from the prompts. Video: final/III-2/III-2.mp4 (no rotulado version). The video stream starts at 0.021 s; durations in sonido-cortes.txt are from its timestamps."
+}

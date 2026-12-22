@@ -1,0 +1,28 @@
+{
+ "dia": 23,
+ "fecha": "1936-08-05",
+ "fecha_larga": "miércoles 5 de agosto de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "abatimiento",
+ "narracion": "Te has levantado sin ganas, con una tristeza sin motivo. Tiempo tienes; ánimo, poco.",
+ "tiempo": "tormenta de verano por la tarde: huele a tierra mojada",
+ "presentes": [
+  "padre",
+  "madre",
+  "concha",
+  "isabel",
+  "ruiz-carnero"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Concha, con sus niños",
+  "tu hermana Isabel",
+  "Constantino Ruiz Carnero, director de El Defensor de Granada"
+ ],
+ "sucesos": [],
+ "cupo": 300,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": []
+}

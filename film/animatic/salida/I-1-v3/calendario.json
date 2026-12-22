@@ -1,0 +1,3890 @@
+{
+ "cuadro": "I-1",
+ "titulo": "I.1 Gabinete",
+ "decorado": "gabinete",
+ "luz": "tarde",
+ "fps": 24,
+ "duracion": 228.83333333333334,
+ "personajes": {
+  "Carlos": {
+   "color": "#d9b75e",
+   "estatura": 1.76,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": true,
+    "pos": [
+     -1.05,
+     1.1
+    ],
+    "angulo": 0.0,
+    "sentado": true,
+    "marca": "diván-izq",
+    "asiento": 0.47,
+    "suelo": 0.0
+   }
+  },
+  "Hermana": {
+   "color": "#8fae7a",
+   "estatura": 1.6,
+   "figura": "normal",
+   "falda": true,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.95,
+     -1.2
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta-izq",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  },
+  "Criado": {
+   "color": "#6f7d8c",
+   "estatura": 1.7,
+   "figura": "normal",
+   "falda": false,
+   "inicial": {
+    "presente": false,
+    "pos": [
+     -2.95,
+     -1.2
+    ],
+    "angulo": 1.5708,
+    "sentado": false,
+    "marca": "puerta-izq",
+    "asiento": null,
+    "suelo": 0.0
+   }
+  }
+ },
+ "objetos": {
+  "reloj": {
+   "pos": [
+    -0.4,
+    2.42,
+    2.3
+   ],
+   "con": null
+  },
+  "búcaro": {
+   "pos": [
+    0.6,
+    -0.4,
+    0.89
+   ],
+   "con": null
+  },
+  "libro": {
+   "pos": [
+    -1.95,
+    1.3,
+    0.63
+   ],
+   "con": null
+  },
+  "sombrero": {
+   "pos": [
+    2.4,
+    -1.0,
+    0.8
+   ],
+   "con": "Hermana"
+  },
+  "cesto": {
+   "pos": [
+    2.4,
+    -1.0,
+    0.62
+   ],
+   "con": "Hermana"
+  },
+  "azahar": {
+   "pos": [
+    2.45,
+    -1.0,
+    0.78
+   ],
+   "con": "Hermana"
+  }
+ },
+ "planos": [
+  {
+   "n": 1,
+   "camara": "general",
+   "inicio": 0.0,
+   "linea": 6,
+   "fin": 1.5
+  },
+  {
+   "n": 2,
+   "camara": "hacia-reloj",
+   "inicio": 1.5,
+   "linea": 9,
+   "fin": 5.0
+  },
+  {
+   "n": 3,
+   "camara": "general",
+   "inicio": 5.0,
+   "linea": 14,
+   "fin": 17.458333333333332
+  },
+  {
+   "n": 4,
+   "camara": "hacia-puerta",
+   "inicio": 17.458333333333332,
+   "linea": 16,
+   "fin": 19.125
+  },
+  {
+   "n": 5,
+   "camara": "carlos",
+   "inicio": 19.125,
+   "linea": 18,
+   "fin": 19.625
+  },
+  {
+   "n": 6,
+   "camara": "hermana",
+   "inicio": 19.625,
+   "linea": 20,
+   "fin": 21.75
+  },
+  {
+   "n": 7,
+   "camara": "carlos",
+   "inicio": 21.75,
+   "linea": 22,
+   "fin": 23.875
+  },
+  {
+   "n": 8,
+   "camara": "hermana",
+   "inicio": 23.875,
+   "linea": 24,
+   "fin": 29.208333333333332
+  },
+  {
+   "n": 9,
+   "camara": "carlos-cerrado",
+   "inicio": 29.208333333333332,
+   "linea": 26,
+   "fin": 29.958333333333332
+  },
+  {
+   "n": 10,
+   "camara": "hermana",
+   "inicio": 29.958333333333332,
+   "linea": 28,
+   "fin": 37.375
+  },
+  {
+   "n": 11,
+   "camara": "carlos",
+   "inicio": 37.375,
+   "linea": 30,
+   "fin": 41.833333333333336
+  },
+  {
+   "n": 12,
+   "camara": "hermana-cerrado",
+   "inicio": 41.833333333333336,
+   "linea": 32,
+   "fin": 51.958333333333336
+  },
+  {
+   "n": 13,
+   "camara": "carlos",
+   "inicio": 51.958333333333336,
+   "linea": 34,
+   "fin": 52.708333333333336
+  },
+  {
+   "n": 14,
+   "camara": "hermana",
+   "inicio": 52.708333333333336,
+   "linea": 36,
+   "fin": 57.666666666666664
+  },
+  {
+   "n": 15,
+   "camara": "carlos-cerrado",
+   "inicio": 57.666666666666664,
+   "linea": 38,
+   "fin": 58.166666666666664
+  },
+  {
+   "n": 16,
+   "camara": "general",
+   "inicio": 58.166666666666664,
+   "linea": 41,
+   "fin": 60.958333333333336
+  },
+  {
+   "n": 17,
+   "camara": "hermana",
+   "inicio": 60.958333333333336,
+   "linea": 44,
+   "fin": 62.708333333333336
+  },
+  {
+   "n": 18,
+   "camara": "carlos",
+   "inicio": 62.708333333333336,
+   "linea": 46,
+   "fin": 63.583333333333336
+  },
+  {
+   "n": 19,
+   "camara": "hermana",
+   "inicio": 63.583333333333336,
+   "linea": 48,
+   "fin": 68.20833333333333
+  },
+  {
+   "n": 20,
+   "camara": "carlos",
+   "inicio": 68.20833333333333,
+   "linea": 50,
+   "fin": 68.95833333333333
+  },
+  {
+   "n": 21,
+   "camara": "general",
+   "inicio": 68.95833333333333,
+   "linea": 52,
+   "fin": 77.58333333333333
+  },
+  {
+   "n": 22,
+   "camara": "general",
+   "inicio": 77.58333333333333,
+   "linea": 56,
+   "fin": 79.0
+  },
+  {
+   "n": 23,
+   "camara": "carlos",
+   "inicio": 79.0,
+   "linea": 58,
+   "fin": 82.875
+  },
+  {
+   "n": 24,
+   "camara": "general",
+   "inicio": 82.875,
+   "linea": 60,
+   "fin": 84.20833333333333
+  },
+  {
+   "n": 25,
+   "camara": "carlos",
+   "inicio": 84.20833333333333,
+   "linea": 62,
+   "fin": 85.25
+  },
+  {
+   "n": 26,
+   "camara": "hermana",
+   "inicio": 85.25,
+   "linea": 64,
+   "fin": 85.91666666666667
+  },
+  {
+   "n": 27,
+   "camara": "carlos",
+   "inicio": 85.91666666666667,
+   "linea": 66,
+   "fin": 88.45833333333333
+  },
+  {
+   "n": 28,
+   "camara": "hermana",
+   "inicio": 88.45833333333333,
+   "linea": 68,
+   "fin": 94.25
+  },
+  {
+   "n": 29,
+   "camara": "carlos",
+   "inicio": 94.25,
+   "linea": 70,
+   "fin": 99.5
+  },
+  {
+   "n": 30,
+   "camara": "hermana",
+   "inicio": 99.5,
+   "linea": 72,
+   "fin": 102.54166666666667
+  },
+  {
+   "n": 31,
+   "camara": "carlos-cerrado",
+   "inicio": 102.54166666666667,
+   "linea": 74,
+   "fin": 103.29166666666667
+  },
+  {
+   "n": 32,
+   "camara": "hermana-cerrado",
+   "inicio": 103.29166666666667,
+   "linea": 76,
+   "fin": 106.625
+  },
+  {
+   "n": 33,
+   "camara": "manos-carlos",
+   "inicio": 106.625,
+   "linea": 79,
+   "fin": 109.625
+  },
+  {
+   "n": 34,
+   "camara": "carlos-cerrado",
+   "inicio": 109.625,
+   "linea": 81,
+   "fin": 115.41666666666667
+  },
+  {
+   "n": 35,
+   "camara": "hermana",
+   "inicio": 115.41666666666667,
+   "linea": 83,
+   "fin": 119.33333333333333
+  },
+  {
+   "n": 36,
+   "camara": "carlos-cerrado",
+   "inicio": 119.33333333333333,
+   "linea": 85,
+   "fin": 122.16666666666667
+  },
+  {
+   "n": 37,
+   "camara": "general",
+   "inicio": 122.16666666666667,
+   "linea": 89,
+   "fin": 126.66666666666667
+  },
+  {
+   "n": 38,
+   "camara": "hermana",
+   "inicio": 126.66666666666667,
+   "linea": 95,
+   "fin": 128.20833333333334
+  },
+  {
+   "n": 39,
+   "camara": "general",
+   "inicio": 128.20833333333334,
+   "linea": 97,
+   "fin": 129.83333333333334
+  },
+  {
+   "n": 40,
+   "camara": "general",
+   "inicio": 129.83333333333334,
+   "linea": 102,
+   "fin": 133.66666666666666
+  },
+  {
+   "n": 41,
+   "camara": "general",
+   "inicio": 133.66666666666666,
+   "linea": 105,
+   "fin": 134.66666666666666
+  },
+  {
+   "n": 42,
+   "camara": "carlos",
+   "inicio": 134.66666666666666,
+   "linea": 107,
+   "fin": 135.5
+  },
+  {
+   "n": 43,
+   "camara": "hacia-piano",
+   "inicio": 135.5,
+   "linea": 110,
+   "fin": 149.41666666666666
+  },
+  {
+   "n": 44,
+   "camara": "carlos",
+   "inicio": 149.41666666666666,
+   "linea": 116,
+   "fin": 151.04166666666666
+  },
+  {
+   "n": 45,
+   "camara": "hacia-piano",
+   "inicio": 151.04166666666666,
+   "linea": 118,
+   "fin": 152.33333333333334
+  },
+  {
+   "n": 46,
+   "camara": "hacia-reloj",
+   "inicio": 152.33333333333334,
+   "linea": 121,
+   "fin": 159.125
+  },
+  {
+   "n": 47,
+   "camara": "hacia-piano",
+   "inicio": 159.125,
+   "linea": 127,
+   "fin": 163.08333333333334
+  },
+  {
+   "n": 48,
+   "camara": "carlos-cerrado",
+   "inicio": 163.08333333333334,
+   "linea": 129,
+   "fin": 163.58333333333334
+  },
+  {
+   "n": 49,
+   "camara": "hacia-puerta",
+   "inicio": 163.58333333333334,
+   "linea": 133,
+   "fin": 168.0
+  },
+  {
+   "n": 50,
+   "camara": "hacia-piano",
+   "inicio": 168.0,
+   "linea": 138,
+   "fin": 169.375
+  },
+  {
+   "n": 51,
+   "camara": "carlos",
+   "inicio": 169.375,
+   "linea": 140,
+   "fin": 170.0
+  },
+  {
+   "n": 52,
+   "camara": "hacia-piano",
+   "inicio": 170.0,
+   "linea": 142,
+   "fin": 172.0
+  },
+  {
+   "n": 53,
+   "camara": "carlos",
+   "inicio": 172.0,
+   "linea": 144,
+   "fin": 175.875
+  },
+  {
+   "n": 54,
+   "camara": "hacia-piano",
+   "inicio": 175.875,
+   "linea": 146,
+   "fin": 177.58333333333334
+  },
+  {
+   "n": 55,
+   "camara": "carlos-cerrado",
+   "inicio": 177.58333333333334,
+   "linea": 148,
+   "fin": 185.16666666666666
+  },
+  {
+   "n": 56,
+   "camara": "general",
+   "inicio": 185.16666666666666,
+   "linea": 152,
+   "fin": 196.79166666666666
+  },
+  {
+   "n": 57,
+   "camara": "carlos",
+   "inicio": 196.79166666666666,
+   "linea": 156,
+   "fin": 197.58333333333334
+  },
+  {
+   "n": 58,
+   "camara": "general",
+   "inicio": 197.58333333333334,
+   "linea": 160,
+   "fin": 203.16666666666666
+  },
+  {
+   "n": 59,
+   "camara": "hacia-puerta",
+   "inicio": 203.16666666666666,
+   "linea": 168,
+   "fin": 208.41666666666666
+  },
+  {
+   "n": 60,
+   "camara": "carlos-cerrado",
+   "inicio": 208.41666666666666,
+   "linea": 170,
+   "fin": 210.45833333333334
+  },
+  {
+   "n": 61,
+   "camara": "general",
+   "inicio": 210.45833333333334,
+   "linea": 173,
+   "fin": 216.08333333333334
+  },
+  {
+   "n": 62,
+   "camara": "hacia-puerta",
+   "inicio": 216.08333333333334,
+   "linea": 177,
+   "fin": 222.125
+  },
+  {
+   "n": 63,
+   "camara": "general",
+   "inicio": 222.125,
+   "linea": 181,
+   "fin": 228.83333333333334
+  }
+ ],
+ "replicas": [
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿No ibas a salir?",
+   "inicio": 17.458333333333332,
+   "fin": 18.708333333333332,
+   "voces": [
+    {
+     "duracion": 1.246,
+     "oido": "¿No ibas a salir?",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "¿No ibas a salir?",
+     "audio": "voces/e73e6dae25ad4b797d13.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 17
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No.",
+   "inicio": 19.125,
+   "fin": 19.208333333333332,
+   "voces": [
+    {
+     "duracion": 0.101,
+     "oido": "No.",
+     "personaje": "Carlos",
+     "recorte": 1.469,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7ab9a2e07d5c886fb49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 19
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Yo vengo del campo.",
+   "inicio": 19.625,
+   "fin": 21.375,
+   "voces": [
+    {
+     "duracion": 1.744,
+     "oido": "Yo vengo del campo.",
+     "personaje": "Hermana",
+     "recorte": 1.592,
+     "similitud": 1.0,
+     "texto": "Yo vengo del campo.",
+     "audio": "voces/8022d4d08dc1cd1816b6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 21
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Debe estar maravilloso.",
+   "inicio": 21.75,
+   "fin": 23.5,
+   "voces": [
+    {
+     "duracion": 1.733,
+     "oido": "Debe estar maravilloso.",
+     "personaje": "Carlos",
+     "recorte": 0.484,
+     "similitud": 1.0,
+     "texto": "Debe estar maravilloso.",
+     "audio": "voces/4b67804698f111f849c3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 23
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Hace una tarde como para no estar sentado en la casa con los ojos en el techo como tú estás.",
+   "inicio": 23.875,
+   "fin": 28.791666666666668,
+   "voces": [
+    {
+     "duracion": 4.926,
+     "oido": "Hace una tarde como para no estar sentado en la casa con los ojos en el techo como tú estás",
+     "personaje": "Hermana",
+     "recorte": 1.064,
+     "similitud": 1.0,
+     "texto": "Hace una tarde como para no estar sentado en la casa con los ojos en el techo como tú estás.",
+     "audio": "voces/f9567a37bb73ef398d0c.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 25
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Pienso.",
+   "inicio": 29.208333333333332,
+   "fin": 29.541666666666668,
+   "voces": [
+    {
+     "duracion": 0.33,
+     "oido": "Pienso.",
+     "personaje": "Carlos",
+     "recorte": 0.177,
+     "similitud": 1.0,
+     "texto": "Pienso.",
+     "audio": "voces/39c8c1b5e7c0082c52dc.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 27
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Si yo fuera un hombre como tú no pensaría, nunca. Me gustaría andar, irme a los ríos, trepar a los árboles.",
+   "inicio": 29.958333333333332,
+   "fin": 36.958333333333336,
+   "voces": [
+    {
+     "duracion": 7.012,
+     "oido": "Si yo fuera un hombre como tú, no pensaría, nunca, me gustaría andar, irme a los ríos, trepar a los árboles...",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Si yo fuera un hombre como tú no pensaría, nunca. Me gustaría andar, irme a los ríos, trepar a los árboles.",
+     "audio": "voces/9d5192c6f68d041737cb.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 29
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "¿Y por qué no lo haces?",
+   "inicio": 37.375,
+   "fin": 41.416666666666664,
+   "voces": [
+    {
+     "duracion": 4.049,
+     "oido": "Y por qué no lo haces?",
+     "personaje": "Carlos",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "¿Y por qué no lo haces?",
+     "audio": "voces/81ae2664b4f830e2d8ad.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 31
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Porque soy mujer. Y me conformo con ser mujer. Por mi gusto, tiraría a la jabalina, pero debo endulzar naranjas. Debo y quiero.",
+   "inicio": 41.833333333333336,
+   "fin": 51.583333333333336,
+   "voces": [
+    {
+     "duracion": 9.745,
+     "oido": "porque soy mujer y me conformo con ser mujer por mi gusto tiraría la jabalina pero debo endulzar naranjas debo y quiero",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 0.992,
+     "texto": "Porque soy mujer. Y me conformo con ser mujer. Por mi gusto, tiraría a la jabalina, pero debo endulzar naranjas. Debo y quiero.",
+     "audio": "voces/85f2bfe568e6af0f8e67.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 33
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Y quieres.",
+   "inicio": 51.958333333333336,
+   "fin": 52.291666666666664,
+   "voces": [
+    {
+     "duracion": 0.348,
+     "oido": "¿Y quieres?",
+     "personaje": "Carlos",
+     "recorte": 0.256,
+     "similitud": 1.0,
+     "texto": "Y quieres.",
+     "audio": "voces/a8097957b411fc069df6.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 35
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Sí. No me rebelo contra nada. ¿No quieres tocar el piano?",
+   "inicio": 52.708333333333336,
+   "fin": 57.25,
+   "voces": [
+    {
+     "duracion": 4.551,
+     "oido": "Sí, no me revelo contra nada. ¿No quieres tocar el piano?",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 0.981,
+     "texto": "Sí. No me rebelo contra nada. ¿No quieres tocar el piano?",
+     "audio": "voces/e2287845a6b5eb7fe4b3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 37
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No.",
+   "inicio": 57.666666666666664,
+   "fin": 57.75,
+   "voces": [
+    {
+     "duracion": 0.101,
+     "oido": "No.",
+     "personaje": "Carlos",
+     "recorte": 1.469,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7ab9a2e07d5c886fb49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 39
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Esperas a alguien?",
+   "inicio": 60.958333333333336,
+   "fin": 62.333333333333336,
+   "voces": [
+    {
+     "duracion": 1.36,
+     "oido": "¿Esperas a alguien?",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "¿Esperas a alguien?",
+     "audio": "voces/11211f4a7c0b97b16a38.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 45
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Al cartero.",
+   "inicio": 62.708333333333336,
+   "fin": 63.166666666666664,
+   "voces": [
+    {
+     "duracion": 0.463,
+     "oido": "Al cartero.",
+     "personaje": "Carlos",
+     "recorte": 0.412,
+     "similitud": 1.0,
+     "texto": "Al cartero.",
+     "audio": "voces/3e1254329a1c55b60688.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 47
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "El cartero pasa a las cuatro. Siempre ha pasado a las cuatro.",
+   "inicio": 63.583333333333336,
+   "fin": 67.83333333333333,
+   "voces": [
+    {
+     "duracion": 4.245,
+     "oido": "El cartero pasa a las cuatro. Siempre ha pasado a las cuatro.",
+     "personaje": "Hermana",
+     "recorte": 0.315,
+     "similitud": 1.0,
+     "texto": "El cartero pasa a las cuatro. Siempre ha pasado a las cuatro.",
+     "audio": "voces/8e6bab5b8c98690349c7.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 49
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ya lo sé.",
+   "inicio": 68.20833333333333,
+   "fin": 68.54166666666667,
+   "voces": [
+    {
+     "duracion": 0.336,
+     "oido": "Ya lo sé.",
+     "personaje": "Carlos",
+     "recorte": 0.511,
+     "similitud": 1.0,
+     "texto": "Ya lo sé.",
+     "audio": "voces/0f2157de5afa9cd71fb3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 51
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Entonces, ¿para qué miras? Las he cortado en el camino. Papá dice que el azahar dentro de la casa da dolor de cabeza.",
+   "inicio": 68.95833333333333,
+   "fin": 76.0,
+   "voces": [
+    {
+     "duracion": 7.021,
+     "oido": "Entonces, ¿para qué miras? Las he cortado en el camino. Papá dice que la zajar dentro de la casa da dolor de cabeza.",
+     "personaje": "Hermana",
+     "recorte": 0.151,
+     "similitud": 0.978,
+     "texto": "Entonces, ¿para qué miras? Las he cortado en el camino. Papá dice que el azahar dentro de la casa da dolor de cabeza.",
+     "audio": "voces/637cb8d840d823ce9e19.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 53
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Qué carta es?",
+   "inicio": 77.58333333333333,
+   "fin": 78.58333333333333,
+   "voces": [
+    {
+     "duracion": 1.012,
+     "oido": "¿Qué carta es?",
+     "personaje": "Hermana",
+     "recorte": 0.146,
+     "similitud": 1.0,
+     "texto": "¿Qué carta es?",
+     "audio": "voces/d172ce4ca240bd17f5ce.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 57
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ninguna. Una tontería del Casino.",
+   "inicio": 79.0,
+   "fin": 82.45833333333333,
+   "voces": [
+    {
+     "duracion": 3.458,
+     "oido": "Ninguna. Una tontería del casino.",
+     "personaje": "Carlos",
+     "recorte": 0.544,
+     "similitud": 1.0,
+     "texto": "Ninguna. Una tontería del Casino.",
+     "audio": "voces/f78da572ac05a98b2449.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 59
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Te has hecho socio?",
+   "inicio": 82.875,
+   "fin": 83.83333333333333,
+   "voces": [
+    {
+     "duracion": 0.938,
+     "oido": "¿Te has hecho socio?",
+     "personaje": "Hermana",
+     "recorte": 0.383,
+     "similitud": 1.0,
+     "texto": "¿Te has hecho socio?",
+     "audio": "voces/332d264fa8fe99f8a5d2.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 61
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Me han propuesto.",
+   "inicio": 84.20833333333333,
+   "fin": 84.83333333333333,
+   "voces": [
+    {
+     "duracion": 0.634,
+     "oido": "Me han propuesto.",
+     "personaje": "Carlos",
+     "recorte": 0.541,
+     "similitud": 1.0,
+     "texto": "Me han propuesto.",
+     "audio": "voces/9bd29a06755a2d29e43d.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 63
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Quién?",
+   "inicio": 85.25,
+   "fin": 85.54166666666667,
+   "voces": [
+    {
+     "duracion": 0.277,
+     "oido": "¿Quién?",
+     "personaje": "Hermana",
+     "recorte": 0.518,
+     "similitud": 1.0,
+     "texto": "¿Quién?",
+     "audio": "voces/c04bc988fdbce2fce66f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 65
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Fernando. Y José Manuel.",
+   "inicio": 85.91666666666667,
+   "fin": 88.04166666666667,
+   "voces": [
+    {
+     "duracion": 2.141,
+     "oido": "Fernando y José Manuel.",
+     "personaje": "Carlos",
+     "recorte": 0.472,
+     "similitud": 1.0,
+     "texto": "Fernando. Y José Manuel.",
+     "audio": "voces/3bb8785d6ad35cb8d146.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 67
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿José Manuel? Si José Manuel no te deja ni el paraguas.",
+   "inicio": 88.45833333333333,
+   "fin": 93.83333333333333,
+   "voces": [
+    {
+     "duracion": 5.385,
+     "oido": "José Manuel si José Manuel no te deja ni el paraguas",
+     "personaje": "Hermana",
+     "recorte": 0.471,
+     "similitud": 1.0,
+     "texto": "¿José Manuel? Si José Manuel no te deja ni el paraguas.",
+     "audio": "voces/94bcca59fd914bfb3ca4.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 69
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Esta vez ha firmado. Delante de mí. Con la pluma de papá.",
+   "inicio": 94.25,
+   "fin": 99.08333333333333,
+   "voces": [
+    {
+     "duracion": 4.839,
+     "oido": "Esta vez afirmado, delante de mí, con la pluma de papá.",
+     "personaje": "Carlos",
+     "recorte": 0.518,
+     "similitud": 0.981,
+     "texto": "Esta vez ha firmado. Delante de mí. Con la pluma de papá.",
+     "audio": "voces/481a40a9131a7103f175.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 71
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Entonces, ¿qué miedo tienes?",
+   "inicio": 99.5,
+   "fin": 102.16666666666667,
+   "voces": [
+    {
+     "duracion": 2.647,
+     "oido": "Entonces, ¿qué miedo tienes?",
+     "personaje": "Hermana",
+     "recorte": 0.341,
+     "similitud": 1.0,
+     "texto": "Entonces, ¿qué miedo tienes?",
+     "audio": "voces/3079d94c0603b19e4cf1.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 73
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ninguno.",
+   "inicio": 102.54166666666667,
+   "fin": 102.91666666666667,
+   "voces": [
+    {
+     "duracion": 0.37,
+     "oido": "ninguno.",
+     "personaje": "Carlos",
+     "recorte": 0.313,
+     "similitud": 1.0,
+     "texto": "Ninguno.",
+     "audio": "voces/10d3999637dfefe1cd8c.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 75
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Tienes las manos cerradas.",
+   "inicio": 103.29166666666667,
+   "fin": 106.25,
+   "voces": [
+    {
+     "duracion": 2.953,
+     "oido": "Tienes las manos cerradas.",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Tienes las manos cerradas.",
+     "audio": "voces/2088d4ba9960f8608cf3.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 77
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ha estado mi nombre quince días en el tablón. Al lado del aviso de la verbena.",
+   "inicio": 109.625,
+   "fin": 115.04166666666667,
+   "voces": [
+    {
+     "duracion": 5.41,
+     "oido": "Ha estado mi nombre quince días en el tablón al lado del aviso de la verbena",
+     "personaje": "Carlos",
+     "recorte": 0.408,
+     "similitud": 1.0,
+     "texto": "Ha estado mi nombre quince días en el tablón. Al lado del aviso de la verbena.",
+     "audio": "voces/dd9bc8ba00f831a2c753.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 82
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Y qué? También ponen el nombre de los novios en la puerta de la iglesia.",
+   "inicio": 115.41666666666667,
+   "fin": 118.91666666666667,
+   "voces": [
+    {
+     "duracion": 3.518,
+     "oido": "¿Y qué? También ponen el nombre de los novios en la puerta de la iglesia.",
+     "personaje": "Hermana",
+     "recorte": 1.686,
+     "similitud": 1.0,
+     "texto": "¿Y qué? También ponen el nombre de los novios en la puerta de la iglesia.",
+     "audio": "voces/a4d389e7f1c161f28dca.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 84
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí. Lo mismo.",
+   "inicio": 119.33333333333333,
+   "fin": 121.75,
+   "voces": [
+    {
+     "duracion": 2.435,
+     "oido": "Sí, lo mismo.",
+     "personaje": "Carlos",
+     "recorte": 0.177,
+     "similitud": 1.0,
+     "texto": "Sí. Lo mismo.",
+     "audio": "voces/771edbf8471d1fc6cf82.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 86
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Es la leche.",
+   "inicio": 126.66666666666667,
+   "fin": 127.83333333333333,
+   "voces": [
+    {
+     "duracion": 1.15,
+     "oido": "Es la leche.",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Es la leche.",
+     "audio": "voces/df7573dec4adf4c01dd8.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 96
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí.",
+   "inicio": 128.20833333333334,
+   "fin": 128.41666666666666,
+   "voces": [
+    {
+     "duracion": 0.224,
+     "oido": "Sí.",
+     "personaje": "Carlos",
+     "recorte": 0.144,
+     "similitud": 1.0,
+     "texto": "Sí.",
+     "audio": "voces/999f9f4e34799fdbf6aa.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 98
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "¿Toco yo?",
+   "inicio": 133.66666666666666,
+   "fin": 134.25,
+   "voces": [
+    {
+     "duracion": 0.593,
+     "oido": "¿Toco yo?",
+     "personaje": "Hermana",
+     "recorte": 0.517,
+     "similitud": 1.0,
+     "texto": "¿Toco yo?",
+     "audio": "voces/5b091b2d6482faaf6c60.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 106
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Si quieres.",
+   "inicio": 134.66666666666666,
+   "fin": 135.08333333333334,
+   "voces": [
+    {
+     "duracion": 0.42,
+     "oido": "Si quieres.",
+     "personaje": "Carlos",
+     "recorte": 0.191,
+     "similitud": 1.0,
+     "texto": "Si quieres.",
+     "audio": "voces/1eff77ffe5fc4a397d59.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 108
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Está desafinado desde el invierno. Nadie lo toca más que tú.",
+   "inicio": 143.58333333333334,
+   "fin": 149.0,
+   "voces": [
+    {
+     "duracion": 5.427,
+     "oido": "Está desafinado desde el invierno. Nadie lo toca más que tú.",
+     "personaje": "Hermana",
+     "recorte": 0.242,
+     "similitud": 1.0,
+     "texto": "Está desafinado desde el invierno. Nadie lo toca más que tú.",
+     "audio": "voces/dfc97e2df2fcd5ef0c0e.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 115
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Que venga el afinador.",
+   "inicio": 149.41666666666666,
+   "fin": 150.66666666666666,
+   "voces": [
+    {
+     "duracion": 1.23,
+     "oido": "Que venga el afinador",
+     "personaje": "Carlos",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Que venga el afinador.",
+     "audio": "voces/79e8fe82562eb1109335.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 117
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Viene los jueves.",
+   "inicio": 151.04166666666666,
+   "fin": 151.95833333333334,
+   "voces": [
+    {
+     "duracion": 0.909,
+     "oido": "Viene los jueves.",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Viene los jueves.",
+     "audio": "voces/b589a75482893cf1ac1a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 119
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Ahí está. ¿No bajas?",
+   "inicio": 159.125,
+   "fin": 162.66666666666666,
+   "voces": [
+    {
+     "duracion": 3.56,
+     "oido": "Ahí está. ¿No bajas?",
+     "personaje": "Hermana",
+     "recorte": 0.519,
+     "similitud": 1.0,
+     "texto": "Ahí está. ¿No bajas?",
+     "audio": "voces/6a49ad5d2d0e838f75cc.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 128
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "No.",
+   "inicio": 163.08333333333334,
+   "fin": 163.16666666666666,
+   "voces": [
+    {
+     "duracion": 0.101,
+     "oido": "No.",
+     "personaje": "Carlos",
+     "recorte": 1.469,
+     "similitud": 1.0,
+     "texto": "No.",
+     "audio": "voces/7ab9a2e07d5c886fb49a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 130
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Ha ido al despacho.",
+   "inicio": 168.0,
+   "fin": 169.0,
+   "voces": [
+    {
+     "duracion": 0.989,
+     "oido": "Ha ido al despacho.",
+     "personaje": "Hermana",
+     "recorte": 0.38,
+     "similitud": 1.0,
+     "texto": "Ha ido al despacho.",
+     "audio": "voces/0b65721964672e82507f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 139
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Sí.",
+   "inicio": 169.375,
+   "fin": 169.58333333333334,
+   "voces": [
+    {
+     "duracion": 0.224,
+     "oido": "Sí.",
+     "personaje": "Carlos",
+     "recorte": 0.144,
+     "similitud": 1.0,
+     "texto": "Sí.",
+     "audio": "voces/999f9f4e34799fdbf6aa.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 141
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Tus cartas te las suben aquí.",
+   "inicio": 170.0,
+   "fin": 171.58333333333334,
+   "voces": [
+    {
+     "duracion": 1.603,
+     "oido": "¿Tus cartas te las suben aquí?",
+     "personaje": "Hermana",
+     "recorte": 0.19,
+     "similitud": 1.0,
+     "texto": "Tus cartas te las suben aquí.",
+     "audio": "voces/f4d67aec3b3201f6433f.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 143
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Esa no es mía. Es de papá.",
+   "inicio": 172.0,
+   "fin": 175.45833333333334,
+   "voces": [
+    {
+     "duracion": 3.472,
+     "oido": "Esa no es mía, es de papá.",
+     "personaje": "Carlos",
+     "recorte": 0.493,
+     "similitud": 1.0,
+     "texto": "Esa no es mía. Es de papá.",
+     "audio": "voces/e912ca53819f279c646a.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 145
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Si es del Casino...",
+   "inicio": 175.875,
+   "fin": 177.20833333333334,
+   "voces": [
+    {
+     "duracion": 1.315,
+     "oido": "si es del casino",
+     "personaje": "Hermana",
+     "recorte": 0.0,
+     "similitud": 1.0,
+     "texto": "Si es del Casino...",
+     "audio": "voces/d65e61bc3e9998001555.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 147
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Del Casino a papá. No tengo veintitrés años. Hasta los veintitrés años soy de papá.",
+   "inicio": 177.58333333333334,
+   "fin": 184.75,
+   "voces": [
+    {
+     "duracion": 7.178,
+     "oido": "del casino a papá no tengo 23 años hasta los 23 años soy de papá",
+     "personaje": "Carlos",
+     "recorte": 0.51,
+     "similitud": 0.833,
+     "texto": "Del Casino a papá. No tengo veintitrés años. Hasta los veintitrés años soy de papá.",
+     "audio": "voces/79b953eb29cf2c2d01bb.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 149
+  },
+  {
+   "personaje": "Hermana",
+   "nombre": "HERMANA",
+   "texto": "Estará leyendo el periódico. Siempre lee primero el periódico.",
+   "inicio": 193.08333333333334,
+   "fin": 196.41666666666666,
+   "voces": [
+    {
+     "duracion": 3.327,
+     "oido": "Estará leyendo el periódico. Siempre lee primero el periódico.",
+     "personaje": "Hermana",
+     "recorte": 0.116,
+     "similitud": 1.0,
+     "texto": "Estará leyendo el periódico. Siempre lee primero el periódico.",
+     "audio": "voces/c87bd49d2dab51fb1177.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 155
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Siempre.",
+   "inicio": 196.79166666666666,
+   "fin": 197.20833333333334,
+   "voces": [
+    {
+     "duracion": 0.399,
+     "oido": "Siempre.",
+     "personaje": "Carlos",
+     "recorte": 1.508,
+     "similitud": 1.0,
+     "texto": "Siempre.",
+     "audio": "voces/8177f942f19d9f2410b0.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 157
+  },
+  {
+   "personaje": "Criado",
+   "nombre": "CRIADO",
+   "texto": "Dice el señor que vaya el señorito al despacho.",
+   "inicio": 203.16666666666666,
+   "fin": 208.04166666666666,
+   "voces": [
+    {
+     "duracion": 4.87,
+     "oido": "Dice el señor que vaya el señorito al despacho. Manda el señor.",
+     "personaje": "Criado",
+     "recorte": 0.0,
+     "similitud": 0.86,
+     "texto": "Dice el señor que vaya el señorito al despacho.",
+     "audio": "voces/69ee3ad32fbc4070d1df.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 169
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Ya voy.",
+   "inicio": 208.41666666666666,
+   "fin": 210.08333333333334,
+   "voces": [
+    {
+     "duracion": 1.647,
+     "oido": "Ya. Voy.",
+     "personaje": "Carlos",
+     "recorte": 0.16,
+     "similitud": 1.0,
+     "texto": "Ya voy.",
+     "audio": "voces/931fbe4aa1d670fd2c86.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 171
+  },
+  {
+   "personaje": "Carlos",
+   "nombre": "CARLOS",
+   "texto": "Quita el azahar. A papá le da dolor de cabeza.",
+   "inicio": 216.08333333333334,
+   "fin": 220.125,
+   "voces": [
+    {
+     "duracion": 4.054,
+     "oido": "quítale a Zahar, a papá le da dolor de cabeza",
+     "personaje": "Carlos",
+     "recorte": 0.476,
+     "similitud": 0.932,
+     "texto": "Quita el azahar. A papá le da dolor de cabeza.",
+     "audio": "voces/05d24b12daa019f61f78.mp3"
+    }
+   ],
+   "off": false,
+   "linea": 178
+  }
+ ],
+ "acciones": [
+  {
+   "persona": "Carlos",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 5.0,
+   "fin": 6.0,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.05,
+      1.1
+     ],
+     [
+      2.55,
+      0.0
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "balcón"
+   },
+   "inicio": 6.0,
+   "fin": 9.416666666666666,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      5.0,
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "calle"
+   },
+   "inicio": 9.416666666666666,
+   "fin": 10.916666666666666,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      2.55,
+      0.0
+     ],
+     [
+      1.1618,
+      -1.12
+     ],
+     [
+      -2.2,
+      -1.2
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": -1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-puerta"
+   },
+   "inicio": 10.916666666666666,
+   "fin": 13.125,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "dudar",
+   "args": {},
+   "nombres": {},
+   "inicio": 13.125,
+   "fin": 14.125,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -2.2,
+      -1.2
+     ],
+     [
+      -1.05,
+      1.1
+     ]
+    ],
+    "angulo_inicial": -1.5708,
+    "angulo_final": 0.0,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "diván-izq"
+   },
+   "inicio": 14.125,
+   "fin": 16.458333333333332,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 16.458333333333332,
+   "fin": 17.458333333333332,
+   "linea": 15,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 17.458333333333332,
+   "fin": 17.958333333333332,
+   "linea": 17,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.95,
+      -1.2
+     ],
+     [
+      -1.9500000000067463,
+      -1.1999963267948965
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta-izq"
+   },
+   "inicio": 17.458333333333332,
+   "fin": 18.375,
+   "linea": 17,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 17.458333333333332,
+   "fin": 18.708333333333332,
+   "linea": 17,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.9500000000067463,
+      -1.1999963267948965
+     ],
+     [
+      -1.35,
+      -0.55
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 2.96,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "centro"
+   },
+   "inicio": 18.375,
+   "fin": 19.166666666666668,
+   "linea": 17,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 19.125,
+   "fin": 19.208333333333332,
+   "linea": 19,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 19.625,
+   "fin": 20.125,
+   "linea": 21,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 19.625,
+   "fin": 21.375,
+   "linea": 21,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 21.75,
+   "fin": 23.5,
+   "linea": 23,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 21.75,
+   "fin": 22.25,
+   "linea": 23,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 23.875,
+   "fin": 24.375,
+   "linea": 25,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 23.875,
+   "fin": 28.791666666666668,
+   "linea": 25,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 29.208333333333332,
+   "fin": 29.541666666666668,
+   "linea": 27,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 29.208333333333332,
+   "fin": 29.708333333333332,
+   "linea": 27,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 29.958333333333332,
+   "fin": 30.458333333333332,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 29.958333333333332,
+   "fin": 36.958333333333336,
+   "linea": 29,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 37.375,
+   "fin": 41.416666666666664,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 37.375,
+   "fin": 37.875,
+   "linea": 31,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 41.833333333333336,
+   "fin": 42.333333333333336,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 41.833333333333336,
+   "fin": 51.583333333333336,
+   "linea": 33,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 51.958333333333336,
+   "fin": 52.291666666666664,
+   "linea": 35,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 51.958333333333336,
+   "fin": 52.458333333333336,
+   "linea": 35,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 52.708333333333336,
+   "fin": 53.208333333333336,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 52.708333333333336,
+   "fin": 57.25,
+   "linea": 37,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 57.666666666666664,
+   "fin": 57.75,
+   "linea": 39,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 57.666666666666664,
+   "fin": 58.166666666666664,
+   "linea": 39,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      2.55,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "balcón"
+   },
+   "inicio": 58.958333333333336,
+   "fin": 60.958333333333336,
+   "linea": 43,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 60.958333333333336,
+   "fin": 61.458333333333336,
+   "linea": 45,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 60.958333333333336,
+   "fin": 62.333333333333336,
+   "linea": 45,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 62.708333333333336,
+   "fin": 63.166666666666664,
+   "linea": 47,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 62.708333333333336,
+   "fin": 63.208333333333336,
+   "linea": 47,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 63.583333333333336,
+   "fin": 64.08333333333333,
+   "linea": 49,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 63.583333333333336,
+   "fin": 67.83333333333333,
+   "linea": 49,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 68.20833333333333,
+   "fin": 68.54166666666667,
+   "linea": 51,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 68.20833333333333,
+   "fin": 68.70833333333333,
+   "linea": 51,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 68.95833333333333,
+   "fin": 69.45833333333333,
+   "linea": 53,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.35,
+      -0.55
+     ],
+     [
+      0.05,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": 2.96,
+    "angulo_final": 2.4,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "junto-mesa"
+   },
+   "inicio": 68.95833333333333,
+   "fin": 70.29166666666667,
+   "linea": 53,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 68.95833333333333,
+   "fin": 76.0,
+   "linea": 53,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "sombrero",
+    "pos": [
+     0.38,
+     -0.6,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "sombrero",
+    "marca": "mesa-sombrero"
+   },
+   "inicio": 70.29166666666667,
+   "fin": 71.5,
+   "linea": 53,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "cesto",
+    "pos": [
+     0.85,
+     -0.3,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "cesto",
+    "marca": "mesa-cesto"
+   },
+   "inicio": 71.5,
+   "fin": 72.70833333333333,
+   "linea": 53,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 77.58333333333333,
+   "fin": 78.08333333333333,
+   "linea": 57,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "azahar",
+    "pos": [
+     0.65,
+     -0.35,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "azahar",
+    "marca": "mesa"
+   },
+   "inicio": 77.58333333333333,
+   "fin": 78.79166666666667,
+   "linea": 57,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 77.58333333333333,
+   "fin": 78.58333333333333,
+   "linea": 57,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 79.0,
+   "fin": 82.45833333333333,
+   "linea": 59,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 79.0,
+   "fin": 79.5,
+   "linea": 59,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 82.875,
+   "fin": 83.375,
+   "linea": 61,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.05,
+      -1.0
+     ],
+     [
+      -1.35,
+      -0.55
+     ]
+    ],
+    "angulo_inicial": 2.4,
+    "angulo_final": 2.96,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "centro"
+   },
+   "inicio": 82.875,
+   "fin": 84.20833333333333,
+   "linea": 61,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 82.875,
+   "fin": 83.83333333333333,
+   "linea": 61,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 84.20833333333333,
+   "fin": 84.83333333333333,
+   "linea": 63,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 84.20833333333333,
+   "fin": 84.70833333333333,
+   "linea": 63,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 85.25,
+   "fin": 85.75,
+   "linea": 65,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 85.25,
+   "fin": 85.54166666666667,
+   "linea": 65,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 85.91666666666667,
+   "fin": 88.04166666666667,
+   "linea": 67,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 85.91666666666667,
+   "fin": 86.41666666666667,
+   "linea": 67,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 88.45833333333333,
+   "fin": 88.95833333333333,
+   "linea": 69,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 88.45833333333333,
+   "fin": 93.83333333333333,
+   "linea": 69,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 94.25,
+   "fin": 99.08333333333333,
+   "linea": 71,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 94.25,
+   "fin": 94.75,
+   "linea": 71,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 99.5,
+   "fin": 100.0,
+   "linea": 73,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 99.5,
+   "fin": 102.16666666666667,
+   "linea": 73,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 102.54166666666667,
+   "fin": 102.91666666666667,
+   "linea": 75,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 102.54166666666667,
+   "fin": 103.04166666666667,
+   "linea": 75,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 103.29166666666667,
+   "fin": 103.79166666666667,
+   "linea": 77,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 103.29166666666667,
+   "fin": 106.25,
+   "linea": 77,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "mirarse-manos"
+   },
+   "nombres": {
+    "gesto": "mirarse-manos"
+   },
+   "inicio": 106.625,
+   "fin": 109.625,
+   "linea": 80,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 109.625,
+   "fin": 115.04166666666667,
+   "linea": 82,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 109.625,
+   "fin": 110.125,
+   "linea": 82,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 115.41666666666667,
+   "fin": 115.91666666666667,
+   "linea": 84,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 115.41666666666667,
+   "fin": 118.91666666666667,
+   "linea": 84,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 119.33333333333333,
+   "fin": 121.75,
+   "linea": 86,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 119.33333333333333,
+   "fin": 119.83333333333333,
+   "linea": 86,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 122.16666666666667,
+   "fin": 122.66666666666667,
+   "linea": 91,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 126.66666666666667,
+   "fin": 127.16666666666667,
+   "linea": 96,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 126.66666666666667,
+   "fin": 127.83333333333333,
+   "linea": 96,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 128.20833333333334,
+   "fin": 128.41666666666666,
+   "linea": 98,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 128.20833333333334,
+   "fin": 128.70833333333334,
+   "linea": 98,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 128.83333333333334,
+   "fin": 129.83333333333334,
+   "linea": 100,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "coger",
+   "args": {
+    "objeto": "libro",
+    "pos": [
+     -1.95,
+     1.3,
+     0.63
+    ]
+   },
+   "nombres": {
+    "objeto": "libro"
+   },
+   "inicio": 129.83333333333334,
+   "fin": 131.04166666666666,
+   "linea": 104,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.35,
+      -0.55
+     ],
+     [
+      0.05,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": 2.96,
+    "angulo_final": 2.4,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "junto-mesa"
+   },
+   "inicio": 129.83333333333334,
+   "fin": 131.16666666666666,
+   "linea": 103,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "leer-periodico"
+   },
+   "nombres": {
+    "gesto": "leer-periodico"
+   },
+   "inicio": 131.04166666666666,
+   "fin": 134.04166666666666,
+   "linea": 104,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "tocar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      0.6,
+      -0.4,
+      0.89
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "búcaro"
+   },
+   "inicio": 131.16666666666666,
+   "fin": 133.66666666666666,
+   "linea": 103,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 133.66666666666666,
+   "fin": 134.25,
+   "linea": 106,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 134.66666666666666,
+   "fin": 135.08333333333334,
+   "linea": 108,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 134.66666666666666,
+   "fin": 135.16666666666666,
+   "linea": 108,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.05,
+      -1.0
+     ],
+     [
+      -0.0403,
+      -0.9288
+     ],
+     [
+      -0.0403,
+      0.1288
+     ],
+     [
+      0.7318,
+      0.87
+     ],
+     [
+      1.2369,
+      1.46
+     ],
+     [
+      1.5,
+      1.45
+     ]
+    ],
+    "angulo_inicial": 2.4,
+    "angulo_final": -3.1416,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-piano"
+   },
+   "inicio": 135.5,
+   "fin": 138.5,
+   "linea": 111,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "sentarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 138.5,
+   "fin": 139.5,
+   "linea": 111,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "teclado"
+   },
+   "nombres": {
+    "gesto": "teclado"
+   },
+   "inicio": 139.5,
+   "fin": 143.0,
+   "linea": 113,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 143.58333333333334,
+   "fin": 144.08333333333334,
+   "linea": 115,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 143.58333333333334,
+   "fin": 149.0,
+   "linea": 115,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 149.41666666666666,
+   "fin": 150.66666666666666,
+   "linea": 117,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 149.41666666666666,
+   "fin": 149.91666666666666,
+   "linea": 117,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 151.04166666666666,
+   "fin": 151.54166666666666,
+   "linea": 119,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "teclado"
+   },
+   "nombres": {
+    "gesto": "teclado"
+   },
+   "inicio": 151.04166666666666,
+   "fin": 152.04166666666666,
+   "linea": 119,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 151.04166666666666,
+   "fin": 151.95833333333334,
+   "linea": 119,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 159.125,
+   "fin": 159.625,
+   "linea": 128,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 159.125,
+   "fin": 162.66666666666666,
+   "linea": 128,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 163.08333333333334,
+   "fin": 163.16666666666666,
+   "linea": 130,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 163.08333333333334,
+   "fin": 163.58333333333334,
+   "linea": 130,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 168.0,
+   "fin": 168.5,
+   "linea": 139,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 168.0,
+   "fin": 169.0,
+   "linea": 139,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 169.375,
+   "fin": 169.58333333333334,
+   "linea": 141,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 169.375,
+   "fin": 169.875,
+   "linea": 141,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 170.0,
+   "fin": 170.5,
+   "linea": 143,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 170.0,
+   "fin": 171.58333333333334,
+   "linea": 143,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 172.0,
+   "fin": 175.45833333333334,
+   "linea": 145,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 172.0,
+   "fin": 172.5,
+   "linea": 145,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 175.875,
+   "fin": 176.375,
+   "linea": 147,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 175.875,
+   "fin": 177.20833333333334,
+   "linea": 147,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 177.58333333333334,
+   "fin": 184.75,
+   "linea": 149,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 177.58333333333334,
+   "fin": 178.08333333333334,
+   "linea": 149,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 186.66666666666666,
+   "fin": 187.66666666666666,
+   "linea": 154,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      1.5,
+      1.45
+     ],
+     [
+      1.2369,
+      1.46
+     ],
+     [
+      0.7318,
+      0.87
+     ],
+     [
+      -0.0403,
+      0.1288
+     ],
+     [
+      -0.0403,
+      -0.9288
+     ],
+     [
+      0.05,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": -3.1416,
+    "angulo_final": 2.4,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "junto-mesa"
+   },
+   "inicio": 187.66666666666666,
+   "fin": 190.66666666666666,
+   "linea": 154,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "coger",
+   "args": {
+    "objeto": "sombrero",
+    "pos": [
+     0.38,
+     -0.6,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "sombrero"
+   },
+   "inicio": 190.66666666666666,
+   "fin": 191.875,
+   "linea": 154,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "dejar",
+   "args": {
+    "objeto": "sombrero",
+    "pos": [
+     0.38,
+     -0.6,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "sombrero",
+    "marca": "mesa-sombrero"
+   },
+   "inicio": 191.875,
+   "fin": 193.08333333333334,
+   "linea": 154,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    }
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 193.08333333333334,
+   "fin": 193.58333333333334,
+   "linea": 155,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 193.08333333333334,
+   "fin": 196.41666666666666,
+   "linea": 155,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 196.79166666666666,
+   "fin": 197.20833333333334,
+   "linea": 157,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 196.79166666666666,
+   "fin": 197.29166666666666,
+   "linea": 157,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.95,
+      -1.2,
+      0.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "puerta-izq"
+   },
+   "inicio": 198.375,
+   "fin": 200.375,
+   "linea": 163,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "punto",
+     "pos": [
+      -2.95,
+      -1.2,
+      0.0
+     ]
+    }
+   },
+   "nombres": {
+    "objetivo": "puerta-izq"
+   },
+   "inicio": 198.375,
+   "fin": 200.375,
+   "linea": 164,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 203.16666666666666,
+   "fin": 203.66666666666666,
+   "linea": 169,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "entrar",
+   "args": {
+    "ruta": [
+     [
+      -2.95,
+      -1.2
+     ],
+     [
+      -1.9500000000067463,
+      -1.1999963267948965
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "puerta": "puerta-izq"
+   },
+   "inicio": 203.16666666666666,
+   "fin": 204.08333333333334,
+   "linea": 169,
+   "auto": false
+  },
+  {
+   "persona": "Criado",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 203.16666666666666,
+   "fin": 208.04166666666666,
+   "linea": 169,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Criado"
+    }
+   },
+   "nombres": {
+    "objetivo": "Criado"
+   },
+   "inicio": 203.16666666666666,
+   "fin": 203.66666666666666,
+   "linea": 169,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 208.41666666666666,
+   "fin": 210.08333333333334,
+   "linea": 171,
+   "auto": true
+  },
+  {
+   "persona": "Criado",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 208.41666666666666,
+   "fin": 208.91666666666666,
+   "linea": 171,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 208.41666666666666,
+   "fin": 208.91666666666666,
+   "linea": 171,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "levantarse",
+   "args": {
+    "asiento": 0.47
+   },
+   "nombres": {},
+   "inicio": 210.45833333333334,
+   "fin": 211.45833333333334,
+   "linea": 175,
+   "auto": false
+  },
+  {
+   "persona": "Criado",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -1.9500000000067463,
+      -1.1999963267948965
+     ],
+     [
+      -2.95,
+      -1.2
+     ],
+     [
+      -3.949999999993254,
+      -1.2000036732051034
+     ]
+    ],
+    "angulo_inicial": 1.5708,
+    "angulo_final": 4.712392653589793
+   },
+   "nombres": {
+    "puerta": "puerta-izq"
+   },
+   "inicio": 210.45833333333334,
+   "fin": 212.29166666666666,
+   "linea": 174,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "gesto",
+   "args": {
+    "gesto": "abrocharse"
+   },
+   "nombres": {
+    "gesto": "abrocharse"
+   },
+   "inicio": 211.45833333333334,
+   "fin": 212.95833333333334,
+   "linea": 175,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      -1.05,
+      1.1
+     ],
+     [
+      -2.2,
+      -1.2
+     ]
+    ],
+    "angulo_inicial": 0.0,
+    "angulo_final": -1.5708,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "ante-puerta"
+   },
+   "inicio": 212.95833333333334,
+   "fin": 215.29166666666666,
+   "linea": 175,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "girarse",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Hermana"
+    },
+    "angulo_inicial": -1.5708,
+    "angulo_final": 1.659452208662334
+   },
+   "nombres": {
+    "objetivo": "Hermana"
+   },
+   "inicio": 215.29166666666666,
+   "fin": 216.08333333333334,
+   "linea": 176,
+   "auto": false
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "hablar",
+   "args": {},
+   "nombres": {},
+   "inicio": 216.08333333333334,
+   "fin": 220.125,
+   "linea": 178,
+   "auto": true
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "mirar",
+   "args": {
+    "objetivo": {
+     "tipo": "persona",
+     "nombre": "Carlos"
+    }
+   },
+   "nombres": {
+    "objetivo": "Carlos"
+   },
+   "inicio": 216.08333333333334,
+   "fin": 216.58333333333334,
+   "linea": 178,
+   "auto": true
+  },
+  {
+   "persona": "Carlos",
+   "verbo": "salir",
+   "args": {
+    "ruta": [
+     [
+      -2.2,
+      -1.2
+     ],
+     [
+      -2.95,
+      -1.2
+     ],
+     [
+      -3.949999999993254,
+      -1.2000036732051034
+     ]
+    ],
+    "angulo_inicial": 1.659452208662334,
+    "angulo_final": 4.712392653589793
+   },
+   "nombres": {
+    "puerta": "puerta-izq"
+   },
+   "inicio": 220.54166666666666,
+   "fin": 222.125,
+   "linea": 180,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "andar",
+   "args": {
+    "ruta": [
+     [
+      0.05,
+      -1.0
+     ],
+     [
+      0.05,
+      -1.0
+     ]
+    ],
+    "angulo_inicial": 2.4,
+    "angulo_final": 2.4,
+    "suelo": 0.0
+   },
+   "nombres": {
+    "marca": "junto-mesa"
+   },
+   "inicio": 222.125,
+   "fin": 222.625,
+   "linea": 182,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "coger",
+   "args": {
+    "objeto": "azahar",
+    "pos": [
+     0.65,
+     -0.35,
+     0.8
+    ]
+   },
+   "nombres": {
+    "objeto": "azahar"
+   },
+   "inicio": 222.625,
+   "fin": 223.83333333333334,
+   "linea": 182,
+   "auto": false
+  },
+  {
+   "persona": "Hermana",
+   "verbo": "quieto",
+   "args": {},
+   "nombres": {},
+   "inicio": 223.83333333333334,
+   "fin": 226.83333333333334,
+   "linea": 182,
+   "auto": false
+  }
+ ],
+ "efectos": [
+  {
+   "nombre": "campanadas-3",
+   "inicio": 1.5,
+   "vol": 0.0,
+   "linea": 10
+  },
+  {
+   "nombre": "timbre-cancela",
+   "inicio": 122.16666666666667,
+   "vol": 0.0,
+   "linea": 90
+  },
+  {
+   "nombre": "pasos-escalera",
+   "inicio": 123.875,
+   "vol": 0.0,
+   "linea": 93
+  },
+  {
+   "nombre": "vals",
+   "inicio": 139.5,
+   "vol": 0.0,
+   "linea": 112
+  },
+  {
+   "nombre": "campanadas-4",
+   "inicio": 153.125,
+   "vol": 0.0,
+   "linea": 123
+  },
+  {
+   "nombre": "timbre-cancela",
+   "inicio": 157.70833333333334,
+   "vol": 0.0,
+   "linea": 125
+  },
+  {
+   "nombre": "pasos-escalera",
+   "inicio": 163.58333333333334,
+   "vol": 0.0,
+   "linea": 134
+  },
+  {
+   "nombre": "puerta-cierra",
+   "inicio": 166.79166666666666,
+   "vol": 0.0,
+   "linea": 136
+  },
+  {
+   "nombre": "timbre-despacho",
+   "inicio": 198.375,
+   "vol": -14.0,
+   "linea": 162
+  },
+  {
+   "nombre": "pasos-pasillo",
+   "inicio": 199.95833333333334,
+   "vol": -6.0,
+   "linea": 166
+  }
+ ],
+ "avisos": [
+  "I-1-gabinete.txt:176: Carlos sigue ocupado; su acción se retrasa 3.00 s"
+ ]
+}

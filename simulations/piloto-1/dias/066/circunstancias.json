@@ -1,0 +1,18 @@
+{
+ "dia": 66,
+ "fecha": "1936-09-17",
+ "fecha_larga": "jueves 17 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "mañanas de niebla en el río",
+ "presentes": [],
+ "presentes_nombres": [],
+ "sucesos": [
+  "Una señora de Granada visita a tu madre y habla durante una hora de las bodas y los lutos de la ciudad."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

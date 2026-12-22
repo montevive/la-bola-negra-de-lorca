@@ -1,0 +1,22 @@
+{
+ "dia": 56,
+ "fecha": "1936-09-07",
+ "fecha_larga": "lunes 7 de septiembre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "un sol más suave sobre la Vega",
+ "presentes": [
+  "ceron",
+  "rosales"
+ ],
+ "presentes_nombres": [
+  "Miguel Cerón",
+  "Luis Rosales"
+ ],
+ "sucesos": [],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}

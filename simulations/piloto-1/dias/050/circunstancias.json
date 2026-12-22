@@ -1,0 +1,30 @@
+{
+ "dia": 50,
+ "fecha": "1936-09-01",
+ "fecha_larga": "martes 1 de septiembre de 1936",
+ "lugar": "Huerta de San Vicente",
+ "tipo": "visitas",
+ "narracion": "Día de gente en la casa: apenas tendrás una hora tranquila al anochecer.",
+ "tiempo": "primeras lluvias de septiembre",
+ "presentes": [
+  "padre",
+  "madre",
+  "isabel",
+  "salazar"
+ ],
+ "presentes_nombres": [
+  "tu padre, Federico García Rodríguez",
+  "tu madre, Vicenta Lorca",
+  "tu hermana Isabel",
+  "Adolfo Salazar"
+ ],
+ "sucesos": [
+  "Adolfo Salazar pasa por Granada camino de Málaga y sube a la Huerta a verte."
+ ],
+ "cupo": 500,
+ "escritorio": true,
+ "ultimo_dia": false,
+ "fuentes": [
+  "ucronía"
+ ]
+}

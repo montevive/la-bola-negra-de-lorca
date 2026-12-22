@@ -1,0 +1,18 @@
+{
+ "dia": 98,
+ "fecha": "1936-10-19",
+ "fecha_larga": "lunes 19 de octubre de 1936",
+ "lugar": "Granada",
+ "tipo": "fuera",
+ "narracion": "Pasas el día fuera de la Huerta, en Granada: no estarás en tu mesa de trabajo.",
+ "tiempo": "otoño temprano, con las primeras hojas en las acequias",
+ "presentes": [],
+ "presentes_nombres": [],
+ "sucesos": [
+  "Recibes un paquete de libros de Madrid."
+ ],
+ "cupo": 0,
+ "escritorio": false,
+ "ultimo_dia": false,
+ "fuentes": []
+}
