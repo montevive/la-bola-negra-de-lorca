@@ -67,7 +67,7 @@ It writes `film/editing/I-3/planos.json` with 37 shots and no take chosen. It ne
 
 Many takes were made at 480p, which costs less, and enlarged to 1080p with SeedVR2, on our own machines, or Topaz, a paid service.
 
-We adopted SeedVR2 on October 7, 2026, because the director liked what it did to one face. On November 21, watching all of act II, the director saw that it altered the originals, faces included. We redid the upscaled takes of act II with Topaz, and used it from then on. Other scenes kept SeedVR2: in the I-2 list, all 51 takes have `-seedvr2` in their names.
+We adopted SeedVR2 on October 7, 2026, because the director liked what it did to one face. On November 21, watching all of act II, the director saw that it altered the originals, faces included. We redid the upscaled takes of act II with Topaz, and used it from then on. Other scenes kept SeedVR2, among them all 51 takes in the I-2 list.
 
 On December 22 we measured both on 27 takes of act II that had been through the two:
 
@@ -78,4 +78,6 @@ On December 22 we measured both on 27 takes of act II that had been through the 
 
 Topaz was closer in all 27. We took up to 24 frames per take, one in four, reduced them to 480p, aligned them, and compared brightness only, without the outer 8 pixels.
 
-**What this measures:** how close the result stays to the original picture, not its quality. In an earlier test on three shots, a plain enlargement with no AI scored higher than either, and it was the softest. Nor does it prove that a face became another person: that was judged by eye.
+We compared the two to choose a tool for this film, not as a general test.
+
+**What this measures:** likeness to the original picture, not quality. In an earlier test on three shots, a plain enlargement with no AI scored higher than either, and it was the softest. Whether a face became another person was judged by eye.

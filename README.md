@@ -211,7 +211,9 @@ The scripts are in [film/review/](film/review/README.md) and [film/sound/](film/
 - **Faces.** ArcFace compares each face with the character sheet. We took 0.40 or more as the same person, for faces at least 100 pixels wide. That is our own rule, not a standard. A mother who looked some 15 years older still passed, with 0.43.
 - **Jumps.** `saltos.py` reports a frame that changes by more than 2.5 gray levels and by more than four times the median of its take. We wrote it after two jumps got past our sheets of still frames.
 - **Sound.** Effects drop by 20 dB and the ambience by 6 dB while someone speaks. The mix aims at −16 LUFS, with peaks under −1.5 dBTP.
-- **Upscaling.** Many takes were made at 480p, which is cheaper, and enlarged. On 27 takes, Topaz stayed closer to the original than SeedVR2: 41.0 against 34.5 dB of PSNR. This measures likeness, not quality.
+- **Upscaling.** Many takes were made at 480p, which is cheaper, and enlarged. On 27 takes, Topaz stayed closer to the original than SeedVR2: 41.0 against 34.5 dB of PSNR. This measures likeness, not quality. We compared the two to choose a tool for this film, not as a general test.
+
+The ArcFace and VGGT weights we used are licensed for non-commercial use only. This project is an experiment.
 
 A clean report does not mean a good take. No script counts balls, and one take had three where there should be two. The director saw it.
 

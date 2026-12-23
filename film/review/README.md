@@ -59,7 +59,7 @@ It finds one area, covering 2.71% of the picture, and draws it in `difference.jp
 - `vggt_run.py`: an NVIDIA GPU, the VGGT code and the `facebook/VGGT-1B` weights. Its distances in meters assume that the cameras are about 1.5 m above the floor. You can give another height.
 - `hoja.py`: any images.
 
-Check the license of each model before you use it. None is included here.
+The `buffalo_l` and `VGGT-1B` weights are licensed for non-commercial use only. This project is an experiment. Check the license of each model before you use it. None is included here.
 
 ## What we learned from using them
 
