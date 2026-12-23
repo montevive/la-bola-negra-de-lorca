@@ -335,6 +335,10 @@ The scripts are in [film/review/](film/review/README.md) and [film/sound/](film/
 
 *Is Carlos in the same place in these two frames? No: VGGT puts him 2.11 m (7 feet) apart. We made the second frame again, and the distance went down to 0.26 m (10 inches). The director spotted it, and VGGT confirmed it.*
 
+**Words.** Whisper large-v3 writes down what is said in a take, word by word, with the times. We compare it with the script and look for words that are missing, repeated or extra ([palabras.py](film/review/palabras.py)). The same times place the cuts, with at least 0.4 s before the first word and 0.6 s after the last, if the take is long enough ([recortes.py](film/editing/recortes.py)).
+
+It also found voices that nobody wrote. In takes with no dialogue it read «¡Gracias!» ("Thank you!") or «¡Suscríbete!» ("Subscribe!"), and we muted them. But Whisper makes up sentences in silence, its times can be a few tenths of a second off, and it does not judge how a line is said. It points, and a person decides.
+
 **Faces.** ArcFace compares each face with the character sheet. We took 0.40 or more as the same person, for faces at least 100 pixels wide. That is our own rule, not a standard. A mother who looked some 15 years older still passed, with 0.43.
 
 <picture>
