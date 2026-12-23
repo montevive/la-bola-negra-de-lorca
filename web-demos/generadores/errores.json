@@ -1,0 +1,225 @@
+[
+  {
+    "id": "caso-01",
+    "fichero": "I-3/rehacer/tomas/C31-maleta-P31-v1.mp4",
+    "desde": 0,
+    "hasta": null,
+    "spoiler": false,
+    "fallo": {"es": "La silla se vuelve transparente y la maleta se ve doble. Le dimos al modelo la primera imagen y la última y, en vez de mover a las dos mujeres, fundió una con la otra.", "en": "The chair turns see-through and the suitcase appears double. We gave the model the first picture and the last one, and instead of moving the two women it dissolved one picture into the other."},
+    "momento": 1.9,
+    "cajas": [
+      {"t0": 1.2, "t1": 2.5, "x": 0.63, "y": 0.13, "w": 0.34, "h": 0.87},
+      {"t0": 1.2, "t1": 2.05, "x": 0, "y": 0.08, "w": 0.46, "h": 0.92},
+      {"t0": 1.6, "t1": 2.2, "x": 0.39, "y": 0.38, "w": 0.32, "h": 0.47}
+    ]
+  },
+  {
+    "id": "caso-02",
+    "fichero": "II/rehacer/tomas/E-U-P43-v6b.mp4",
+    "desde": 0,
+    "hasta": null,
+    "recorte": [0.45, 0.2, 0.55, 0.55],
+    "spoiler": true,
+    "fallo": {"es": "Junto al hombre del periódico brota un mueble que no estaba, y su butaca cambia de sitio. En parte es culpa nuestra: en la primera imagen que dimos la butaca estaba en un sitio, y en la última, en otro. La IA eligió esta toma; el fallo lo vio el director.", "en": "Next to the man with the newspaper, a piece of furniture appears out of nowhere, and his armchair moves. This is partly our fault: the armchair was in one place in the first picture we gave, and in another in the last. The AI picked this take; the director saw the mistake."},
+    "momento": 2.2,
+    "cajas": [
+      {"t0": 1.6, "t1": 3.2, "x": 0.52, "y": 0.4, "w": 0.17, "h": 0.36},
+      {"t0": 2.6, "t1": 5.04, "x": 0.8, "y": 0.17, "w": 0.2, "h": 0.79}
+    ]
+  },
+  {
+    "id": "caso-03",
+    "fichero": "I-1/rehacer/tomas/T2-P04-puerta-v1.mp4",
+    "desde": 0,
+    "hasta": null,
+    "spoiler": false,
+    "fallo": {"es": "La puerta se abre sola. Ella tiene las dos manos en el sombrero.", "en": "The door opens by itself. She has both hands on her hat."},
+    "momento": 1.7,
+    "cajas": [
+      {"t0": 0.5, "t1": 2.2, "x": 0.23, "y": 0.05, "w": 0.26, "h": 0.83},
+      {"t0": 2.2, "t1": 5.04, "x": 0.22, "y": 0.02, "w": 0.32, "h": 0.96}
+    ]
+  },
+  {
+    "id": "caso-04",
+    "fichero": "II/rehacer/tomas/G-U-P65.mp4",
+    "desde": 0,
+    "hasta": 6,
+    "recorte": [0.22, 0.12, 0.5, 0.5],
+    "spoiler": true,
+    "fallo": {"es": "La bola negra que recoge del suelo mide 6 o 7 cm, casi como una naranja. Tenía que medir 3, como las del cuenco. Ya venía así en la imagen de partida.", "en": "The black ball picked up from the floor is 6 or 7 cm (2.5 inches) across, almost like an orange. It had to be 3 cm (1.2 inches), like the ones in the bowl. It was already that big in the picture we started from."},
+    "momento": 4.6,
+    "cajas": [
+      {"t0": 0, "t1": 3.7, "x": 0.54, "y": 0.66, "w": 0.11, "h": 0.13},
+      {"t0": 3.6, "t1": 4.3, "x": 0.52, "y": 0.4, "w": 0.16, "h": 0.36},
+      {"t0": 4.2, "t1": 6, "x": 0.49, "y": 0.24, "w": 0.18, "h": 0.22}
+    ]
+  },
+  {
+    "id": "caso-05",
+    "fichero": "I-3/rehacer/tomas/B17-general-P17-v3-1080.mp4",
+    "desde": 2,
+    "hasta": 6,
+    "recorte": [0.3, 0.2, 0.42, 0.42],
+    "spoiler": false,
+    "fallo": {"es": "Las tijeras se dan la vuelta en la mano. La hermana las da con las hojas por delante y, un instante después, la madre las tiene por los ojos. La IA había elegido esta toma; el fallo lo vio el director, con la escena ya montada.", "en": "The scissors flip around in the hand. The sister holds them out blades first and, a moment later, the mother has them by the handles. The AI had picked this take; the director saw the mistake once the scene was edited."},
+    "momento": 2.5,
+    "cajas": [
+      {"t0": 1.1, "t1": 2.4, "x": 0.25, "y": 0.48, "w": 0.31, "h": 0.3},
+      {"t0": 2.3, "t1": 4, "x": 0.16, "y": 0.54, "w": 0.29, "h": 0.28}
+    ]
+  },
+  {
+    "id": "caso-06",
+    "fichero": "I-1/tercera/tomas/T8-P61-general-t3b-1080-reloj-DESCARTE-esfera-fantasma.mp4",
+    "desde": 0,
+    "hasta": null,
+    "recorte": [0.3, 0, 0.6, 0.6],
+    "spoiler": false,
+    "fallo": {"es": "Sobra una esfera. Esta vez no fue el modelo: fuimos nosotros. Para parar las agujas pegamos con un programa la esfera de otro plano, y cayó en la pared, al lado del reloj.", "en": "There is one dial too many. This time it was not the model: it was us. To stop the hands, we used a program to paste in the dial from another shot, and it landed on the wall, next to the clock."},
+    "momento": 2,
+    "cajas": [
+      {"t0": 0, "t1": 7.05, "x": 0.58, "y": 0, "w": 0.18, "h": 0.53}
+    ]
+  },
+  {
+    "id": "caso-07",
+    "fichero": "II/rehacer/tomas/E-U-P44a-a.mp4",
+    "desde": 0,
+    "hasta": null,
+    "recorte": [0.4, 0.15, 0.6, 0.6],
+    "spoiler": true,
+    "fallo": {"es": "Al hombre del periódico le sobra una pierna: se le ven tres zapatos.", "en": "The man with the newspaper has one leg too many: you can see three shoes."},
+    "momento": 0.5,
+    "cajas": [
+      {"t0": 0, "t1": 2.0, "x": 0.6, "y": 0.46, "w": 0.3, "h": 0.47},
+      {"t0": 2.8, "t1": 5.04, "x": 0.6, "y": 0.46, "w": 0.3, "h": 0.47}
+    ]
+  },
+  {
+    "id": "caso-08",
+    "fichero": "I-3/rehacer/tomas/A3-arca-P06-v4-1080.mp4",
+    "desde": 4.3,
+    "hasta": 7.3,
+    "recorte": [0.375, 0.28, 0.5, 0.5],
+    "spoiler": false,
+    "pista": {"es": "La madre trae bolas de alcanfor. Pedimos unas ocho.", "en": "The mother is bringing mothballs. We asked for about eight."},
+    "fallo": {"es": "Solo hay cuatro bolas. La IA apuntó que eran unas ocho; las contó el director.", "en": "There are only four mothballs. The AI wrote down about eight; the director counted them."},
+    "momento": 1.5,
+    "cajas": [
+      {"t0": 0, "t1": 1.0, "x": 0.38, "y": 0.4, "w": 0.28, "h": 0.28},
+      {"t0": 0.9, "t1": 3.0, "x": 0.28, "y": 0.49, "w": 0.31, "h": 0.36}
+    ]
+  },
+  {
+    "id": "caso-09",
+    "fichero": "II/rehacer/tomas/A-G2-P14-P17-v6b.mp4",
+    "desde": 7,
+    "hasta": 13,
+    "spoiler": true,
+    "pista": {"es": "Una de las butacas del ventanal tenía que quedarse libre.", "en": "One of the armchairs by the window had to stay empty."},
+    "fallo": {"es": "El hombre del traje gris se sienta en la butaca que tenía que quedar libre. Le habíamos dicho al modelo que lo sentara en otra.", "en": "The man in the gray suit sits in the armchair that had to stay empty. We had told the model to seat him in another one."},
+    "momento": 3,
+    "cajas": [
+      {"t0": 0.7, "t1": 6, "x": 0.32, "y": 0.22, "w": 0.16, "h": 0.41}
+    ]
+  },
+  {
+    "id": "caso-10",
+    "fichero": "I-3/rehacer/tomas/A4b-general-P07-v1.mp4",
+    "desde": 0,
+    "hasta": null,
+    "spoiler": false,
+    "pista": {"es": "Esto tenía que pasar en otro orden.", "en": "This had to happen in a different order."},
+    "fallo": {"es": "La escena salió al revés. La madre tenía que ir del arca a la mesa, y va de la mesa al arca. El modelo puso al final la imagen que le dimos para empezar.", "en": "The scene came out backward. The mother had to walk from the chest to the table, and she walks from the table to the chest. The model put the picture we gave it to start with at the end."},
+    "momento": 1.5,
+    "cajas": [
+      {"t0": 0, "t1": 0.8, "x": 0.52, "y": 0.04, "w": 0.23, "h": 0.56},
+      {"t0": 0.8, "t1": 1.65, "x": 0.59, "y": 0.04, "w": 0.26, "h": 0.56},
+      {"t0": 1.65, "t1": 2.5, "x": 0.64, "y": 0.04, "w": 0.28, "h": 0.56},
+      {"t0": 2.5, "t1": 5.04, "x": 0.76, "y": 0.04, "w": 0.24, "h": 0.56}
+    ]
+  },
+  {
+    "id": "caso-11",
+    "fichero": "II/rehacer/tomas/E-K-P42-v5.mp4",
+    "desde": 0,
+    "hasta": null,
+    "spoiler": true,
+    "pista": {"es": "El botones lleva un gorro bajo.", "en": "The bellboy wears a low cap."},
+    "fallo": {"es": "Aquí le ha salido un gorro alto. Habíamos pedido un «gorrito».", "en": "Here he has ended up in a tall cap. We had asked for a “little cap.”"},
+    "momento": 4,
+    "cajas": [
+      {"t0": 1.75, "t1": 5.04, "x": 0.88, "y": 0, "w": 0.12, "h": 0.15}
+    ]
+  },
+  {
+    "id": "caso-12",
+    "fichero": "I-1/rehacer/tomas/T3-P21-P24-general-v1.mp4",
+    "desde": 1.75,
+    "hasta": 5.25,
+    "recorte": [0.14, 0.24, 0.5, 0.5],
+    "spoiler": false,
+    "fallo": {"es": "El cesto le atraviesa el brazo al cambiar de mano.", "en": "The basket goes through her arm as it changes hands."},
+    "momento": 1.3,
+    "cajas": [
+      {"t0": 0.6, "t1": 2.0, "x": 0.37, "y": 0.33, "w": 0.45, "h": 0.44}
+    ]
+  },
+  {
+    "id": "caso-13",
+    "fichero": "II/rehacer/tomas/F-U-P53-r.mp4",
+    "desde": 0,
+    "hasta": null,
+    "recorte": [0.2, 0.15, 0.55, 0.55],
+    "spoiler": true,
+    "fallo": {"es": "La última bola negra rueda sola por la mesa, sin que nadie la toque. Esta vez el modelo hizo lo que le pedimos: el fallo estaba en el encargo.", "en": "The last black ball rolls across the table on its own; nobody touches it. This time the model did what we asked: the mistake was in the request."},
+    "momento": 1.0,
+    "cajas": [
+      {"t0": 0, "t1": 1.2, "x": 0.48, "y": 0.66, "w": 0.13, "h": 0.32},
+      {"t0": 1.0, "t1": 2.7, "x": 0.49, "y": 0.54, "w": 0.12, "h": 0.24},
+      {"t0": 4.0, "t1": 5.04, "x": 0.52, "y": 0.53, "w": 0.11, "h": 0.17}
+    ]
+  },
+  {
+    "id": "caso-14",
+    "fichero": "I-3/rehacer/tomas/A3-arca-P06-v5-DESCARTE-8bolas.mp4",
+    "desde": 4.9,
+    "hasta": 7,
+    "recorte": [0.375, 0.28, 0.5, 0.5],
+    "spoiler": false,
+    "pista": {"es": "La madre trae bolas de alcanfor. Pedimos unas catorce.", "en": "The mother is bringing mothballs. We asked for about fourteen."},
+    "fallo": {"es": "Hay unas ocho bolas. A la tercera las pedimos en tres filas, y salieron catorce o quince.", "en": "There are about eight mothballs. The third time we asked for them in three rows, and got fourteen or fifteen."},
+    "momento": 0.3,
+    "cajas": [
+      {"t0": 0, "t1": 2.1, "x": 0.35, "y": 0.42, "w": 0.32, "h": 0.41}
+    ]
+  },
+  {
+    "id": "caso-15",
+    "fichero": "II/rehacer/tomas/E-U-P46a-v3b.mp4",
+    "desde": 0,
+    "hasta": 6,
+    "spoiler": true,
+    "fallo": {"es": "El mismo hombre está dos veces: uno sentado y otro que se levanta. Y falta otro personaje, el abogado.", "en": "The same man is there twice: one sitting and one getting up. And another character, the lawyer, is missing."},
+    "momento": 1.5,
+    "cajas": [
+      {"t0": 0, "t1": 6, "x": 0.52, "y": 0.19, "w": 0.19, "h": 0.44},
+      {"t0": 0, "t1": 1.9, "x": 0.67, "y": 0.08, "w": 0.18, "h": 0.63},
+      {"t0": 1.9, "t1": 3.2, "x": 0.59, "y": 0.04, "w": 0.21, "h": 0.66},
+      {"t0": 3.2, "t1": 4.6, "x": 0.51, "y": 0.01, "w": 0.21, "h": 0.69},
+      {"t0": 4.6, "t1": 6, "x": 0.41, "y": 0, "w": 0.23, "h": 0.7}
+    ]
+  },
+  {
+    "id": "caso-16",
+    "fichero": "obra/fallidas/F-mesa-b-huevos-II-primera-vuelta.png",
+    "recorte": [0, 0.22, 0.5, 0.5],
+    "spoiler": true,
+    "pista": {"es": "En los cuencos tenía que haber bolas iguales: unas blancas y otras negras.", "en": "The bowls had to hold matching balls: some white, some black."},
+    "fallo": {"es": "Las bolas blancas parecen huevos. Las habíamos pedido redondas.", "en": "The white balls look like eggs. We had asked for round ones."},
+    "cajas": [
+      {"t0": 0, "t1": 0, "x": 0.02, "y": 0.14, "w": 0.29, "h": 0.34}
+    ]
+  }
+]

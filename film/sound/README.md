@@ -59,7 +59,7 @@ It prints `mix.wav 8.0 s; voz en el 45 %`: eight seconds, and the other tracks a
 
 ## Voices nobody recorded
 
-When MMAudio sees moving lips, it can invent a murmur, even with "speech, voices" in the negative prompt. `sonido-vad.py` lists the stretches where a detector (Silero) hears a voice, in the effects or in the voice track. `sonido-limpiar.py` reads those lists. In the effects, it lowers those stretches by 24 dB. In the voice track, it removes all the voice from shots with no line, and scraps under 0.3 s at the edges of the others: the end of someone else's line.
+Some effects came with a murmur that nobody asked for, even with "speech, voices" in the negative prompt. `sonido-vad.py` lists the stretches where a detector (Silero) hears a voice, in the effects or in the voice track. `sonido-limpiar.py` reads those lists. In the effects, it lowers those stretches by 24 dB. In the voice track, it removes all the voice from shots with no line, and scraps under 0.3 s at the edges of the others: the end of someone else's line.
 
 The detector can miss a voice, and it can take another sound for one. We also ran Whisper over the effects of I-1.
 

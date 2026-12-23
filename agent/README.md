@@ -81,7 +81,7 @@ The tools enforce rules and return errors:
 Set in `config/calendario.toml` and `config/agente.toml`:
 
 - Some dates fix the kind of day. Among them are his arrival, visits from friends, his saint's day and Christmas Eve. On the rest it is a weighted draw that depends on yesterday (a Markov chain).
-- Each kind has a quota of new words: `trabajo` (work) 1,500, `racha` (streak) 3,000, `visitas` (visitors) 500, `abatimiento` (low spirits) 300, `calor` (heat) 700, `frio` (cold) 700, and `fuera` (away) 0.
+- Each kind has a quota of new words: `trabajo` (work) 1,500, `racha` (inspired day) 3,000, `visitas` (visitors) 500, `abatimiento` (low spirits) 300, `calor` (heat) 700, `frio` (cold) 700, and `fuera` (away) 0.
 - Fixed dates hold birthdays, holidays, arrivals and letters. Each records its source: Ian Gibson's biography of Lorca, the church calendar, local tradition or our own invention, marked «ucronía».
 - Chance decides the rest: a 30% chance of a random event, not repeated within 10 days; weather by month; and each person's probability of being there.
 

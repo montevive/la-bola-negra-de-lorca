@@ -90,7 +90,7 @@ These are the rules of the run we published. [The first ones were stricter.](#th
 
 **What it cannot know.** What we tell it about the real world stops in July 1936. There is no war in its summer, and nobody tells it about Lorca's death. But the model was trained on later texts, and we cannot take that out. On the simulated July 18 and 19, the people it reads to mentioned news from Morocco on the radio. Those are the days when the real war began. Nothing the program wrote had mentioned it.
 
-**Bad days.** The calendar fixes some days. In the published run it fixed five of the 22 days, among them the arrival at the house, Lorca's saint's day and the day his sister Isabel came. A weighted draw decides the rest: work, a streak, visitors, low spirits, heat, cold or away from home. Each kind of day has a limit of new words, from 3,000 to none, and the agent is not told that limit unless it goes over it. In the published run, 9 days were ordinary working days. The agent added new words on 10 days, and on 4 it did not touch the manuscript.
+**Bad days.** The calendar fixes some days. In the published run it fixed five of the 22 days, among them the arrival at the house, Lorca's saint's day and the day his sister Isabel came. A weighted draw decides the rest: work, an inspired day, visitors, low spirits, heat, cold or away from home. Each kind of day has a limit of new words, from 3,000 to none, and the agent is not told that limit unless it goes over it. In the published run, 9 days were ordinary working days. The agent added new words on 10 days, and on 4 it did not touch the manuscript.
 
 **Listeners.** It can read aloud to family and friends. There are 12 possible listeners, each a separate call to the model, with a profile: what they like, what makes them uneasy, how blunt they are. They object, and sometimes the agent changes the text. [One example](simulations/README.md#three-things-worth-looking-at) starts with Lorca's mother.
 
@@ -123,17 +123,17 @@ flowchart TD
 
 A day has 25 steps at most. If the agent does not close it, the program does.
 
-The names of the tools are in Spanish. The last column says how often the agent used each one in the published run.
+The names of the tools are in Spanish. The last column says how often the agent used each one in the published run, and how many of those times the program rejected it.
 
 | Tool | In English | What it does | Uses |
 |---|---|---|---|
-| `anotar_en_cuaderno` | note in the notebook | Adds a short note: an idea, a doubt, a decision, a to-do. | 95 |
+| `anotar_en_cuaderno` | note in the notebook | Adds a short note: an idea, a doubt, a decision, a to-do. | 95 (15 rejected) |
 | `revisar_pieza` | revise a piece | Makes exact replacements in a scene. | 29 |
 | `ver_manuscrito` | see the manuscript | Shows the index or some pieces. | 24 |
 | `terminar_jornada` | end the day | Closes the day, with a summary and a mood. | 22 |
 | `actualizar_plan` | update the plan | Rewrites the title, argument, structure and characters. | 13 |
 | `leer_en_voz_alta` | read aloud | Reads to those present and returns what they say. | 10 |
-| `escribir_pieza` | write a piece | Writes a scene, or writes it again. | 9 |
+| `escribir_pieza` | write a piece | Writes a scene, or writes it again. | 9 (1 rejected) |
 | `ver_cuaderno` | see the notebook | Rereads the notes. | 9 |
 | `evaluar_estado` | assess the state | Says what is missing to finish. | 5 |
 | `escribir_otra_cosa` | write something else | A letter, a poem, prose or a project. | 3 |
@@ -336,6 +336,7 @@ This one needs an Anthropic API key and costs money. The fragment and the profil
 | [film/method/](film/method/README.md) | The instructions Claude Code followed (mild spoilers). |
 | [film/prompts/](film/prompts/README.md) | The table with the prompts we kept (spoilers for every act). |
 | [experiments/](experiments/README.md) | The verse tests and the fine-tunes. |
+| [web-demos/](web-demos/README.md) | The code of the demos on the page [What we learned](https://lorca.montevive.ai/en/learned). |
 | [lessons.md](lessons.md) | What went wrong, why, and what we did. |
 | [tools.csv](tools.csv) | The 114 tools, with licenses, uses and reasons to reject. |
 
@@ -404,7 +405,7 @@ File names, variables and messages are in Spanish. The list has the ones you wil
 | `manuscrito`, `cuaderno`, `plan` | manuscript, notebook, plan |
 | `jornada`, `dia` | the agent's day |
 | `circunstancias` | the conditions of a day |
-| `trabajo`, `racha`, `visitas`, `abatimiento`, `calor`, `frio`, `fuera` | kinds of day: work, streak, visitors, low spirits, heat, cold, away |
+| `trabajo`, `racha`, `visitas`, `abatimiento`, `calor`, `frio`, `fuera` | kinds of day: work, inspired day, visitors, low spirits, heat, cold, away |
 | `oyentes`, `lecturas` | listeners, readings aloud |
 | `perfil` | profile |
 | `ejecucion`, `semilla` | run, seed |
@@ -423,7 +424,7 @@ File names, variables and messages are in Spanish. The list has the ones you wil
 | `hoja` | sheet of frames, or character sheet |
 | `rotular` | burn a label into the picture |
 | `voces`, `efectos`, `ambiente` | voices, sound effects, ambience |
-| `pruebas` | tests |
+| `pruebas` | tests; in web-demos, the demos |
 | `ajuste_fino`, `metrica` | fine-tuning, meter |
 
 </details>
@@ -434,7 +435,7 @@ Code © 2026 Montevive AI.
 
 | What | License |
 |---|---|
-| Code: every `.py`, `.sh`, `.toml` and `.lock` file | Apache-2.0: [LICENSE](LICENSE) |
+| Code: every `.py`, `.mjs`, `.sh`, `.toml` and `.lock` file | Apache-2.0: [LICENSE](LICENSE) |
 | Any file that imports `bpy`, Blender's Python module | Apache-2.0 OR GPL-3.0-or-later, at your choice: [LICENSE](LICENSE) or [LICENSE-GPL-3.0.txt](film/animatic/LICENSE-GPL-3.0.txt) |
 | Texts, prompts and data, with the agent's part of the play and the records of the runs | CC BY 4.0: [LICENSE-texts.md](LICENSE-texts.md) |
 | The film, its frames, voices and sounds, which are not here | You can watch, quote and share them with credit, not train models with them: [LICENSE-media.md](LICENSE-media.md) |

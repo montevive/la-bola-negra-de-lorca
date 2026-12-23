@@ -1,7 +1,7 @@
 [modelo]
 agente = "claude-sonnet-5-5"
 oyente = "claude-sonnet-5-5"
-# Effort on work ("trabajo") or streak ("racha") days, on all other days, and for listeners
+# Effort on work ("trabajo") or inspired ("racha") days, on all other days, and for listeners
 esfuerzo_trabajo = "high"
 esfuerzo_resto = "medium"
 esfuerzo_oyente = "low"

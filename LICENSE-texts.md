@@ -11,8 +11,9 @@ Montevive AI offers the texts, prompts and data of this repository under the [Cr
 - The records of the five runs, in [simulations/](simulations/README.md), and the covers of their books.
 - The agent's part of the finished play, in [play/](play/README.md).
 - The profile of Lorca that the agent read, and the invented texts in `agent/sample/`.
+- The texts of the web demos, in `web-demos/textos/` and `web-demos/generadores/errores.json`.
 
-Code is not in this list. Every `.py`, `.sh`, `.toml` and `.lock` file is under Apache-2.0: see [LICENSE](LICENSE). Two of them have parts adapted from MMAudio, which is under the MIT license: see [RIGHTS.md](RIGHTS.md#code-adapted-from-other-projects). Any file that imports `bpy`, Blender's Python module, can also be used under GPL-3.0-or-later: see [film/animatic/](film/animatic/README.md#license).
+Code is not in this list. Every `.py`, `.mjs`, `.sh`, `.toml` and `.lock` file is under Apache-2.0: see [LICENSE](LICENSE). Two of them have parts adapted from MMAudio, which is under the MIT license: see [RIGHTS.md](RIGHTS.md#code-adapted-from-other-projects). Any file that imports `bpy`, Blender's Python module, can also be used under GPL-3.0-or-later: see [film/animatic/](film/animatic/README.md#license).
 
 ## What it does not cover
 

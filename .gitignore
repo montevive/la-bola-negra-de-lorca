@@ -32,6 +32,8 @@ film/**/*.png
 /film/review/ball-simulation/camara.json
 /film/review/ball-simulation/puntos.json
 /film/review/ball-simulation/walk.json
+/web-demos/fuentes
+/web-demos/salida/
 
 # The list of files our exporter writes when it makes this copy
 /.exportado.json

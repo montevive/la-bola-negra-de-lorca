@@ -37,7 +37,7 @@ Some of the biggest lessons are told in other places: one-frame jumps in [film/r
 
 **Cause.** Our rules. The play could be set aside only on the last day, and to count as finished it needed a minimum length. Early in the pilot there was a worse one: every piece had to change by at least 3% in one revision. Removing a stage direction changes about 1.8%, and Lorca's own sheets could not be rewritten at all.
 
-**Fix.** Changes now add up across versions, and his sheets are exempt ([condiciones.py](agent/agente_lorca/condiciones.py)). The agent sees the length but does not have to reach one. It may set the play aside on any day, though to count as finished the play still needs 15 days of work ([agente.toml](agent/config/agente.toml)).
+**Fix.** Changes now add up across versions, and his sheets are exempt ([condiciones.py](agent/agente_lorca/condiciones.py)). The agent sees the length but does not have to reach one. It may set the play aside on any day, though for the play to count as finished, it still has to be day 15 or later ([agente.toml](agent/config/agente.toml)).
 
 **Cost.** Those three runs cost $22.74. In the next two the agent closed the play at the first request, on days 16 and 22. Other things changed too, so this is not proof.
 
@@ -145,7 +145,7 @@ The whole story, with its tables, is in [experiments](experiments/README.md).
 
 **Fix.** [navegacion.py](film/animatic/navegacion.py) keeps walkers 25 cm from furniture where it can. We moved the armchair 35 cm and made the gallery 2.5 m deep instead of 2 (noted).
 
-**Cost.** 63 walks took a detour, and the animatic went from 20:14 to 20:43 (noted).
+**Cost.** 55 of the 139 walks take a detour, and the animatic went from 20:14 to 20:43 (noted).
 
 ### L12 · Two people end up on the same mark
 
@@ -295,9 +295,9 @@ The whole story, with its tables, is in [experiments](experiments/README.md).
 
 **Problem.** After several edits in a row, walls had stains and the joints between tiles were blurred.
 
-**Cause.** The image model draws the whole picture again every time, even if you ask for one change. In one chain of five edits, the first left a patch of wall a little cleaner: its stains went from 2.8 to 2.2. The other four raised them to 5.3. The fine grain stayed between 3.2 and 3.8, so a measure of grain did not warn us.
+**Cause.** The image model draws the whole picture again every time, even if you ask for one change. We measured a chain of five steps. In the first, the model composed the scene with the clean set as a reference, and a patch of wall came out a little cleaner: its stains went from 2.8 to 2.2. In the other four it edited the previous picture, and they rose to 5.3. The fine grain stayed between 3.4 and 4.2 and gave no warning.
 
-**Fix.** The rule was already written when we made that chain: one pass from the clean set, with one retouch at most. We broke it, and not only there: in act II we found a chain of eight edits (noted). Before you edit a frame, count the passes it already has, and compare the same patch of wall along the chain. Later we retouched with FLUX 3, which left the rest of the picture almost as it was.
+**Fix.** The rule was already written: one pass from the clean set, with one retouch at most. We broke it here, and act II had a chain of eight edits (noted). Before you edit a frame, count the passes it already has, and compare the same patch of wall along the chain. Later we retouched with FLUX 3, which left the rest of the picture almost as it was.
 
 **Cost.** Many frames of act II were made again. The total was not measured. The figures are of one chain and one patch.
 
@@ -395,7 +395,7 @@ The whole story, with its tables, is in [experiments](experiments/README.md).
 
 ### L36 · The video model says words that nobody wrote
 
-**Problem.** In takes with no dialogue, a voice said «¡Gracias!» or «¡Suscríbete!» ("Thank you!", "Subscribe!").
+**Problem.** In takes with no dialogue there was a voice. Whisper read it as «¡Gracias!» or «¡Suscríbete!» ("Thank you!", "Subscribe!").
 
 **Cause.** We don't know. Other takes read a word of the stage direction aloud.
 
@@ -637,8 +637,8 @@ The whole story, with its tables, is in [experiments](experiments/README.md).
 
 [tools.csv](tools.csv) lists the 114 tools we used, tested or considered, one per row. The 26 with the status `film` were used for something that is in it.
 
-- **Licenses and prices** are as we read them on December 22, 2026. Check them again before you rely on one. `unconfirmed` means that we could not confirm it.
-- **`access`** says whether using the tool costs money: `paid` or `open`. It does not say how open the license is. For that, read the license columns.
+- **Licenses and prices** are as we read them on December 22, 2026. Check them again before you rely on one. `unconfirmed` means that we did not check it.
+- **`access`** says whether using the tool costs money: `paid` or `free`. It does not say how open the license is. For that, read the license columns.
 - **`step`** is the step of our work where the tool was used.
 
 This text is under CC BY 4.0. See [LICENSE-texts.md](LICENSE-texts.md) and [RIGHTS.md](RIGHTS.md).
