@@ -19,6 +19,7 @@ We claim no right over the fragment, and no license of this repository covers it
 | [film/](film/README.md) | Its lines, in the files of scene I-1: the shot list, the timeline, the edit list and some rows of `prompts.csv`. |
 | [agent/](agent/README.md) and `film/animatic/pruebas/` | A few lines, as examples in the system prompt and as test data. |
 | [README.md](README.md) and [play/README.md](play/README.md) | Its last two lines. |
+| `media/book.webp` | Most of the opening, on yellow paper: a picture of two pages of the PDF. |
 
 `agent/sample/` has a file with the same name, `34-la-bola-negra.md`. That one is an invented text, not Lorca's.
 

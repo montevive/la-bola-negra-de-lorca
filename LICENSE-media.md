@@ -1,8 +1,8 @@
 # License for generated media
 
-**This version of the repository has no images, video or sound generated with AI.** The only pictures in it are the floor plans of the sets and the covers of the e-books, and our own code drew them.
+This file says what holds for the media made with AI for this project: the film of «La bola negra de Lorca», its frames, takes, voices and sounds, and the teaser. What we have published of them is on [the project's site](https://lorca.montevive.ai/en/) and on YouTube.
 
-This file says what holds for the media made for this project: the film of «La bola negra de Lorca», its frames, takes, voices and sounds, and the teaser. What we have published of them is on [the project's site](https://lorca.montevive.ai/en/) and on YouTube. It will also hold for any that are added here later.
+**In this repository there is a small sample,** the pictures of the main README. [media/README.md](media/README.md) says which ones were generated with AI, and those are under this license. Our own code drew the charts, the floor plans of the sets and the covers of the e-books: they are under [CC BY 4.0](LICENSE-texts.md).
 
 ## What you can do
 

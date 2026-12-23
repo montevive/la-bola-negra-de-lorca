@@ -1,11 +1,18 @@
 # «La bola negra de Lorca»
 
+<a href="https://www.youtube.com/watch?v=-jYjD5iQm6c"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/film-still.webp">
+  <img src="media/film.webp" alt="Eight shots of the film: a young man walks across a sitting room in sepia; a young woman by a wall; a wall clock; the same woman at a piano; an older man at his desk; a woman in black with a white shirt; a man in a bowler hat comes into a club; hands on a green table with two bowls of black and white balls." width="960">
+</picture></a>
+
+*Eight shots of the film, all of them generated with AI. [Watch it on YouTube](https://www.youtube.com/watch?v=-jYjD5iQm6c) (25 minutes, in Spanish).*
+
 Federico García Lorca (1898–1936), one of Spain's most celebrated modern poets and playwrights, left a play unfinished: four handwritten sheets of «La bola negra» ("The Black Ball"), from 1935 and 1936. An AI agent built by Montevive AI lived a simulated summer of 1936 as him and wrote the rest, and we made a film of the result with AI. This repository holds the finished play, the agent, the records of its five runs, and the tools and prompts of the film.
 
 **It is not a play by Lorca.** Of its 4,344 words, 248 are his. The agent wrote the other 4,096.
 
 - [Watch the film](https://www.youtube.com/watch?v=-jYjD5iQm6c) (25 minutes, in Spanish)
-- [Visit the site](https://lorca.montevive.ai/en/), also [in Spanish](https://lorca.montevive.ai/)
+- [Visit the site](https://lorca.montevive.ai/en/), also [in Spanish](https://lorca.montevive.ai/), and [try the 18 demos](https://lorca.montevive.ai/en/learned)
 - [Read the play as a PDF](play/la-bola-negra-20261004-115906-s1929.pdf) (in Spanish). It starts on page 4: skip the editor's note before it, which gives away the plot
 - [Read the play as an EPUB](play/la-bola-negra-20261004-115906-s1929.epub) (in Spanish). Skip the editor's note here too: it gives away the plot
 
@@ -25,15 +32,16 @@ Three things we did not expect:
 6. [The five simulations](#the-five-simulations)
 7. [How to read the play and check its seal](#how-to-read-the-play-and-check-its-seal)
 8. [The film](#the-film)
-9. [Experiments with open models](#experiments-with-open-models)
-10. [Run it yourself](#run-it-yourself)
-11. [Map of the folders](#map-of-the-folders)
-12. [What is not here, and why](#what-is-not-here-and-why)
-13. [Ten lessons](#ten-lessons)
-14. [What it cost](#what-it-cost)
-15. [Limits](#limits)
-16. [Glossary of the code](#glossary-of-the-code)
-17. [Licenses, citation and contact](#licenses-citation-and-contact)
+9. [Eighteen demos in your browser](#eighteen-demos-in-your-browser)
+10. [Experiments with open models](#experiments-with-open-models)
+11. [Run it yourself](#run-it-yourself)
+12. [Map of the folders](#map-of-the-folders)
+13. [What is not here, and why](#what-is-not-here-and-why)
+14. [Ten lessons](#ten-lessons)
+15. [What it cost](#what-it-cost)
+16. [Limits](#limits)
+17. [Glossary of the code](#glossary-of-the-code)
+18. [Licenses, citation and contact](#licenses-citation-and-contact)
 
 ## What this is
 
@@ -66,6 +74,17 @@ In August 1936, weeks after the Civil War broke out, Lorca was arrested in Grana
 Of this play he left the list of 26 characters and the opening of act one: a talk between Carlos and his sister. The sheets were first published in 1987. We know the premise from what he told a friend, the theater director Cipriano Rivas Cherif. A young man wants to join the Casino, the gentlemen's club of his town. The members reject him with a black ball. Asked why, he says: «Porque soy homosexual» ("Because I am homosexual").
 
 Lorca's part ends when the sister asks «¿No quieres tocar el piano?» ("Don't you want to play the piano?") and Carlos answers «No.» Everything after that line is the agent's. It brought 20 of his 26 characters on stage, among them some skiers, an old woman and the Snow.
+
+<img src="media/book.webp" alt="Two pages of the book, in Spanish. The first is all on yellow paper. On the second, the yellow ends after two lines, with Carlos's «No.», and the rest is on white." width="880">
+
+*Two pages of the PDF. On yellow paper, what Lorca wrote. On white, what the agent wrote.*
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/color-still.webp">
+  <img src="media/color.webp" alt="The sister, in sepia and between black bars, asks a question. Carlos answers from a couch. The bars open and the picture turns to color: the couch is red." width="800">
+</picture>
+
+*The same line in the film. Lorca's part is in sepia, between black bars. After Carlos's «No.» the bars open and the color comes in.*
 
 Nobody edited the result. We did not change a comma of what the agent wrote, and the program let the agent add to Lorca's sheets, not change them. [play/](play/README.md#what-is-lorcas) shows how to tell the two apart.
 
@@ -123,6 +142,13 @@ flowchart TD
 
 A day has 25 steps at most. If the agent does not close it, the program does.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/days-dark.svg">
+  <img src="media/days-light.svg" alt="Chart of the 22 days of the published run. There is new text on ten of them, with the most, 1,322 words, on day 12. Revisions appear on most days from day 5 and pile up at the end. There are ten readings aloud." width="880">
+</picture>
+
+*The published run, day by day. From day 19 on, the agent wrote nothing new: it revised the play and finished it.*
+
 The names of the tools are in Spanish. The last column says how often the agent used each one in the published run, and how many of those times the program rejected it.
 
 | Tool | In English | What it does | Uses |
@@ -158,6 +184,11 @@ The program checks every call and returns the error if a rule is broken. For exa
 
 The years are not dates: they are the numbers we used as random seeds. The pilot's was 1936. The same seed gives the same summer, not the same play. The words include Lorca's.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/runs-dark.svg">
+  <img src="media/runs-light.svg" alt="Chart of the five runs on one scale. The three with a publisher's rules go on for 80, 80 and 278 days, with long stretches without new text. The two without them end on days 16 and 22." width="880">
+</picture>
+
 **The records are fiction.** A language model invented the letters in them, and everything that real people say. None of that is by Lorca or by those people, and it can be false.
 
 The first three runs had a publisher's rules: a minimum of about 8,400 words, and a last day before which the play could not be set aside. In those three runs the agent asked to stop 13 times: once to call the play finished, 12 times to set it aside. The program refused 11. In the 1931 run it had two simulated years, and it wrote new words on only 33 of 278 days. The director removed those rules for the last two runs. There the agent closed the play at the first request.
@@ -179,6 +210,13 @@ You can check the files with [one command](#check-the-seal). [play/](play/README
 The film lasts 25 minutes: an introduction, the play, the credits and some takes that went wrong. Lorca's text appears in sepia, between black bars, and the color comes back when the agent's text begins. The film takes liberties with the staging, not with the words.
 
 We planned it with an animatic: a rough version of the film, with mannequins in place of the actors. Most of the voices come with the takes, because the video model also speaks the lines.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mannequins-still.webp">
+  <img src="media/mannequins.webp" alt="The same scene twice, side by side: on the left, two mannequins in a plain 3D study; on the right, the film. In both, Carlos listens, and his father gets up from the desk and walks to the barometer." width="880">
+</picture>
+
+*The scene in the father's study: our 3D plan on the left, the film on the right. The plan settles where each character stands, what each camera sees and when each line starts.*
 
 ```mermaid
 flowchart TD
@@ -203,15 +241,131 @@ flowchart TD
 | [Editing](film/editing/README.md) | ffmpeg, SeedVR2, Topaz | Lines cut at the ends. Voices that fell behind the lips. | `recortes.py` cuts around the words. `montar.py` rounds each shot to whole frames. |
 | [Sound](film/sound/README.md) | MelBand-RoFormer, MMAudio, ffmpeg | The background changed at every cut. Murmurs that nobody asked for. | One continuous ambience per place, and a voice detector that finds the murmurs. |
 
+### Six takes we threw away
+
+The orange boxes are ours.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-1-still.webp">
+  <img src="media/mistake-1.webp" alt="A chair and a suitcase, see-through and doubled, while a seated woman fades in" width="280">
+</picture>
+
+The chair turns see-through and the suitcase appears double. We gave the model the first picture and the last one, and it dissolved one into the other.
+
+</td>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-2-still.webp">
+  <img src="media/mistake-2.webp" alt="A door opens and a woman comes in, holding her hat with both hands" width="280">
+</picture>
+
+The door opens by itself. She has both hands on her hat.
+
+</td>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-3-still.webp">
+  <img src="media/mistake-3.webp" alt="A pair of scissors, handed over blades first, that the other woman holds by the handles" width="280">
+</picture>
+
+The scissors flip around in the hand. The sister holds them out blades first and, a moment later, the mother has them by the handles.
+
+</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-4-still.webp">
+  <img src="media/mistake-4.webp" alt="A wall clock with the pale outline of a second dial next to it" width="280">
+</picture>
+
+There is one dial too many. This time it was us: to stop the hands, we pasted in the dial from another shot, and it landed on the wall.
+
+</td>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-5-still.webp">
+  <img src="media/mistake-5.webp" alt="Four mothballs on a sheet of brown paper" width="280">
+</picture>
+
+There are only four mothballs. The AI wrote down about eight; the director counted them.
+
+</td>
+    <td width="33%" valign="top">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/mistake-6-still.webp">
+  <img src="media/mistake-6.webp" alt="A basket that goes through a woman's forearm" width="280">
+</picture>
+
+The basket goes through her arm as it changes hands.
+
+</td>
+  </tr>
+</table>
+
 ### How we measured
 
 The scripts are in [film/review/](film/review/README.md) and [film/sound/](film/sound/README.md).
 
-- **Continuity.** For each fragment of a scene, a sheet says who is where, what is on the table and what each hand holds. VGGT rebuilds the room in 3D from the frames, and flags a camera in an impossible place.
-- **Faces.** ArcFace compares each face with the character sheet. We took 0.40 or more as the same person, for faces at least 100 pixels wide. That is our own rule, not a standard. A mother who looked some 15 years older still passed, with 0.43.
-- **Jumps.** `saltos.py` reports a frame that changes by more than 2.5 gray levels and by more than four times the median of its take. We wrote it after two jumps got past our sheets of still frames.
-- **Sound.** Effects drop by 20 dB and the ambience by 6 dB while someone speaks. The mix aims at −16 LUFS, with peaks under −1.5 dBTP.
-- **Upscaling.** Many takes were made at 480p, which is cheaper, and enlarged. On 27 takes, Topaz stayed closer to the original than SeedVR2: 41.0 against 34.5 dB of PSNR. This measures likeness, not quality. We compared the two to choose a tool for this film, not as a general test.
+**Continuity.** For each fragment of a scene, a sheet says who is where, what is on the table and what each hand holds. `restar.py` subtracts one picture from another and marks what changed.
+
+<img src="media/subtract.webp" alt="The first and the last picture of a take in the Casino, and the last one again with 55 orange boxes around everything that differs: the man who came in, but also armchairs, the table and the light on the floor." width="880">
+
+*The first and the last picture of one take. We asked for one change: the man in the brown suit walks in. The program marks 55 areas. When a model joins two pictures, whatever does not match shows up halfway through.*
+
+**The room in 3D.** VGGT rebuilds the room from the frames, and flags a camera or a character in an impossible place.
+
+<img src="media/room-frames.webp" alt="Two frames of one scene. In the first, Carlos sits at a table by a window, with an orange dot on his shoulder. In the second, seen from behind him, there is a blue dot on his shoulder." width="880">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/room-still.webp">
+  <img src="media/room.webp" alt="A cloud of points that sways: the same room in 3D. The orange dot is by the window and the blue one in front of the table. A white line between them says 2.11 m." width="800">
+</picture>
+
+*Is Carlos in the same place in these two frames? No: VGGT puts him 2.11 m (7 feet) apart. We made the second frame again, and the distance went down to 0.26 m (10 inches). The director spotted it, and VGGT confirmed it.*
+
+**Faces.** ArcFace compares each face with the character sheet. We took 0.40 or more as the same person, for faces at least 100 pixels wide. That is our own rule, not a standard. A mother who looked some 15 years older still passed, with 0.43.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/faces-dark.webp">
+  <img src="media/faces-light.webp" alt="A table of twelve faces against each other, in two groups of six. Within each group the numbers go from 0.36 to 0.90, in blue. Between the two groups they go from minus 0.07 to 0.17, almost without color." width="620">
+</picture>
+
+*How many women are there? These twelve faces all play the sister, in one scene. ArcFace tells two women apart: within each group, the likeness goes from 0.36 to 0.90, and between the two, from −0.07 to 0.17. We remade the shots of one of them.*
+
+**Jumps.** `saltos.py` reports a frame that changes by more than 2.5 gray levels and by more than four times the median of its take. We wrote it after two jumps got past our sheets of still frames.
+
+<img src="media/jump.webp" alt="Two consecutive frames of the scene in the study, almost the same, and a third picture where the outlines of the furniture and the two men glow: everything has moved a little." width="880">
+
+*Two frames in a row, 1/24 of a second apart. In this take, one frame usually differs from the next by 0.55 gray levels. Here, by 11.03.*
+
+**Copies of copies.** An image model asked for one small change draws the whole picture again.
+
+<img src="media/copy.webp" alt="The same patch of wall six times: the original and five copies in a row. The stains get larger and darker from one copy to the next." width="880">
+
+*The same patch of wall, with three times the contrast: the original, and five AI steps in a row. The figure is how much the brightness varies across the patch, from 0 to 255. In the first step the wall gets cleaner. Then the stains go up, from 2.2 to 5.3.*
+
+**Upscaling.** Many takes were made at 480p, which is cheaper, and enlarged. On 27 takes, Topaz stayed closer to the original than SeedVR2: 41.0 against 34.5 dB of PSNR. This measures likeness, not quality. We compared the two to choose a tool for this film, not as a general test.
+
+<img src="media/upscale.webp" alt="Three faces, each one three times: the 480p draft, enlarged with Topaz, and enlarged with SeedVR2. The third is much sharper, with wrinkles, hair and eyes that the draft does not show." width="700">
+
+*SeedVR2 looks sharper, but it makes some of the detail up: wrinkles, eyes, teeth. In a whole scene, the face changes from shot to shot.*
+
+**Sound.** Effects drop by 20 dB and the ambience by 6 dB while someone speaks. The mix aims at −16 LUFS, with peaks under −1.5 dBTP.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/mix-dark.svg">
+  <img src="media/mix-light.svg" alt="Three sound tracks over 23 seconds: voices, effects and ambience. Each time someone speaks, the effects go almost flat and the ambience shrinks." width="880">
+</picture>
 
 The ArcFace and VGGT weights we used are licensed for non-commercial use only. This project is an experiment.
 
@@ -225,6 +379,59 @@ A clean report does not mean a good take. No script counts balls, and one take h
 - **The image and video models** made the pictures of the play, apart from what we patched by script, such as a still clock dial. Our own code drew the introduction, the titles and the credits.
 - **The video and sound models** made everything you hear, except the knock on the study door: a real recording, in the public domain.
 
+## Eighteen demos in your browser
+
+The page [What we learned](https://lorca.montevive.ai/en/learned) explains all this with 18 demos. You can use them without installing anything, and their code is in [web-demos/](web-demos/README.md). These are six of them:
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#dias"><img src="media/demo-dias.webp" alt="A grid with a square for each action of the agent, and a slider to go through them" width="280"></a>
+
+**[22 days in 1936](https://lorca.montevive.ai/en/learned#dias).** Step through the 220 actions of the published run.
+
+</td>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#azar"><img src="media/demo-azar.webp" alt="A calendar of 22 days colored by kind of day, and the sliders that set the chances" width="280"></a>
+
+**[Roll the dice](https://lorca.montevive.ai/en/learned#azar).** Change the seed, or the chances, and get another summer.
+
+</td>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#despacho"><img src="media/demo-despacho.webp" alt="The study in 3D next to the same shot of the film, with a play button" width="280"></a>
+
+**[First, we shot it with mannequins](https://lorca.montevive.ai/en/learned#despacho).** Walk around the study in 3D while the scene plays.
+
+</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#rodear"><img src="media/demo-rodear.webp" alt="The floor plan of the study, with the path of a mannequin around the table" width="280"></a>
+
+**[Move the table](https://lorca.montevive.ai/en/learned#rodear).** Drag the furniture and see how the mannequin gets through.
+
+</td>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#eje"><img src="media/demo-eje.webp" alt="A floor plan with two characters, a camera and the line that joins them" width="280"></a>
+
+**[Cross the line](https://lorca.montevive.ai/en/learned#eje).** Move the camera until the two characters switch sides.
+
+</td>
+    <td width="33%" valign="top">
+
+<a href="https://lorca.montevive.ai/en/learned#mezcla"><img src="media/demo-mezcla.webp" alt="A player with a slider to guess how much of the sound is voice" width="280"></a>
+
+**[Mixing board](https://lorca.montevive.ai/en/learned#mezcla).** Guess how much of a scene is voice, then turn the tracks on and off.
+
+</td>
+  </tr>
+</table>
+
 ## Experiments with open models
 
 Could an open model write the agent's verse? On October 4 and 5, 2026, we tried several. **Nothing from these tests is in the play.**
@@ -232,6 +439,11 @@ Could an open model write the agent's verse? On October 4 and 5, 2026, we tried 
 - **As they come.** ALIA 40B, the open model funded by the Spanish government, wrote about one line in four with the eight syllables of a Spanish ballad. Gemma 4 31B, from Google, did better: 64% or 89%, depending on which 4-bit version we ran.
 - **Two fine-tunes** of Gemma on Lorca's poems, prose and plays made the verse worse. Lines of eight syllables fell from 89% to 32%, and to 58% the second time. The training took more than eight hours in all.
 - **Two poems by Lorca in the prompt,** with no training, made it better. On the two ballads that got them, pairs that rhyme went from 4 to 16 of 16, and lines of eight syllables from 18 to 28 of 32.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/verse-dark.svg">
+  <img src="media/verse-light.svg" alt="Bar chart of the lines with eight syllables. On two ballads, with Q4 weights: 56% as the model comes and 88% with two poems by Lorca in the prompt. On four ballads, with NF4 weights: 89% as it comes, 32% after the first fine-tune and 58% after the second." width="880">
+</picture>
 
 To compare the two methods, take the one ballad prompt that both were given. With the poems, 28 of 32 lines had eight syllables. With the fine-tunes, 10 of 37 and 18 of 30. One caveat matters: the poems ran on one 4-bit version of the model (Q4) and the fine-tunes on another (NF4), and the same model scores differently on each. These are four ballads per model. The script counts syllables and rhymes. It does not know whether a poem is good.
 
@@ -336,13 +548,14 @@ This one needs an Anthropic API key and costs money. The fragment and the profil
 | [film/method/](film/method/README.md) | The instructions Claude Code followed (mild spoilers). |
 | [film/prompts/](film/prompts/README.md) | The table with the prompts we kept (spoilers for every act). |
 | [experiments/](experiments/README.md) | The verse tests and the fine-tunes. |
+| [media/](media/README.md) | The pictures and charts of this page. |
 | [web-demos/](web-demos/README.md) | The code of the demos on the page [What we learned](https://lorca.montevive.ai/en/learned). |
 | [lessons.md](lessons.md) | What went wrong, why, and what we did. |
 | [tools.csv](tools.csv) | The 114 tools, with licenses, uses and reasons to reject. |
 
 ## What is not here, and why
 
-- **Images, takes, voices and sound,** and with them the character sheets, the voice samples and the `.blend` files of the sets. This repository holds code, texts and data. The media are too big for it and have other terms: see [LICENSE-media.md](LICENSE-media.md). So you can follow how the film was made, but not rebuild it.
+- **The film itself,** with its frames, takes, voices and sound, and with them the character sheets, the voice samples and the `.blend` files of the sets. This repository holds code, texts and data. The pictures on this page are a small sample, in [media/](media/README.md). The rest is too big, and it has other terms: see [LICENSE-media.md](LICENSE-media.md). So you can follow how the film was made, but not rebuild it.
 - **Lorca's other plays and poems, and Ian Gibson's biography.** We used modern editions, and they are not ours. In the one place where a log quoted them at length, we replaced the text with a mark. The short quotations that remain are listed in [RIGHTS.md](RIGHTS.md#sources-we-consulted).
 - **The training data, the example poems and the result files of the experiments.** The first two come from those editions. For the third, [experiments/](experiments/README.md) has the totals.
 - **The weights** of our two fine-tunes, and of every other model.
@@ -438,7 +651,7 @@ Code © 2026 Montevive AI.
 | Code: every `.py`, `.mjs`, `.sh`, `.toml` and `.lock` file | Apache-2.0: [LICENSE](LICENSE) |
 | Any file that imports `bpy`, Blender's Python module | Apache-2.0 OR GPL-3.0-or-later, at your choice: [LICENSE](LICENSE) or [LICENSE-GPL-3.0.txt](film/animatic/LICENSE-GPL-3.0.txt) |
 | Texts, prompts and data, with the agent's part of the play and the records of the runs | CC BY 4.0: [LICENSE-texts.md](LICENSE-texts.md) |
-| The film, its frames, voices and sounds, which are not here | You can watch, quote and share them with credit, not train models with them: [LICENSE-media.md](LICENSE-media.md) |
+| The film, its frames, voices and sounds, and the pictures in [media/](media/README.md) that come from them | You can watch, quote and share them with credit, not train models with them: [LICENSE-media.md](LICENSE-media.md) |
 | Lorca's fragment, wherever it appears | Not ours, and under no license of this repository: [RIGHTS.md](RIGHTS.md#lorcas-fragment) |
 
 Some models we used have licenses of their own. The weights of MMAudio, which made most of the sound effects and the ambience of the film, are under CC BY-NC 4.0, for non-commercial use. No weights are in this repository. [RIGHTS.md](RIGHTS.md) lists the others, and [tools.csv](tools.csv) has the licenses as we read them on December 22, 2026. [About tools.csv](lessons.md#about-toolscsv) explains its columns.

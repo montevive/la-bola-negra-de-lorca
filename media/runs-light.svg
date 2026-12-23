@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 384" width="840" height="384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>New words per simulated day in the five runs</title><desc>Pilot and 1898: 80 days each, set aside. 1931: 278 days, new words on 33 of them, stopped by us. 1927: finished in 16 days. 1929, the published one: finished in 22.</desc>
+<text x="0" y="18" fill="#1f2328" font-size="16" text-anchor="start" font-weight="600">Five runs: with a publisher&#x27;s rules, and without them</text>
+<text x="0" y="38" fill="#59636e" font-size="13" text-anchor="start" font-weight="400">Each column is a simulated day with new text; its height, the words. All five share the same scale</text>
+<text x="0" y="96" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">Pilot</text>
+<rect x="72.3143" y="85.12" width="2.17143" height="12.88" fill="#257de0"/>
+<rect x="77.8571" y="83.05" width="2.17143" height="14.95" fill="#257de0"/>
+<rect x="83.4" y="84.43" width="2.17143" height="13.57" fill="#257de0"/>
+<rect x="86.1714" y="83.4443" width="2.17143" height="14.5557" fill="#257de0"/>
+<rect x="88.9429" y="70.5643" width="2.17143" height="27.4357" fill="#257de0"/>
+<rect x="91.7143" y="83.05" width="2.17143" height="14.95" fill="#257de0"/>
+<rect x="94.4857" y="84.8571" width="2.17143" height="13.1429" fill="#257de0"/>
+<rect x="97.2571" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="100.029" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="113.886" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="116.657" y="94.2214" width="2.17143" height="3.77857" fill="#257de0"/>
+<rect x="124.971" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="163.771" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="177.629" y="97" width="2.17143" height="1" fill="#257de0"/>
+<rect x="246.914" y="79.7643" width="2.17143" height="18.2357" fill="#257de0"/>
+<rect x="249.686" y="93.7614" width="2.17143" height="4.23857" fill="#257de0"/>
+<path d="M64 98L285.714 98" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<circle cx="285.714" cy="98" r="4" fill="#59636e"/>
+<text x="297.714" y="99" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">set aside on day 80 · new text on 16 days</text>
+<text x="0" y="158" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">1898</text>
+<rect x="75.0857" y="144.82" width="2.17143" height="15.18" fill="#257de0"/>
+<rect x="77.8571" y="148.139" width="2.17143" height="11.8614" fill="#257de0"/>
+<rect x="83.4" y="129.18" width="2.17143" height="30.82" fill="#257de0"/>
+<rect x="86.1714" y="128.95" width="2.17143" height="31.05" fill="#257de0"/>
+<rect x="88.9429" y="130.527" width="2.17143" height="29.4729" fill="#257de0"/>
+<rect x="91.7143" y="145.839" width="2.17143" height="14.1614" fill="#257de0"/>
+<rect x="94.4857" y="147.153" width="2.17143" height="12.8471" fill="#257de0"/>
+<rect x="97.2571" y="124.284" width="2.17143" height="35.7157" fill="#257de0"/>
+<rect x="111.114" y="159" width="2.17143" height="1" fill="#257de0"/>
+<rect x="119.429" y="148.96" width="2.17143" height="11.04" fill="#257de0"/>
+<rect x="161" y="150.077" width="2.17143" height="9.92286" fill="#257de0"/>
+<rect x="221.971" y="142.257" width="2.17143" height="17.7429" fill="#257de0"/>
+<path d="M64 160L285.714 160" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<circle cx="285.714" cy="160" r="4" fill="#59636e"/>
+<text x="297.714" y="161" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">set aside on day 80 · new text on 12 days</text>
+<text x="0" y="220" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">1931</text>
+<rect x="66.7714" y="201.957" width="2.17143" height="20.0429" fill="#257de0"/>
+<rect x="72.3143" y="221" width="2.17143" height="1" fill="#257de0"/>
+<rect x="80.6286" y="199.361" width="2.17143" height="22.6386" fill="#257de0"/>
+<rect x="91.7143" y="190.26" width="2.17143" height="31.74" fill="#257de0"/>
+<rect x="94.4857" y="207.083" width="2.17143" height="14.9171" fill="#257de0"/>
+<rect x="97.2571" y="211.814" width="2.17143" height="10.1857" fill="#257de0"/>
+<rect x="100.029" y="212.011" width="2.17143" height="9.98857" fill="#257de0"/>
+<rect x="102.8" y="204.421" width="2.17143" height="17.5786" fill="#257de0"/>
+<rect x="105.571" y="221" width="2.17143" height="1" fill="#257de0"/>
+<rect x="113.886" y="221" width="2.17143" height="1" fill="#257de0"/>
+<rect x="127.743" y="212.931" width="2.17143" height="9.06857" fill="#257de0"/>
+<rect x="166.543" y="215.954" width="2.17143" height="6.04571" fill="#257de0"/>
+<rect x="191.486" y="219.963" width="2.17143" height="2.03714" fill="#257de0"/>
+<rect x="221.971" y="219.601" width="2.17143" height="2.39857" fill="#257de0"/>
+<rect x="246.914" y="213.621" width="2.17143" height="8.37857" fill="#257de0"/>
+<rect x="255.229" y="206.656" width="2.17143" height="15.3443" fill="#257de0"/>
+<rect x="274.629" y="210.139" width="2.17143" height="11.8614" fill="#257de0"/>
+<rect x="294.029" y="213.424" width="2.17143" height="8.57571" fill="#257de0"/>
+<rect x="296.8" y="220.16" width="2.17143" height="1.84" fill="#257de0"/>
+<rect x="299.571" y="221" width="2.17143" height="1" fill="#257de0"/>
+<rect x="302.343" y="205.111" width="2.17143" height="16.8886" fill="#257de0"/>
+<rect x="341.143" y="211.749" width="2.17143" height="10.2514" fill="#257de0"/>
+<rect x="349.457" y="216.02" width="2.17143" height="5.98" fill="#257de0"/>
+<rect x="366.086" y="209.481" width="2.17143" height="12.5186" fill="#257de0"/>
+<rect x="402.114" y="216.151" width="2.17143" height="5.84857" fill="#257de0"/>
+<rect x="427.057" y="213.096" width="2.17143" height="8.90429" fill="#257de0"/>
+<rect x="443.686" y="218.747" width="2.17143" height="3.25286" fill="#257de0"/>
+<rect x="457.543" y="215.823" width="2.17143" height="6.17714" fill="#257de0"/>
+<rect x="565.629" y="215.001" width="2.17143" height="6.99857" fill="#257de0"/>
+<rect x="706.971" y="216.447" width="2.17143" height="5.55286" fill="#257de0"/>
+<rect x="737.457" y="214.706" width="2.17143" height="7.29429" fill="#257de0"/>
+<rect x="795.657" y="213.753" width="2.17143" height="8.24714" fill="#257de0"/>
+<rect x="809.514" y="213.687" width="2.17143" height="8.31286" fill="#257de0"/>
+<path d="M64 222L834.457 222" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<circle cx="834.457" cy="222" r="4" fill="#59636e"/>
+<text x="834.457" y="202" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">we stopped it on day 278 · new text on 33 days</text>
+<text x="0" y="282" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">1927</text>
+<rect x="66.7714" y="259.226" width="2.17143" height="24.7743" fill="#f47230"/>
+<rect x="72.3143" y="268.261" width="2.17143" height="15.7386" fill="#f47230"/>
+<rect x="75.0857" y="270.923" width="2.17143" height="13.0771" fill="#f47230"/>
+<rect x="77.8571" y="255.119" width="2.17143" height="28.8814" fill="#f47230"/>
+<rect x="86.1714" y="264.22" width="2.17143" height="19.78" fill="#f47230"/>
+<rect x="100.029" y="247.989" width="2.17143" height="36.0114" fill="#f47230"/>
+<rect x="105.571" y="283" width="2.17143" height="1" fill="#f47230"/>
+<path d="M64 284L108.343 284" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<circle cx="108.343" cy="284" r="4" fill="#59636e"/>
+<text x="120.343" y="285" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">finished on day 16 · new text on 7 days</text>
+<text x="0" y="344" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">1929</text>
+<rect x="72.3143" y="337.359" width="2.17143" height="8.64143" fill="#f47230"/>
+<rect x="77.8571" y="328.224" width="2.17143" height="17.7757" fill="#f47230"/>
+<rect x="83.4" y="322.146" width="2.17143" height="23.8543" fill="#f47230"/>
+<rect x="88.9429" y="325.859" width="2.17143" height="20.1414" fill="#f47230"/>
+<rect x="94.4857" y="302.563" width="2.17143" height="43.4371" fill="#f47230"/>
+<rect x="97.2571" y="345" width="2.17143" height="1" fill="#f47230"/>
+<rect x="102.8" y="321.193" width="2.17143" height="24.8071" fill="#f47230"/>
+<rect x="105.571" y="333.744" width="2.17143" height="12.2557" fill="#f47230"/>
+<rect x="108.343" y="340.513" width="2.17143" height="5.48714" fill="#f47230"/>
+<rect x="111.114" y="337.391" width="2.17143" height="8.60857" fill="#f47230"/>
+<path d="M64 346L124.971 346" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<circle cx="124.971" cy="346" r="4" fill="#59636e"/>
+<text x="136.971" y="347" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">finished on day 22 · new text on 10 days</text>
+<rect x="64" y="367" width="10" height="10" fill="#257de0" rx="2"/>
+<text x="80" y="376" fill="#59636e" font-size="13" text-anchor="start" font-weight="400">With the publisher&#x27;s rules</text>
+<rect x="274" y="367" width="10" height="10" fill="#f47230" rx="2"/>
+<text x="290" y="376" fill="#59636e" font-size="13" text-anchor="start" font-weight="400">Without them</text>
+</svg>

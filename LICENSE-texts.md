@@ -11,6 +11,7 @@ Montevive AI offers the texts, prompts and data of this repository under the [Cr
 - The records of the five runs, in [simulations/](simulations/README.md), and the covers of their books.
 - The agent's part of the finished play, in [play/](play/README.md).
 - The profile of Lorca that the agent read, and the invented texts in `agent/sample/`.
+- The charts in `media/`: every `.svg` file there.
 - The texts of the web demos, in `web-demos/textos/` and `web-demos/generadores/errores.json`.
 
 Code is not in this list. Every `.py`, `.mjs`, `.sh`, `.toml` and `.lock` file is under Apache-2.0: see [LICENSE](LICENSE). Two of them have parts adapted from MMAudio, which is under the MIT license: see [RIGHTS.md](RIGHTS.md#code-adapted-from-other-projects). Any file that imports `bpy`, Blender's Python module, can also be used under GPL-3.0-or-later: see [film/animatic/](film/animatic/README.md#license).
@@ -20,7 +21,7 @@ Code is not in this list. Every `.py`, `.mjs`, `.sh`, `.toml` and `.lock` file i
 - **Lorca's fragment,** wherever it appears. It is not ours. [RIGHTS.md](RIGHTS.md) says where it is.
 - **Quotations** from Lorca, from Ian Gibson's biography or from anyone else.
 - **Anything else that belongs to other people:** see [RIGHTS.md](RIGHTS.md).
-- **Generated images, video and sound.** There are none here, and they have [their own license](LICENSE-media.md).
+- **Generated images, video and sound.** The ones here are in [media/](media/README.md), and they have [their own license](LICENSE-media.md).
 
 ## A text written by an AI
 

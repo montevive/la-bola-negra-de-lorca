@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" width="840" height="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Lines of eight syllables, with two poems in the prompt and after two fine-tunes</title><desc>Q4 weights, two ballads: 56% without the poems, 88% with them. NF4 weights, four ballads: 89% untrained, 32% after the first fine-tune, 58% after the second.</desc>
+<text x="0" y="18" fill="#f0f6fc" font-size="16" text-anchor="start" font-weight="600">Two poems in the prompt helped; two fine-tunes did not</text>
+<text x="0" y="38" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">Lines with the eight syllables of a Spanish ballad, Gemma 4 31B. Small samples: compare within each group only</text>
+<text x="0" y="66" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">Two ballads, Q4 weights</text>
+<text x="238" y="93" fill="#9198a1" font-size="13" text-anchor="end" font-weight="400">As it comes</text>
+<path d="M250 80h243.5q4 0 4 4v10q0 4 -4 4h-243.5z" fill="#5b6673"/>
+<text x="505.5" y="94" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">56%</text>
+<text x="545.5" y="94" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">18 of 32 lines</text>
+<text x="238" y="121" fill="#9198a1" font-size="13" text-anchor="end" font-weight="400">With two poems by Lorca</text>
+<path d="M250 108h381q4 0 4 4v10q0 4 -4 4h-381z" fill="#338ced"/>
+<text x="643" y="122" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">88%</text>
+<text x="683" y="122" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">28 of 32 lines</text>
+<text x="0" y="162" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">Four ballads, NF4 weights</text>
+<text x="238" y="189" fill="#9198a1" font-size="13" text-anchor="end" font-weight="400">As it comes</text>
+<path d="M250 176h387.875q4 0 4 4v10q0 4 -4 4h-387.875z" fill="#5b6673"/>
+<text x="649.875" y="190" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">89%</text>
+<text x="689.875" y="190" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">57 of 64 lines</text>
+<text x="238" y="217" fill="#9198a1" font-size="13" text-anchor="end" font-weight="400">After the first fine-tune</text>
+<path d="M250 204h138.154q4 0 4 4v10q0 4 -4 4h-138.154z" fill="#338ced"/>
+<text x="400.154" y="218" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">32%</text>
+<text x="440.154" y="218" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">21 of 65 lines</text>
+<text x="238" y="245" fill="#9198a1" font-size="13" text-anchor="end" font-weight="400">After the second fine-tune</text>
+<path d="M250 232h249.559q4 0 4 4v10q0 4 -4 4h-249.559z" fill="#338ced"/>
+<text x="511.559" y="246" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">58%</text>
+<text x="551.559" y="246" fill="#9198a1" font-size="13" text-anchor="start" font-weight="400">34 of 59 lines</text>
+</svg>
