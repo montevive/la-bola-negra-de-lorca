@@ -1,9 +1,11 @@
 # «La bola negra de Lorca»
 
-<a href="https://www.youtube.com/watch?v=-jYjD5iQm6c"><picture>
+<a href="https://www.youtube.com/watch?v=-jYjD5iQm6c">
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="media/film-still.webp">
   <img src="media/film.webp" alt="Eight shots of the film: a young man walks across a sitting room in sepia; a young woman by a wall; a wall clock; the same woman at a piano; an older man at his desk; a woman in black with a white shirt; a man in a bowler hat comes into a club; hands on a green table with two bowls of black and white balls." width="960">
-</picture></a>
+</picture>
+</a>
 
 *Eight shots of the film, all of them generated with AI. [Watch it on YouTube](https://www.youtube.com/watch?v=-jYjD5iQm6c) (25 minutes, in Spanish).*
 
