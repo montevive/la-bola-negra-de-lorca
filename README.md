@@ -606,7 +606,7 @@ What we do not claim:
 - **That the model did not know what came later.** It did.
 - **That you can repeat it.** The same settings will give another play, and the video models change.
 
-**The rejection.** We announced the project on Instagram before the premiere, and most of the first comments were against it. They come back to three ideas: that AI has no place in art, that this disrespects Lorca given the way he was killed, and that it is done for money.
+**The rejection.** We announced the project on Instagram before the premiere, with €98 in ads. Through December 24, the two posts got 380 likes and 16 comments, none of them in favor: 13 reject using AI with Lorca, two ask questions in disbelief and one has no visible text. The criticism comes back to three ideas: that AI has no place in art, that this disrespects Lorca given the way he was killed, and that it is done for money.
 
 We understand it, and we respect it. Lorca was murdered at 38. He could not finish this play, and he cannot say whether anyone else should. You can read all of this and still think that we should not have done it. [The site](https://lorca.montevive.ai/en/) tells how the project was received.
 
