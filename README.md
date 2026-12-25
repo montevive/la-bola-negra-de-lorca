@@ -14,7 +14,7 @@ Federico García Lorca (1898–1936), one of Spain's most celebrated modern poet
 **It is not a play by Lorca.** Of its 4,344 words, 248 are his. The agent wrote the other 4,096.
 
 - [Watch the film](https://www.youtube.com/watch?v=-jYjD5iQm6c) (25 minutes, in Spanish)
-- [Visit the site](https://lorca.montevive.ai/en/), also [in Spanish](https://lorca.montevive.ai/), and [try the 18 demos](https://lorca.montevive.ai/en/learned)
+- [Visit the site](https://lorca.montevive.ai/en/), also [in Spanish](https://lorca.montevive.ai/), and [try the 19 demos](https://lorca.montevive.ai/en/learned)
 - [Read the play as a PDF](play/la-bola-negra-20261004-115906-s1929.pdf) (in Spanish). It starts on page 4: skip the editor's note before it, which gives away the plot
 - [Read the play as an EPUB](play/la-bola-negra-20261004-115906-s1929.epub) (in Spanish). Skip the editor's note here too: it gives away the plot
 
@@ -34,7 +34,7 @@ Three things we did not expect:
 6. [The five simulations](#the-five-simulations)
 7. [How to read the play and check its seal](#how-to-read-the-play-and-check-its-seal)
 8. [The film](#the-film)
-9. [Eighteen demos in your browser](#eighteen-demos-in-your-browser)
+9. [Nineteen demos in your browser](#nineteen-demos-in-your-browser)
 10. [Experiments with open models](#experiments-with-open-models)
 11. [Run it yourself](#run-it-yourself)
 12. [Map of the folders](#map-of-the-folders)
@@ -314,6 +314,18 @@ The basket goes through her arm as it changes hands.
   </tr>
 </table>
 
+### A sheet for each character
+
+A video model remembers nobody: every take starts from scratch. So we made 17 character sheets, single pictures with the face and the body from several angles. More than 170 image and video requests carried one, out of the roughly 1,650 whose reference pictures we logged. When in doubt about a shot, we put it next to the sheet.
+
+<img src="media/sheets.webp" alt="Three rows, one per character. In each, the character sheet and two shots. Don Pancracio: the same take with his sheet, where it is him, and without it, where it is a younger man with a thick mustache. The Mother: the first version, with many more wrinkles, and the remake. Carlos: in the light gray suit of the sheet, and in the dark suit of the film." width="880">
+
+- **Don Pancracio: the sheet decides.** We asked for one take twice, from the same frame. Without his sheet, another man walked in. It is one pair, not a fair test: that prompt also asked for "black hair combed back."
+- **The Mother: the sheet catches a slow drift.** She passed ArcFace but looked some 15 years older. We remade the whole scene, also because of its set.
+- **Carlos: the reference changed.** A dark suit replaced the light gray one. From December 6, we compared his face with an approved close-up instead.
+
+A sheet only looks after its own character. In Don Pancracio's good take, the model made up a bellboy whose sheet we had not given it, and we threw the take away. [Try it yourself](https://lorca.montevive.ai/en/learned#hojas).
+
 ### How we measured
 
 The scripts are in [film/review/](film/review/README.md) and [film/sound/](film/sound/README.md).
@@ -385,9 +397,9 @@ A clean report does not mean a good take. No script counts balls, and one take h
 - **The image and video models** made the pictures of the play, apart from what we patched by script, such as a still clock dial. Our own code drew the introduction, the titles and the credits.
 - **The video and sound models** made everything you hear, except the knock on the study door: a real recording, in the public domain.
 
-## Eighteen demos in your browser
+## Nineteen demos in your browser
 
-The page [What we learned](https://lorca.montevive.ai/en/learned) explains all this with 18 demos. You can use them without installing anything, and their code is in [web-demos/](web-demos/README.md). These are six of them:
+The page [What we learned](https://lorca.montevive.ai/en/learned) explains all this with 19 demos. You can use them without installing anything, and their code is in [web-demos/](web-demos/README.md). These are six of them:
 
 <table>
   <tr>
@@ -561,7 +573,7 @@ This one needs an Anthropic API key and costs money. The fragment and the profil
 
 ## What is not here, and why
 
-- **The film itself,** with its frames, takes, voices and sound, and with them the character sheets, the voice samples and the `.blend` files of the sets. This repository holds code, texts and data. The pictures on this page are a small sample, in [media/](media/README.md). The rest is too big, and it has other terms: see [LICENSE-media.md](LICENSE-media.md). So you can follow how the film was made, but not rebuild it.
+- **The film itself,** with its frames, takes, voices and sound, and with them the voice samples, the `.blend` files of the sets and the character sheets, except [three small ones](#a-sheet-for-each-character). This repository holds code, texts and data. The pictures on this page are a small sample, in [media/](media/README.md). The rest is too big, and it has other terms: see [LICENSE-media.md](LICENSE-media.md). So you can follow how the film was made, but not rebuild it.
 - **Lorca's other plays and poems, and Ian Gibson's biography.** We used modern editions, and they are not ours. In the one place where a log quoted them at length, we replaced the text with a mark. The short quotations that remain are listed in [RIGHTS.md](RIGHTS.md#sources-we-consulted).
 - **The training data, the example poems and the result files of the experiments.** The first two come from those editions. For the third, [experiments/](experiments/README.md) has the totals.
 - **The weights** of our two fine-tunes, and of every other model.

@@ -27,6 +27,7 @@ Names and messages are in Spanish. A demo is a `prueba`, and [registro.mjs](regi
 | `mezcla` | Mixing board: 23 seconds of the film, track by track. | [mezclar_sonido.py](../film/sound/mezclar_sonido.py), [atenuacion.mjs](atenuacion.mjs), [mezcla.py](generadores/mezcla.py) | Live: it mixes the tracks. The share of voice was measured beforehand. |
 | `fantasma` | The piano nobody was playing: five sound effects, before and after. | [fantasma.py](generadores/fantasma.py), [sound](../film/sound/README.md) | Recorded: the spectrograms were drawn beforehand. |
 | `espacio` | Where is Carlos?: two frames of a scene and the space VGGT rebuilds from them. | [vggt_run.py](../film/review/vggt_run.py), [espacio.mjs](espacio.mjs), [espacio.py](generadores/espacio.py) | Recorded: VGGT had already run. |
+| `hojas` | A sheet for each character: three sheets, and two shots of each character to choose from. | [hojas.py](generadores/hojas.py) | Recorded: it shows frames of takes we already had. |
 | `caras` | How many actresses are there?: twelve faces, and how alike ArcFace finds them. | [identidad.py](../film/review/identidad.py), [caras.mjs](caras.mjs), [caras.py](generadores/caras.py) | Recorded: ArcFace had already compared them. |
 
 ## Try a module

@@ -8,6 +8,7 @@ These files are here so that the [README](../README.md) can show them. They are 
 | `color.webp` | The moment when Lorca's text ends and the color begins | Yes | [LICENSE-media.md](../LICENSE-media.md) |
 | `mannequins.webp` | One scene in our 3D plan and in the film | The film, yes. The plan, no: it is our Blender animatic. | [LICENSE-media.md](../LICENSE-media.md) |
 | `mistake-1.webp` to `mistake-6.webp` | Six takes we threw away | Yes. The orange boxes are ours. | [LICENSE-media.md](../LICENSE-media.md) |
+| `sheets.webp` | Three character sheets, and two shots of each character | Yes | [LICENSE-media.md](../LICENSE-media.md) |
 | `subtract.webp` | The first and last picture of a take, and what differs | Yes. The boxes come from our script. | [LICENSE-media.md](../LICENSE-media.md) |
 | `room-frames.webp` | Two frames of one scene | Yes | [LICENSE-media.md](../LICENSE-media.md) |
 | `room.webp` | The same scene as a cloud of points | VGGT, an AI model, computed the points from those two frames. The drawing is ours. | [LICENSE-media.md](../LICENSE-media.md) |

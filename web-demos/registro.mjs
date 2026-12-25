@@ -62,10 +62,13 @@ export const PRUEBAS = [
   { id: 'mezcla', n: 15, parte: 2, modo: 'vivo', fondo: 'sala', spoiler: false, generado: [...con('voz', SEEDANCE), ...con('sonido', SEEDANCE, MMAUDIO)], codigo: 'film/sound/mezclar_sonido.py' },
   // Seedance, because the piano of the take itself was added to one of the fixed effects.
   { id: 'fantasma', n: 16, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, generado: con('sonido', MMAUDIO, SEEDANCE), codigo: 'film/sound/README.md' },
-  { id: 'espacio', n: 17, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, cuentaRespuesta: true, codigo: 'film/review/vggt_run.py',
+  { id: 'espacio', n: 17, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, codigo: 'film/review/vggt_run.py',
     generado: en({ es: 'La pareja de fotogramas', en: 'The two frames' }, [...con('imagen', NANO_BANANA_PRO), ...con('video', SEEDANCE)]),
     nuestro: { es: 'La planta la hemos dibujado nosotros. La nube de puntos la calcula VGGT.', en: 'We drew the floor plan. VGGT computes the point cloud.' } },
-  { id: 'caras', n: 18, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, cuentaRespuesta: true, generado: con('video', SEEDANCE), codigo: 'film/review/identidad.py' },
+  // The sheets, and the frames the takes start from, by Nano Banana Pro; the takes, by Seedance, except the one of Carlos that
+  // stayed in the film, by Wan.
+  { id: 'hojas', n: 18, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, cuentaRespuesta: true, generado: [...con('imagen', NANO_BANANA_PRO), ...con('video', SEEDANCE, WAN)], codigo: 'web-demos/generadores/hojas.py', prompt: 'film/prompts/README.md' },
+  { id: 'caras', n: 19, parte: 2, modo: 'grabado', fondo: 'sala', spoiler: false, cuentaRespuesta: true, generado: con('video', SEEDANCE), codigo: 'film/review/identidad.py' },
 ];
 
 /** The four gates the page checks. `fragmento_eeuu` is about Lorca's own sheets and changes nothing here. */
@@ -87,6 +90,7 @@ const SI_CIERRA = {
   mezcla: { proveedores: 'fuera', escucha: 'fuera', mmaudio: 'parcial' }, // without effects or ambience
   fantasma: { proveedores: 'fuera', escucha: 'parcial', mmaudio: 'fuera' }, // not heard, but the spectrograms stay
   espacio: { proveedores: 'fuera', no_comercial: 'fuera' },
+  hojas: { proveedores: 'fuera' },
   caras: { proveedores: 'fuera', no_comercial: 'fuera' },
 };
 

@@ -45,6 +45,6 @@ The paths are those of our private repository:
 | `final/*.py` and `final/<cuadro>/planos.json` | [editing/](../editing/README.md), except `mezclar_sonido.py`, which is in [sound/](../sound/README.md) |
 | `.claude/skills/escena-seedance/scripts/` | [review/](../review/README.md) |
 
-Some things it names are not published: the takes and frames, the character sheets, the job records, `voces.py` and the compositing tools in `final/II/herramientas/`. "The two-GPU machine" is a computer with two RTX 3090 Ti cards.
+Some things it names are not published: the takes and frames, the character sheets (except [three small ones](../../README.md#a-sheet-for-each-character)), the job records, `voces.py` and the compositing tools in `final/II/herramientas/`. "The two-GPU machine" is a computer with two RTX 3090 Ti cards.
 
 The prompt templates are in Spanish, because we used them in Spanish. The translation keeps them, and explains in English the ones you need to follow the text. Most of the prompts we kept are in [prompts/](../prompts/README.md), which says what is missing (spoilers for every act).

@@ -55,7 +55,7 @@ It finds one area, covering 2.71% of the picture, and draws it in `difference.jp
 ## What the others need
 
 - `palabras.py`: any video with speech, and faster-whisper. It runs on the CPU. Whisper is told that the language is Spanish.
-- `identidad.py`: InsightFace with the `buffalo_l` model, a folder of character sheets and folders of `.jpg` frames. Our sheets are not published.
+- `identidad.py`: InsightFace with the `buffalo_l` model, a folder of character sheets and folders of `.jpg` frames. Ours are not published, except [three small ones](../../README.md#a-sheet-for-each-character).
 - `vggt_run.py`: an NVIDIA GPU, the VGGT code and the `facebook/VGGT-1B` weights. Its distances in meters assume that the cameras are about 1.5 m above the floor. You can give another height.
 - `hoja.py`: any images.
 
