@@ -614,6 +614,7 @@ What we do not claim:
 - **That Lorca would have written this.** Nobody can know. It is what a language model wrote with a profile, a fragment and a set of rules.
 - **That it is good.** We did not measure that. The program checks procedure, and its listeners are a language model too.
 - **That the runs can be compared.** They differ in rules, seed, model and version of the program.
+- **That the acting is good.** At times the characters look like robots, largely because of what we asked for. [Causes and errata](https://lorca.montevive.ai/en/learned#limitaciones).
 - **That the sound is good.** We say what we measured. Listen and judge.
 - **That the model did not know what came later.** It did.
 - **That you can repeat it.** The same settings will give another play, and the video models change.
